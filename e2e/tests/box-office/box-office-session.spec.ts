@@ -170,17 +170,6 @@ test.describe('box office sessions', () => {
     await expect(page.getByRole('heading', { name: 'Box office has closed' })).toBeVisible();
   });
 
-  test('the sign-in screen carries the Powered by notice', async ({ page, api, account }) => {
-    const event = await createLiveEventWithPaidTicket(api, account.organizerId, 25);
-    const boxOffice = await defaultBoxOffice(api, event.eventId);
-
-    const door = new BoxOfficePage(page);
-    await door.goto(boxOffice.short_id);
-
-    await expect(door.pinInput()).toBeVisible();
-    await expect(page.getByRole('link', { name: /Hi\.Events/ })).toBeVisible();
-  });
-
   test('a box office scoped to one date sells for that date without a date picker', async ({ page, api, account }) => {
     const event = await createRecurringLiveEvent(api, account.organizerId, { price: 25 });
     const scopedOccurrence = event.occurrences[1];

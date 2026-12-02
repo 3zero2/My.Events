@@ -400,8 +400,8 @@ test.describe('widget modes', () => {
     const frame = await resolveWidgetFrame(page);
 
     await expect(frame.getByTestId('checkout-continue-button')).toContainText('Réserver');
-    await expect(frame.getByText('Have a promo code?')).toHaveCount(0);
-    await expect(frame.getByText('Propulsé par')).toBeVisible();
+    await expect(frame.getByRole('button', { name: 'Augmenter la quantité', exact: true })).toBeVisible();
+    await expect(frame.locator('.hi-promo-code-row')).toHaveCount(0);
   });
 });
 

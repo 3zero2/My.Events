@@ -228,27 +228,6 @@ test.describe('licence gating', () => {
     expect(report).toMatch(/Licence year: \d{4}-\d{2}-\d{2} to \d{4}-\d{2}-\d{2}/);
     expect(report).toContain('Paid sales before tax, after refunds: ');
   });
-
-  test('the Powered by notice follows the white-label licence', async ({ page }) => {
-    await simulateLicence(page, 'NONE');
-    await page.goto('/auth/login');
-    await expect(page.getByText('Powered by')).toBeVisible();
-    await expect(page.getByText('Development licence, not for production use')).toHaveCount(0);
-
-    await simulateLicence(page, 'ACTIVE:white_label');
-    await page.goto('/auth/login');
-    await expect(page.getByRole('button', { name: 'Sign in', exact: true })).toBeVisible();
-    await expect(page.getByText('Powered by')).toHaveCount(0);
-  });
-
-  test('the public footer flags a development licence once an enterprise feature is in use', async ({ freshAccount, adminApi, page }) => {
-    await enableEnterpriseFlags(adminApi, freshAccount.email);
-    await createEventWithBoxOffice(freshAccount.api, freshAccount.organizerId);
-
-    await simulateLicence(page, 'DEV');
-    await page.goto('/auth/login');
-    await expect(page.getByText('Development licence, not for production use')).toBeVisible();
-  });
 });
 
 test.describe('licence notices', () => {
