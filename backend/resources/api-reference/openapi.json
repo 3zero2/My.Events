@@ -29248,6 +29248,9 @@
           "is_saas_mode_enabled": {
             "type": "string"
           },
+          "is_hi_events_cloud": {
+            "type": "string"
+          },
           "requires_manual_verification": {
             "type": "string"
           },
@@ -29271,6 +29274,7 @@
           "require_two_factor_authentication",
           "is_account_email_confirmed",
           "is_saas_mode_enabled",
+          "is_hi_events_cloud",
           "requires_manual_verification",
           "deletion_request"
         ],
@@ -35160,6 +35164,9 @@
               "string",
               "null"
             ]
+          },
+          "show_feature_tips": {
+            "type": "boolean"
           },
           "is_impersonating": {
             "type": "boolean"
@@ -43572,6 +43579,9 @@
               "string",
               "null"
             ]
+          },
+          "show_feature_tips": {
+            "type": "boolean"
           },
           "is_impersonating": {
             "type": "boolean"

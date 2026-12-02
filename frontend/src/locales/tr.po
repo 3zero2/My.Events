@@ -13,12 +13,12 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "Plural-Forms: \n"
 
-#: src/components/layouts/Event/index.tsx:262
+#: src/components/layouts/Event/index.tsx:263
 #: src/components/layouts/OrganizerLayout/index.tsx:299
 msgid "- Click to Publish"
 msgstr "- Yayınlamak için Tıklayın"
 
-#: src/components/layouts/Event/index.tsx:264
+#: src/components/layouts/Event/index.tsx:265
 #: src/components/layouts/OrganizerLayout/index.tsx:301
 msgid "- Click to Unpublish"
 msgstr "- Yayından Kaldırmak için Tıklayın"
@@ -71,7 +71,7 @@ msgstr "{0, plural, one {# check-in} other {# check-in}}"
 msgid "{0, plural, one {# contact added} other {# contacts added}}"
 msgstr "{0, plural, one {# kişi eklendi} other {# kişi eklendi}}"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:164
+#: src/ee/crm/components/AudienceShell/index.tsx:169
 msgid "{0, plural, one {# contact found so far} other {# contacts found so far}}"
 msgstr "{0, plural, one {Şu ana kadar # kişi bulundu} other {Şu ana kadar # kişi bulundu}}"
 
@@ -629,21 +629,25 @@ msgstr "{count} ek ürün"
 msgid "{count} times"
 msgstr "{count} saat seçeneği"
 
-#: src/ee/crm/utilites/labels.ts:316
+#: src/ee/crm/utilites/labels.ts:318
 msgid "{days, plural, one {# day after each date ends · ticket holders} other {# days after each date ends · ticket holders}}"
 msgstr "{days, plural, one {Her tarih bittikten # gün sonra · bilet sahipleri} other {Her tarih bittikten # gün sonra · bilet sahipleri}}"
 
-#: src/ee/crm/utilites/labels.ts:310
+#: src/ee/crm/utilites/labels.ts:312
 msgid "{days, plural, one {# day before each date · subscribers without a ticket} other {# days before each date · subscribers without a ticket}}"
 msgstr "{days, plural, one {Her tarihten # gün önce · bileti olmayan aboneler} other {Her tarihten # gün önce · bileti olmayan aboneler}}"
 
-#: src/ee/crm/utilites/labels.ts:309
+#: src/ee/crm/utilites/labels.ts:311
 msgid "{days, plural, one {# day before each date · ticket holders} other {# days before each date · ticket holders}}"
 msgstr "{days, plural, one {Her tarihten # gün önce · bilet sahipleri} other {Her tarihten # gün önce · bilet sahipleri}}"
 
 #: src/ee/sso/components/SingleSignOn/AccessSettings.tsx:16
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr "{days, plural, one {# gün} other {# gün}}"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:22
+msgid "{days, plural, one {Doors open in # day} other {Doors open in # days}}"
+msgstr "{days, plural, one {Kapılar # gün sonra açılıyor} other {Kapılar # gün sonra açılıyor}}"
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:25
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:47
@@ -657,6 +661,10 @@ msgstr "{days} gün önce"
 #: src/components/common/Countdown/index.tsx:68
 msgid "{days} days, {hours} hours, {minutes} minutes, and {seconds} seconds"
 msgstr "{days} gün, {hours} saat, {minutes} dakika ve {seconds} saniye"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:62
+msgid "{daysToGo, plural, one {# day to go} other {# days to go}}"
+msgstr "{daysToGo, plural, one {# gün kaldı} other {# gün kaldı}}"
 
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:29
 msgid "{diffHr}h ago"
@@ -673,6 +681,10 @@ msgstr "{diffSec} sn önce"
 #: src/ee/sso/components/SingleSignOn/EnforcementPanel.tsx:127
 msgid "{enforcedCount, plural, one {# member will need to sign in with {providerName}.} other {# members will need to sign in with {providerName}.}}"
 msgstr "{enforcedCount, plural, one {# üyenin {providerName} ile giriş yapması gerekecek.} other {# üyenin {providerName} ile giriş yapması gerekecek.}}"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:81
+msgid "{eventCount, plural, one {# event in. Meet your regulars.} other {# events in. Meet your regulars.}}"
+msgstr "{eventCount, plural, one {# etkinlik geride kaldı. Müdavimlerinizle tanışın.} other {# etkinlik geride kaldı. Müdavimlerinizle tanışın.}}"
 
 #: src/components/routes/settings/Team/MemberRow.tsx:52
 msgid "{eventCount, plural, one {# event} other {# events}}"
@@ -714,7 +726,7 @@ msgstr "{hours, plural, one {# saat} other {# saat}}"
 msgid "{hours, plural, one {The last email wasn't sent: it waited more than # hour for review. The next one is sent for review again.} other {The last email wasn't sent: it waited more than # hours for review. The next one is sent for review again.}}"
 msgstr "{hours, plural, one {Son e-posta gönderilmedi: incelenmek için # saatten fazla bekledi. Bir sonraki yeniden incelemeye gönderilir.} other {Son e-posta gönderilmedi: incelenmek için # saatten fazla bekledi. Bir sonraki yeniden incelemeye gönderilir.}}"
 
-#: src/ee/crm/utilites/labels.ts:209
+#: src/ee/crm/utilites/labels.ts:211
 msgid "{hours, plural, one {This campaign couldn't be sent within # hour of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.} other {This campaign couldn't be sent within # hours of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.}}"
 msgstr "{hours, plural, one {Bu kampanya planlanan zamandan sonraki # saat içinde gönderilemedi; bu yüzden taslaklarınıza geri döndü ve kimse almadı. Hâlâ göndermek istiyorsanız yeniden planlayın.} other {Bu kampanya planlanan zamandan sonraki # saat içinde gönderilemedi; bu yüzden taslaklarınıza geri döndü ve kimse almadı. Hâlâ göndermek istiyorsanız yeniden planlayın.}}"
 
@@ -939,6 +951,18 @@ msgstr "{peopleAdded, plural, one {# kişi eklendi} other {# kişi eklendi}}"
 msgid "{productCount} ticket types configured"
 msgstr "{productCount} bilet türü yapılandırıldı"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:118
+msgid "{productName} has {tierCount} price tiers. Turn on sequential release and each one opens as the last sells out."
+msgstr "{productName}: {tierCount} fiyat seviyesi. Sıralı satışı açın, her seviye bir önceki tükenince açılsın."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:34
+msgid "{productName} is {percentSold}% sold"
+msgstr "{productName}: %{percentSold} satıldı"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:31
+msgid "{productName} is sold out"
+msgstr "{productName} tükendi"
+
 #: src/components/routes/event/HomepageDesigner/SectionsEditor/SectionContentEditor.tsx:224
 msgid "{provider} video found"
 msgstr "{provider} videosu bulundu"
@@ -1128,7 +1152,7 @@ msgstr "{used} (sınırsız)"
 msgid "{used} of {capacity}"
 msgstr "{used} / {capacity}"
 
-#: src/ee/crm/utilites/labels.ts:304
+#: src/ee/crm/utilites/labels.ts:306
 msgid "{wait} after a checkout is abandoned · {audience}"
 msgstr "Ödeme yarıda bırakıldıktan {wait} sonra · {audience}"
 
@@ -1152,15 +1176,15 @@ msgstr "+ {formattedAmount} ücretler ve vergi"
 msgid "+ {formattedAmount} tax"
 msgstr "+ {formattedAmount} vergi"
 
-#: src/components/modals/CreateEventModal/index.tsx:448
+#: src/components/modals/CreateEventModal/index.tsx:449
 msgid "+ Category"
 msgstr "+ Kategori"
 
-#: src/components/modals/CreateEventModal/index.tsx:459
+#: src/components/modals/CreateEventModal/index.tsx:460
 msgid "+ Description"
 msgstr "+ Açıklama"
 
-#: src/components/modals/CreateEventModal/index.tsx:400
+#: src/components/modals/CreateEventModal/index.tsx:401
 msgid "+ End time"
 msgstr "+ Bitiş saati"
 
@@ -1252,7 +1276,7 @@ msgstr "<0>Bağlı etkinlik:</0> {eventTitle}"
 msgid "<0>Opted in through an import only:</0> {importOnlyLabel}"
 msgstr "<0>Yalnızca içe aktarmayla izin verenler:</0> {importOnlyLabel}"
 
-#: src/components/forms/ProductForm/index.tsx:326
+#: src/components/forms/ProductForm/index.tsx:327
 msgid "<0>Please enter the price excluding taxes and fees.</0><1>Taxes and fees can be added below.</1>"
 msgstr "<0>Lütfen vergiler ve ücretler hariç fiyatı girin.</0><1>Vergi ve ücretler aşağıdan eklenebilir.</1>"
 
@@ -1316,7 +1340,7 @@ msgstr "Bu oturuma 1 katılımcı kayıtlı."
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:25
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:47
-#: src/ee/crm/utilites/labels.ts:294
+#: src/ee/crm/utilites/labels.ts:296
 msgid "1 day"
 msgstr "1 gün"
 
@@ -1337,7 +1361,7 @@ msgid "1 day before event"
 msgstr "Etkinlikten 1 gün önce"
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:28
-#: src/ee/crm/utilites/labels.ts:296
+#: src/ee/crm/utilites/labels.ts:298
 msgid "1 hour"
 msgstr "1 saat"
 
@@ -1468,7 +1492,7 @@ msgstr "Taslak etkinlik oluşturulduktan 3 gün sonra, hesapta yayında hiçbir 
 msgid "3 days after signup, if the account owner has confirmed their email but hasn't created an event."
 msgstr "Kayıttan 3 gün sonra, hesap sahibi e-postasını onaylamış ancak henüz etkinlik oluşturmamışsa."
 
-#: src/ee/crm/utilites/labels.ts:292
+#: src/ee/crm/utilites/labels.ts:294
 msgid "3 hours"
 msgstr "3 saat"
 
@@ -1524,7 +1548,7 @@ msgstr "Check-in listesi, personelin kapıda telefon, tablet veya USB okuyucu il
 msgid "A compact, centred card"
 msgstr "Ortalanmış, kompakt bir kart"
 
-#: src/ee/crm/utilites/labels.ts:282
+#: src/ee/crm/utilites/labels.ts:284
 msgid "A few days before each date, remind ticket holders, or nudge subscribers who haven't booked yet."
 msgstr "Her tarihten birkaç gün önce bilet sahiplerine hatırlatma yapın veya henüz rezervasyon yapmamış abonelere bir dürtme gönderin."
 
@@ -1579,6 +1603,10 @@ msgstr "Bir profilde en fazla {MAX_IMAGES} fotoğraf olabilir."
 #: src/components/forms/PromoCodeForm/index.tsx:148
 msgid "A promo code with no discount can be used to reveal hidden products."
 msgstr "İndirim olmayan promosyon kodu gizli ürünleri göstermek için kullanılabilir."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:63
+msgid "A quick reminder the day before cuts no-shows. Write it now and schedule it to send itself."
+msgstr "Bir gün önce gönderilen kısa bir hatırlatma gelmeyenleri azaltır. Şimdi yazın ve kendiliğinden gitmesi için zamanlayın."
 
 #: src/components/routes/event/Settings/Sections/EventTypeSettings/index.tsx:71
 msgid "A recurring event can become a single event when it has exactly one active date and no orders. The date's own prices, product visibility, capacity and label are removed; its time and location are kept."
@@ -1716,7 +1744,7 @@ msgstr "Kabul ettiğinizde bu bilet size ait olur. Gönderenin kopyası hemen ç
 #: src/components/common/TeamAccessFields/index.tsx:205
 #: src/components/common/TeamAccessFields/index.tsx:207
 #: src/components/common/TeamAccessPanel/index.tsx:118
-#: src/components/forms/ProductForm/index.tsx:610
+#: src/components/forms/ProductForm/index.tsx:611
 #: src/components/routes/oauth/Connect/index.tsx:117
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:237
 #: src/components/routes/settings/Team/index.tsx:218
@@ -1803,7 +1831,7 @@ msgstr "Hesap adı"
 msgid "Account not found"
 msgstr "Hesap bulunamadı"
 
-#: src/ee/crm/utilites/labels.ts:333
+#: src/ee/crm/utilites/labels.ts:335
 msgid "Account not trusted yet"
 msgstr "Hesap henüz güvenilir değil"
 
@@ -1839,7 +1867,7 @@ msgstr "Hesap başarıyla güncellendi"
 msgid "Account verification revoked"
 msgstr "Hesap doğrulaması iptal edildi"
 
-#: src/ee/crm/utilites/labels.ts:331
+#: src/ee/crm/utilites/labels.ts:333
 msgid "Account's first campaign"
 msgstr "Hesabın ilk kampanyası"
 
@@ -1967,7 +1995,7 @@ msgstr "Aktif üyeler"
 msgid "Active payment methods"
 msgstr "Etkin ödeme yöntemleri"
 
-#: src/components/routes/event/products.tsx:99
+#: src/components/routes/event/products.tsx:104
 msgid "Active purchases"
 msgstr "Aktif satın alımlar"
 
@@ -2085,6 +2113,10 @@ msgstr "Metin etiketi ekle"
 #: src/components/routes/event/Lineup/ScheduleBuilder/ScheduleItemModal.tsx:85
 msgid "Add a title or pick someone from the lineup"
 msgstr "Bir başlık ekleyin veya kadrodan birini seçin"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:100
+msgid "Add a tracking link"
+msgstr "İzleme bağlantısı ekle"
 
 #: src/components/common/WidgetEditor/InstallPanel.tsx:96
 msgid "Add after the embed code"
@@ -2204,6 +2236,14 @@ msgstr "Etkinlik ayrıntılarını ekle"
 msgid "Add follow-up question"
 msgstr "Takip sorusu ekle"
 
+#: src/components/common/AgentHint/AgentPluginButtons.tsx:39
+msgid "Add Hi.Events to ChatGPT (opens in a new tab)"
+msgstr "Hi.Events'i ChatGPT'ye ekle (yeni sekmede açılır)"
+
+#: src/components/common/AgentHint/AgentPluginButtons.tsx:25
+msgid "Add Hi.Events to Claude (opens in a new tab)"
+msgstr "Hi.Events'i Claude'a ekle (yeni sekmede açılır)"
+
 #: src/components/routes/event/Lineup/ProfileLinksField.tsx:63
 msgid "Add link"
 msgstr "Bağlantı ekle"
@@ -2308,6 +2348,10 @@ msgstr "Etiket ekle"
 msgid "Add tax or fee"
 msgstr "Vergi veya ücret ekle"
 
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:48
+msgid "Add the Hi.Events app to Claude or ChatGPT and sign in. No key needed."
+msgstr "Hi.Events uygulamasını Claude veya ChatGPT'ye ekleyin ve oturum açın. Anahtar gerekmez."
+
 #: src/ee/sso/components/SingleSignOn/providers.tsx:65
 msgid "Add the redirect URI below and allow the openid, email and profile scopes."
 msgstr "Aşağıdaki yönlendirme URI'sini ekleyin ve openid, email ve profile kapsamlarına izin verin."
@@ -2342,7 +2386,7 @@ msgstr "Bilet ekle"
 msgid "Add tickets or products to this event to see their sales here."
 msgstr "Satışlarını burada görmek için bu etkinliğe bilet veya ürün ekleyin."
 
-#: src/components/forms/ProductForm/index.tsx:385
+#: src/components/forms/ProductForm/index.tsx:386
 msgid "Add tier"
 msgstr "Kademe ekle"
 
@@ -2394,11 +2438,11 @@ msgstr "Sosyal medya hesaplarınızı ve web sitesi URL'nizi ekleyin. Bunlar her
 msgid "Add-on only"
 msgstr "Yalnızca ek ürün olarak"
 
-#: src/components/forms/ProductForm/index.tsx:566
+#: src/components/forms/ProductForm/index.tsx:567
 msgid "Add-on products"
 msgstr "Ek ürünler"
 
-#: src/components/forms/ProductForm/index.tsx:547
+#: src/components/forms/ProductForm/index.tsx:548
 #: src/components/routes/product-widget/SelectProducts/index.tsx:520
 msgid "Add-ons"
 msgstr "Ek ürünler"
@@ -2519,7 +2563,7 @@ msgstr "Yönetici Paneli"
 msgid "Admins"
 msgstr "Yöneticiler"
 
-#: src/components/forms/ProductForm/index.tsx:233
+#: src/components/forms/ProductForm/index.tsx:234
 msgid "Admits attendees to your event"
 msgstr "Katılımcılara etkinliğinize giriş hakkı verir"
 
@@ -2565,7 +2609,7 @@ msgstr "Bağlı kuruluş satışları izlenmeyecek. Bu, bağlı kuruluşu devre 
 msgid "Affiliate updated successfully"
 msgstr "Bağlı kuruluş başarıyla güncellendi"
 
-#: src/components/layouts/Event/index.tsx:147
+#: src/components/layouts/Event/index.tsx:148
 #: src/components/modals/DuplicateEventModal/index.tsx:126
 #: src/components/routes/event/Affiliates/index.tsx:63
 msgid "Affiliates"
@@ -2583,11 +2627,11 @@ msgstr "Bağlı kuruluşlar, iş ortakları ve etkileyiciler tarafından oluştu
 msgid "after"
 msgstr "sonra"
 
-#: src/ee/crm/utilites/labels.ts:281
+#: src/ee/crm/utilites/labels.ts:283
 msgid "After an event ends, thank everyone who had a ticket."
 msgstr "Etkinlik bittikten sonra bileti olan herkese teşekkür edin."
 
-#: src/components/forms/ProductForm/index.tsx:636
+#: src/components/forms/ProductForm/index.tsx:637
 msgid "After purchase"
 msgstr "Satın alımdan sonra"
 
@@ -2609,7 +2653,11 @@ msgstr "Yaş kontrolü (18+)"
 msgid "Agenda"
 msgstr "Gündem"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:43
+#: src/components/common/AgentHint/index.tsx:25
+msgid "AI assistant tip"
+msgstr "Yapay zekâ asistanı ipucu"
+
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:57
 msgid "AI assistants such as Claude and ChatGPT connect by signing in, without a key. Add this MCP server URL to your assistant to connect it."
 msgstr "Claude ve ChatGPT gibi yapay zekâ asistanları anahtar olmadan, oturum açarak bağlanır. Bağlamak için bu MCP sunucusu URL'sini asistanınıza ekleyin."
 
@@ -2758,7 +2806,7 @@ msgstr "Tüm tarihler"
 msgid "All Products"
 msgstr "Tüm Ürünler"
 
-#: src/components/routes/event/products.tsx:102
+#: src/components/routes/event/products.tsx:107
 msgid "All purchases, including cancelled"
 msgstr "İptal edilenler dahil tüm satın alımlar"
 
@@ -2829,11 +2877,11 @@ msgstr "Katılımcıların sipariş onayıyla gönderilen güvenli bir bağlant�
 msgid "Allow buyers to copy their details to all attendees"
 msgstr "Alıcıların bilgilerini tüm katılımcılara kopyalamasına izin ver"
 
-#: src/components/forms/ProductForm/index.tsx:479
+#: src/components/forms/ProductForm/index.tsx:480
 msgid "Allow customers to join a waitlist when this product is sold out"
 msgstr "Bu ürün tükendiğinde müşterilerin bekleme listesine katılmasına izin ver"
 
-#: src/components/forms/ProductForm/index.tsx:478
+#: src/components/forms/ProductForm/index.tsx:479
 msgid "Allow customers to join a waitlist when this product is sold out. Customers join the waitlist for a specific date."
 msgstr "Bu ürün tükendiğinde müşterilerin bekleme listesine katılmasına izin ver. Müşteriler belirli bir tarih için bekleme listesine katılır."
 
@@ -3027,7 +3075,7 @@ msgstr "Herhangi bir adresten abonelikten çıkılması bu kişiye kampanyaları
 msgid "An optional description of this category to display on the event page."
 msgstr "Etkinlik sayfasında gösterilecek bu kategorinin isteğe bağlı açıklaması."
 
-#: src/components/forms/ProductForm/index.tsx:600
+#: src/components/forms/ProductForm/index.tsx:601
 msgid "An optional message to display on the highlighted product, e.g. \"Selling fast 🔥\" or \"Best value\""
 msgstr "Vurgulanan üründe görüntülenecek isteğe bağlı bir mesaj, örn. \"Hızlı satılıyor 🔥\" veya \"En iyi değer\""
 
@@ -3051,7 +3099,7 @@ msgstr "Analitik"
 msgid "and"
 msgstr "ve"
 
-#: src/ee/crm/utilites/labels.ts:270
+#: src/ee/crm/utilites/labels.ts:272
 msgid "Announce new events"
 msgstr "Yeni etkinlikleri duyurun"
 
@@ -3192,11 +3240,11 @@ msgstr "Başka birinin kimliğine bürünmüşken API anahtarı oluşturamazsın
 msgid "API reference"
 msgstr "API referansı"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:29
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:32
 msgid "App disconnected"
 msgstr "Uygulamanın bağlantısı kesildi"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:79
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:94
 msgid "App on your computer"
 msgstr "Bilgisayarınızdaki uygulama"
 
@@ -3265,11 +3313,11 @@ msgstr "Bu biletin her fiyat kademesi için geçerlidir"
 msgid "Applies to sessions started through {providerName}. People then sign in again."
 msgstr "{providerName} üzerinden başlatılan oturumlar için geçerlidir. Kişiler daha sonra yeniden giriş yapar."
 
-#: src/components/forms/ProductForm/index.tsx:653
+#: src/components/forms/ProductForm/index.tsx:654
 msgid "Applies when ticket resale is enabled in the event settings."
 msgstr "Etkinlik ayarlarında bilet yeniden satışı etkinleştirildiğinde geçerlidir."
 
-#: src/components/forms/ProductForm/index.tsx:646
+#: src/components/forms/ProductForm/index.tsx:647
 msgid "Applies when ticket transfers are enabled in the event settings. Turn this off for tickets that must stay with the person they were issued to."
 msgstr "Etkinlik ayarlarında bilet devri etkinleştirildiğinde geçerlidir. Düzenlendiği kişide kalması gereken biletler için kapatın."
 
@@ -3461,7 +3509,7 @@ msgstr "Bu webhook'u silmek istediğinizden emin misiniz?"
 msgid "Are you sure you want to leave?"
 msgstr "Ayrılmak istediğinizden emin misiniz?"
 
-#: src/components/layouts/Event/index.tsx:212
+#: src/components/layouts/Event/index.tsx:213
 msgid "Are you sure you want to make this event draft? This will make the event invisible to the public"
 msgstr "Bu etkinliği taslak yapmak istediğinizden emin misiniz? Bu işlem etkinliği halka görünmez yapacaktır"
 
@@ -3563,7 +3611,7 @@ msgstr "Kişi"
 msgid "As your business is based in Ireland, Irish VAT at 23% applies automatically to all platform fees."
 msgstr "İşletmeniz İrlanda merkezli olduğundan, tüm platform ücretlerine otomatik olarak %23 İrlanda KDV'si uygulanır."
 
-#: src/components/layouts/Event/index.tsx:233
+#: src/components/layouts/Event/index.tsx:234
 #: src/components/layouts/OrganizerLayout/index.tsx:272
 msgid "Ask an account admin to give you access, or open one of your own events."
 msgstr "Bir hesap yöneticisinden size erişim vermesini isteyin veya kendi etkinliklerinizden birini açın."
@@ -3575,6 +3623,14 @@ msgstr "Bir hesap yöneticisinden izinlerinizi güncellemesini isteyin."
 #: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Ask buyers to use their order reference when paying"
 msgstr "Alıcılardan ödeme yaparken sipariş referanslarını kullanmalarını isteyin"
+
+#: src/components/common/ReportWorkspace/index.tsx:111
+msgid "Ask Claude or ChatGPT things like \"Which tickets sold best last month?\""
+msgstr "Claude veya ChatGPT'ye “Geçen ay en çok hangi biletler sattı?” gibi sorular sorun"
+
+#: src/components/modals/CreateProductModal/index.tsx:102
+msgid "Ask Claude or ChatGPT to create them all in one go, with prices, quantities and sale dates."
+msgstr "Claude veya ChatGPT'den hepsini fiyatları, adetleri ve satış tarihleriyle tek seferde oluşturmasını isteyin."
 
 #: src/components/forms/QuestionForm/index.tsx:224
 msgid "Ask for"
@@ -3782,7 +3838,7 @@ msgstr "katılımcı"
 #: src/components/common/ProductsTable/index.tsx:96
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:530
 #: src/components/common/StatBoxes/index.tsx:75
-#: src/components/layouts/Event/index.tsx:151
+#: src/components/layouts/Event/index.tsx:152
 #: src/components/modals/ManageOccurrenceModal/index.tsx:179
 #: src/components/modals/ManageOrderModal/index.tsx:356
 #: src/components/routes/admin/Dashboard/index.tsx:285
@@ -3800,7 +3856,7 @@ msgstr "katılımcı"
 msgid "Attendees"
 msgstr "Katılımcılar"
 
-#: src/components/routes/organizer/Reports/index.tsx:47
+#: src/components/routes/organizer/Reports/index.tsx:66
 msgid "Attendees and check-ins for every event, across all time."
 msgstr "Tüm zamanlar için her etkinliğin katılımcıları ve check-in'leri."
 
@@ -3858,6 +3914,10 @@ msgstr "Kitle Kampanyaları"
 #: src/ee/licensing/components/LicenceModal/index.tsx:67
 msgid "Audience contacts can still be viewed and deleted. New orders stop being added, automations and scheduled campaigns stop sending, and segments and campaigns can't be created or sent."
 msgstr "Kitle kişileri görüntülenmeye ve silinmeye devam edebilir. Yeni siparişler artık eklenmez, otomasyonlar ve planlanmış kampanyalar gönderilmez, segment ve kampanya oluşturulamaz veya gönderilemez."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:82
+msgid "Audience gathers every buyer from every event into one list, so you can email the people most likely to come back."
+msgstr "Kitle, tüm etkinliklerinizdeki alıcıları tek listede toplar; böylece geri gelme ihtimali en yüksek kişilere e-posta gönderebilirsiniz."
 
 #: src/ee/crm/components/AudienceShell/index.tsx:75
 msgid "Audience hasn't been turned on for this account yet."
@@ -4046,7 +4106,7 @@ msgstr "Harika Organizatör Ltd."
 #: src/components/layouts/EventHomepage/Lineup/ProfileModal.tsx:52
 #: src/components/layouts/EventHomepage/Lineup/SessionModal.tsx:82
 #: src/components/layouts/SettingsLayout/index.tsx:60
-#: src/components/modals/CreateEventModal/index.tsx:251
+#: src/components/modals/CreateEventModal/index.tsx:252
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:151
 #: src/ee/box-office/components/layouts/BoxOffice/AttendeeQuestionsStage.tsx:118
 #: src/ee/box-office/components/layouts/BoxOffice/TenderStage.tsx:55
@@ -4192,8 +4252,8 @@ msgstr "Temel fiyat"
 msgid "Based on {0}. This event keeps its own copy."
 msgstr "{0} temel alındı. Bu etkinlik kendi kopyasını saklar."
 
-#: src/components/forms/ProductForm/index.tsx:443
-#: src/components/forms/ProductForm/index.tsx:446
+#: src/components/forms/ProductForm/index.tsx:444
+#: src/components/forms/ProductForm/index.tsx:447
 msgid "Based on the global sale period above, not per date"
 msgstr "Yukarıdaki genel satış dönemine göre, tarih bazında değil"
 
@@ -4357,7 +4417,7 @@ msgstr "Localar"
 msgid "Borders"
 msgstr "Kenarlıklar"
 
-#: src/ee/crm/utilites/labels.ts:259
+#: src/ee/crm/utilites/labels.ts:261
 msgid "Bought a ticket before it reached them"
 msgstr "Kendisine ulaşmadan önce bilet aldı"
 
@@ -4373,7 +4433,7 @@ msgstr "Geri dönme temizlendi"
 msgid "Bounced"
 msgstr "Geri döndü"
 
-#: src/ee/crm/utilites/labels.ts:237
+#: src/ee/crm/utilites/labels.ts:239
 msgid "Bounced or marked as spam before it reached them"
 msgstr "Kendisine ulaşmadan önce geri döndü veya spam olarak işaretlendi"
 
@@ -4399,7 +4459,7 @@ msgstr "gişe"
 msgid "Box office"
 msgstr "Gişe"
 
-#: src/components/layouts/Event/index.tsx:153
+#: src/components/layouts/Event/index.tsx:154
 #: src/components/routes/event/orders.tsx:86
 #: src/ee/box-office/components/common/BoxOfficeTable/index.tsx:65
 #: src/ee/box-office/components/routes/event/BoxOffices/index.tsx:50
@@ -4474,7 +4534,7 @@ msgstr "Diğer araçların e-posta gönderemediği kişileri buraya taşıyın, 
 msgid "Browse every endpoint in the API reference"
 msgstr "API referansındaki tüm uç noktalara göz atın"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:183
+#: src/ee/crm/components/AudienceShell/index.tsx:188
 msgid "Build my audience"
 msgstr "Kitlemi oluştur"
 
@@ -4486,7 +4546,7 @@ msgstr "Programı oluştur"
 msgid "Build your lineup"
 msgstr "Kadronuzu oluşturun"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:159
+#: src/ee/crm/components/AudienceShell/index.tsx:164
 msgid "Building your audience…"
 msgstr "Kitleniz oluşturuluyor…"
 
@@ -4576,7 +4636,7 @@ msgstr "Alıcının cep telefonu numarası"
 msgid "Buyers can add a mobile number if they want to."
 msgstr "Alıcılar isterlerse cep telefonu numarası ekleyebilir."
 
-#: src/components/forms/ProductForm/index.tsx:576
+#: src/components/forms/ProductForm/index.tsx:577
 msgid "Buyers can add these to their order when they select this product at checkout."
 msgstr "Alıcılar, ödeme sırasında bu ürünü seçtiklerinde bunları siparişlerine ekleyebilir."
 
@@ -4584,7 +4644,7 @@ msgstr "Alıcılar, ödeme sırasında bu ürünü seçtiklerinde bunları sipar
 msgid "Buyers can move to a free seat in the same band from their ticket page until the event starts."
 msgstr "Alıcılar etkinlik başlayana kadar bilet sayfalarından aynı kategorideki boş bir koltuğa geçebilir."
 
-#: src/components/forms/ProductForm/index.tsx:652
+#: src/components/forms/ProductForm/index.tsx:653
 msgid "Buyers can resell this ticket"
 msgstr "Alıcılar bu bileti yeniden satabilir"
 
@@ -4809,13 +4869,13 @@ msgstr "Kimlik doğrulama uygulamanızı veya kurtarma kodlarınızı kullanamı
 #: src/components/common/WaitlistTable/index.tsx:124
 #: src/components/common/WaitlistTable/index.tsx:145
 #: src/components/common/WidgetEditor/NameModal.tsx:43
-#: src/components/forms/ProductForm/ProductDrawer.tsx:134
+#: src/components/forms/ProductForm/ProductDrawer.tsx:138
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:76
 #: src/components/modals/CreateAffiliateModal/index.tsx:88
 #: src/components/modals/CreateAttendeeModal/index.tsx:335
 #: src/components/modals/CreateCapacityAssignmentModal/index.tsx:75
 #: src/components/modals/CreateCheckInListModal/index.tsx:104
-#: src/components/modals/CreateEventModal/index.tsx:478
+#: src/components/modals/CreateEventModal/index.tsx:486
 #: src/components/modals/CreateOrganizerModal/index.tsx:66
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:89
 #: src/components/modals/CreateProductCategoryModal/index.tsx:56
@@ -4936,7 +4996,7 @@ msgstr "Silmeyi iptal et"
 msgid "Cancel deletion request"
 msgstr "Silme talebini iptal et"
 
-#: src/components/routes/settings/Profile/index.tsx:187
+#: src/components/routes/settings/Profile/index.tsx:191
 msgid "Cancel email change"
 msgstr "E-posta değişikliğini iptal et"
 
@@ -5044,7 +5104,7 @@ msgstr "Kapasite atamaları"
 msgid "Capacity management"
 msgstr "Kapasite yönetimi"
 
-#: src/components/layouts/Event/index.tsx:159
+#: src/components/layouts/Event/index.tsx:160
 msgid "Capacity Management"
 msgstr "Kapasite yönetimi"
 
@@ -5122,7 +5182,7 @@ msgstr "Alınan nakit"
 msgid "Categories allow you to group products together. For example, you might have a category for \"Tickets\" and another for \"Merchandise\"."
 msgstr "Kategoriler ürünleri birlikte gruplandırmanızı sağlar. Örneğin, \"Biletler\" için bir kategori ve \"Ürünler\" için başka bir kategori oluşturabilirsiniz."
 
-#: src/components/forms/ProductForm/index.tsx:279
+#: src/components/forms/ProductForm/index.tsx:280
 msgid "Categories help you organize your products. This title will be displayed on the public event page."
 msgstr "Kategoriler ürünlerinizi düzenlemenize yardımcı olur. Bu başlık halka açık etkinlik sayfasında gösterilecektir."
 
@@ -5131,8 +5191,8 @@ msgid "Categories reordered successfully."
 msgstr "Kategoriler başarıyla yeniden sıralandı."
 
 #: src/components/common/WidgetEditor/ContentFields.tsx:178
-#: src/components/modals/CreateEventModal/index.tsx:449
-#: src/components/routes/event/products.tsx:146
+#: src/components/modals/CreateEventModal/index.tsx:450
+#: src/components/routes/event/products.tsx:151
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:90
 #: src/components/routes/welcome/FirstEventStep.tsx:245
 msgid "Category"
@@ -5178,7 +5238,7 @@ msgstr "Para üstü"
 msgid "Change duration"
 msgstr "Süreyi değiştir"
 
-#: src/components/routes/settings/Profile/index.tsx:288
+#: src/components/routes/settings/Profile/index.tsx:306
 msgid "Change email"
 msgstr "E-postayı değiştir"
 
@@ -5455,7 +5515,7 @@ msgstr "Check-in listesi bulunamadı"
 msgid "Check-in lists"
 msgstr "Giriş listeleri"
 
-#: src/components/layouts/Event/index.tsx:152
+#: src/components/layouts/Event/index.tsx:153
 #: src/components/routes/event/CheckInLists/index.tsx:38
 msgid "Check-In Lists"
 msgstr "Check-In Listeleri"
@@ -5488,7 +5548,7 @@ msgstr "Giriş Durumu"
 msgid "Check-In URL copied to clipboard"
 msgstr "Check-In URL'si panoya kopyalandı"
 
-#: src/components/routes/organizer/Reports/index.tsx:46
+#: src/components/routes/organizer/Reports/index.tsx:65
 #: src/ee/crm/components/ContactDrawer/index.tsx:177
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:63
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:143
@@ -5679,7 +5739,7 @@ msgstr "Bir hesap seçin"
 msgid "Choose an area"
 msgstr "Bir alan seçin"
 
-#: src/components/modals/CreateEventModal/index.tsx:135
+#: src/components/modals/CreateEventModal/index.tsx:136
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:198
 msgid "Choose an organizer"
 msgstr "Bir organizatör seçin"
@@ -5729,7 +5789,7 @@ msgstr "\"Code\"u seçin, aşağıdaki kodu yapıştırın ve \"Update\"e tıkla
 msgid "Choose dates"
 msgstr "Tarihleri seç"
 
-#: src/components/modals/CreateEventModal/index.tsx:269
+#: src/components/modals/CreateEventModal/index.tsx:270
 msgid "Choose organizer"
 msgstr "Organizatör seç"
 
@@ -5765,7 +5825,7 @@ msgstr "Ödeme sırasında alıcılara ve katılımcılara neyin sorulacağını
 msgid "Choose what to filter by"
 msgstr "Neye göre filtreleneceğini seçin"
 
-#: src/components/modals/CreateEventModal/index.tsx:122
+#: src/components/modals/CreateEventModal/index.tsx:123
 msgid "Choose when your event starts"
 msgstr "Etkinliğinin ne zaman başlayacağını seç"
 
@@ -5931,12 +5991,12 @@ msgstr "kapat"
 #: src/components/common/SideDrawer/index.tsx:117
 #: src/components/common/TicketResale/SellTicketModal.tsx:122
 #: src/components/common/WidgetEditor/WidgetPreview.tsx:128
-#: src/components/forms/ProductForm/ProductDrawer.tsx:100
+#: src/components/forms/ProductForm/ProductDrawer.tsx:102
 #: src/components/layouts/CheckIn/AttendeeDetailSheet.tsx:208
 #: src/components/layouts/EventHomepage/Lineup/ProfileModal.tsx:56
 #: src/components/layouts/EventHomepage/Lineup/SessionModal.tsx:86
 #: src/components/layouts/EventHomepage/Sections/GallerySection.tsx:122
-#: src/components/modals/CreateEventModal/index.tsx:288
+#: src/components/modals/CreateEventModal/index.tsx:289
 #: src/components/modals/JoinWaitlistModal/index.tsx:117
 #: src/components/modals/JoinWaitlistModal/index.tsx:144
 #: src/components/modals/RefundOrderModal/index.tsx:172
@@ -6035,7 +6095,7 @@ msgstr "Birlikte harika etkinlikler oluşturmak için ekibinizle işbirliği yap
 msgid "Collapse {label}"
 msgstr "{label} daralt"
 
-#: src/components/forms/ProductForm/index.tsx:463
+#: src/components/forms/ProductForm/index.tsx:464
 msgid "Collapse this product when the event page is initially loaded"
 msgstr "Etkinlik sayfası ilk yüklendiğinde bu ürünü daralt"
 
@@ -6268,7 +6328,7 @@ msgstr "E-posta Değişikliğini Onayla"
 
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:124
 #: src/components/common/VerifyEmailModal/index.tsx:78
-#: src/components/routes/settings/Profile/index.tsx:286
+#: src/components/routes/settings/Profile/index.tsx:304
 msgid "Confirm it's you"
 msgstr "Siz olduğunuzu doğrulayın"
 
@@ -6319,7 +6379,7 @@ msgstr "E-posta adresinizi onaylayın"
 msgid "Confirm your email address to take signups"
 msgstr "Kayıt almak için e-posta adresinizi onaylayın"
 
-#: src/components/layouts/Event/index.tsx:340
+#: src/components/layouts/Event/index.tsx:341
 msgid "Confirm your email to access all features."
 msgstr "Tüm özelliklere erişmek için e-postanızı onaylayın."
 
@@ -6433,11 +6493,11 @@ msgid "Connect your Twilio account before sending text messages."
 msgstr "SMS göndermeden önce Twilio hesabınızı bağlayın."
 
 #: src/components/routes/admin/Dashboard/index.tsx:317
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:103
 msgid "Connected"
 msgstr "Bağlı"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:41
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:44
 msgid "Connected apps"
 msgstr "Bağlı uygulamalar"
 
@@ -6941,7 +7001,7 @@ msgstr "Bu rapor yüklenemedi"
 msgid "Couldn't load your API keys"
 msgstr "API anahtarlarınız yüklenemedi"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:53
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:68
 msgid "Couldn't load your connected apps"
 msgstr "Bağlı uygulamalarınız yüklenemedi"
 
@@ -7032,7 +7092,7 @@ msgid "Covers every ticket"
 msgstr "Tüm biletleri kapsar"
 
 #: src/components/routes/event/attendees.tsx:252
-#: src/components/routes/event/products.tsx:124
+#: src/components/routes/event/products.tsx:129
 #: src/components/routes/event/promo-codes.tsx:58
 msgid "Create"
 msgstr "Oluştur"
@@ -7116,9 +7176,17 @@ msgstr "Hesap oluştur"
 msgid "Create Affiliate"
 msgstr "Bağlı Kuruluş Oluştur"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:128
+msgid "Create an add-on"
+msgstr "Ek ürün oluştur"
+
 #: src/components/routes/admin/Announcements/index.tsx:245
 msgid "Create an announcement to show a message to your users."
 msgstr "Kullanıcılarınıza bir mesaj göstermek için duyuru oluşturun."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:92
+msgid "Create an embed"
+msgstr "Yerleştirme oluştur"
 
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:82
 msgid "Create an event to see how it performs here."
@@ -7136,7 +7204,7 @@ msgstr "Etkinlikleri, siparişleri, katılımcıları ve daha fazlasını oluşt
 msgid "Create and change events, tickets, questions and settings."
 msgstr "Etkinlik, bilet, soru ve ayar oluşturma ve değiştirme."
 
-#: src/components/routes/event/products.tsx:67
+#: src/components/routes/event/products.tsx:72
 msgid "Create and configure tickets and merchandise for sale."
 msgstr "Satış için bilet ve ürünler oluşturup yapılandırın."
 
@@ -7213,7 +7281,7 @@ msgstr "Tarih oluştur"
 msgid "Create discounts, access codes for hidden tickets, and special offers."
 msgstr "İndirimler, gizli biletler için erişim kodları ve özel teklifler oluşturun."
 
-#: src/components/modals/CreateEventModal/index.tsx:492
+#: src/components/modals/CreateEventModal/index.tsx:500
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:412
 #: src/components/routes/welcome/FirstEventStep.tsx:300
 msgid "Create event"
@@ -7237,7 +7305,7 @@ msgstr "Form oluştur"
 msgid "Create key"
 msgstr "Anahtar oluştur"
 
-#: src/components/forms/ProductForm/index.tsx:573
+#: src/components/forms/ProductForm/index.tsx:574
 msgid "Create more tickets or products to offer them as add-ons"
 msgstr "Ek ürün olarak sunabilmek için daha fazla bilet veya ürün oluşturun"
 
@@ -7264,7 +7332,7 @@ msgstr "Organizatör Oluştur"
 msgid "Create payment link"
 msgstr "Ödeme bağlantısı oluştur"
 
-#: src/components/modals/CreateProductModal/index.tsx:93
+#: src/components/modals/CreateProductModal/index.tsx:94
 msgid "Create Product"
 msgstr "Ürün Oluştur"
 
@@ -7295,7 +7363,7 @@ msgstr "Koltuk haritası oluştur"
 msgid "Create tax"
 msgstr "Vergi oluştur"
 
-#: src/components/forms/ProductForm/index.tsx:514
+#: src/components/forms/ProductForm/index.tsx:515
 msgid "Create Tax or Fee"
 msgstr "Vergi veya Ücret Oluştur"
 
@@ -7307,7 +7375,7 @@ msgstr "Şablon oluştur"
 msgid "Create the profile first, then add photos here."
 msgstr "Önce profili oluşturun, ardından fotoğrafları buraya ekleyin."
 
-#: src/components/modals/CreateProductModal/index.tsx:90
+#: src/components/modals/CreateProductModal/index.tsx:91
 msgid "Create Ticket or Product"
 msgstr "Bilet veya Ürün Oluştur"
 
@@ -7397,8 +7465,8 @@ msgid "CTA label is required"
 msgstr "Harekete geçirici düğme etiketi gerekli"
 
 #: src/components/forms/OrganizerForm/index.tsx:51
-#: src/components/modals/CreateEventModal/index.tsx:437
 #: src/components/modals/CreateEventModal/index.tsx:438
+#: src/components/modals/CreateEventModal/index.tsx:439
 #: src/components/modals/CreateOrganizerModal/index.tsx:50
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:194
 #: src/components/routes/admin/Dashboard/index.tsx:200
@@ -7609,7 +7677,7 @@ msgid "Dark"
 msgstr "Koyu"
 
 #: src/components/layouts/Admin/index.tsx:25
-#: src/components/layouts/Event/index.tsx:118
+#: src/components/layouts/Event/index.tsx:119
 #: src/components/routes/admin/Dashboard/index.tsx:332
 #: src/components/routes/event/OccurrencesTab/OccurrenceMenu.tsx:60
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:158
@@ -8208,13 +8276,17 @@ msgstr "Her kişi için teslimat durumu"
 msgid "Depth"
 msgstr "Derinlik"
 
+#: src/components/modals/CreateEventModal/index.tsx:477
+msgid "Describe your event to Claude or ChatGPT and it sets it up for you, tickets and all."
+msgstr "Etkinliğinizi Claude veya ChatGPT'ye anlatın, biletler dahil her şeyi sizin için kursun."
+
 #: src/components/common/WidgetEditor/SectionsPicker.tsx:32
 #: src/components/forms/ProductCategoryForm/index.tsx:29
-#: src/components/forms/ProductForm/index.tsx:406
-#: src/components/forms/ProductForm/index.tsx:412
+#: src/components/forms/ProductForm/index.tsx:407
+#: src/components/forms/ProductForm/index.tsx:413
 #: src/components/forms/QuestionForm/index.tsx:123
 #: src/components/forms/TaxAndFeeForm/index.tsx:106
-#: src/components/modals/CreateEventModal/index.tsx:351
+#: src/components/modals/CreateEventModal/index.tsx:352
 #: src/components/modals/DuplicateEventModal/index.tsx:252
 #: src/components/routes/admin/SpamEvents/index.tsx:321
 #: src/components/routes/event/Lineup/ScheduleBuilder/ScheduleItemModal.tsx:200
@@ -8317,13 +8389,13 @@ msgstr "Bu kapasiteyi devre dışı bırakmak satışları takip edecek ancak li
 #: src/components/common/DesignerShell/index.tsx:160
 #: src/components/common/SettingsPage/index.tsx:161
 #: src/components/common/WidgetEditor/index.tsx:94
-#: src/components/forms/ProductForm/ProductDrawer.tsx:60
+#: src/components/forms/ProductForm/ProductDrawer.tsx:62
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:46
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:751
 msgid "Discard"
 msgstr "Vazgeç"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:54
+#: src/components/forms/ProductForm/ProductDrawer.tsx:56
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:40
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:745
 msgid "Discard changes?"
@@ -8342,8 +8414,8 @@ msgid "Disclaimers, contact info or a thank-you note, on a single line"
 msgstr "Yasal uyarılar, iletişim bilgileri veya bir teşekkür notu, tek satırda"
 
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:118
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:32
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:99
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:35
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:114
 #: src/components/routes/settings/Security/SignInMethods.tsx:217
 #: src/components/routes/settings/Security/SignInMethods.tsx:251
 #: src/ee/crm/components/SmsSettings/index.tsx:216
@@ -8351,12 +8423,12 @@ msgstr "Yasal uyarılar, iletişim bilgileri veya bir teşekkür notu, tek satı
 msgid "Disconnect"
 msgstr "Bağlantıyı kes"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:103
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:118
 #: src/components/routes/settings/Security/SignInMethods.tsx:247
 msgid "Disconnect {0}"
 msgstr "{0} bağlantısını kes"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:27
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:30
 msgid "Disconnect {name}? It stops working with your account straight away."
 msgstr "{name} bağlantısı kesilsin mi? Hesabınızla hemen çalışmayı durdurur."
 
@@ -8417,6 +8489,11 @@ msgstr "Kurulum listesini gizle"
 msgid "Dismiss this message"
 msgstr "Bu mesajı kapat"
 
+#: src/components/common/AgentHint/index.tsx:39
+#: src/components/common/FeatureTip/index.tsx:127
+msgid "Dismiss tip"
+msgstr "İpucunu kapat"
+
 #: src/components/routes/admin/Announcements/index.tsx:158
 msgid "Dismissed"
 msgstr "Kapatıldı"
@@ -8441,8 +8518,8 @@ msgstr "Herhangi bir erişilebilirlik ihtiyacınız var mı?"
 msgid "Document Label"
 msgstr "Belge Etiketi"
 
-#: src/components/modals/CreateEventModal/index.tsx:225
-#: src/components/modals/CreateEventModal/index.tsx:418
+#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:419
 msgid "Doesn't repeat"
 msgstr "Tekrarlanmaz"
 
@@ -8471,7 +8548,7 @@ msgid "Don't let buyers leave a single empty seat"
 msgstr "Alıcıların tek bir boş koltuk bırakmasına izin verme"
 
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:469
-#: src/components/forms/ProductForm/index.tsx:302
+#: src/components/forms/ProductForm/index.tsx:303
 #: src/utilites/eventListingLabels.ts:22
 msgid "Donation"
 msgstr "Bağış"
@@ -8505,6 +8582,14 @@ msgstr "Kapıdaki ekibiniz gişe bağlantısı ve bir PIN ile giriş yapar; hesa
 #: src/ee/seating/components/lib/templates.ts:176
 msgid "Doors"
 msgstr "Kapılar"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:15
+msgid "Doors open today"
+msgstr "Kapılar bugün açılıyor"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:19
+msgid "Doors open tomorrow"
+msgstr "Kapılar yarın açılıyor"
 
 #: src/components/common/TwoFactor/RecoveryCodesDisplay.tsx:87
 msgid "Download"
@@ -8543,7 +8628,7 @@ msgstr "Elektronik tabloyu indir (.xlsx)"
 msgid "Downloading Invoice"
 msgstr "Fatura İndiriliyor"
 
-#: src/components/layouts/Event/index.tsx:261
+#: src/components/layouts/Event/index.tsx:262
 #: src/components/layouts/OrganizerLayout/index.tsx:298
 #: src/components/routes/admin/Announcements/index.tsx:134
 #: src/components/routes/admin/Announcements/index.tsx:482
@@ -8618,6 +8703,10 @@ msgstr "Koltuk sıraları çiz"
 #: src/components/routes/event/Lineup/ImportLineupModal.tsx:430
 msgid "Drop a spreadsheet here or click to choose"
 msgstr "Bir elektronik tabloyu buraya bırakın veya seçmek için tıklayın"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:91
+msgid "Drop a ticket widget, a buy button or your lineup into any site. It takes about two minutes."
+msgstr "Bilet widget'ını, satın alma düğmesini veya kadronuzu istediğiniz siteye ekleyin. Yaklaşık iki dakika sürer."
 
 #: src/components/common/CapacityHelp/index.tsx:31
 msgid "Drop-in"
@@ -8814,7 +8903,7 @@ msgstr "Her bilet kendi katılımcısına düzenlenir; doğru kişiye ulaşır v
 msgid "Each ticket keeps the price set on the ticket itself — only change it here if a band should cost more or less."
 msgstr "Her bilet, biletin kendisinde belirlenen fiyatı korur — yalnızca bir kategori daha fazla veya daha az tutmalıysa burada değiştirin."
 
-#: src/components/forms/ProductForm/index.tsx:392
+#: src/components/forms/ProductForm/index.tsx:393
 msgid "Each tier goes on sale only after the tiers above it sell out or end. Every tier except the last needs a quantity."
 msgstr "Her kademe yalnızca üstündeki kademeler tükendikten veya sona erdikten sonra satışa çıkar. Sonuncusu hariç her kademe için bir adet gerekir."
 
@@ -9005,8 +9094,8 @@ msgstr "Adı düzenle"
 msgid "Edit Order Details"
 msgstr "Sipariş Detaylarını Düzenle"
 
-#: src/components/modals/EditProductModal/index.tsx:117
 #: src/components/modals/EditProductModal/index.tsx:121
+#: src/components/modals/EditProductModal/index.tsx:125
 msgid "Edit Product"
 msgstr "Ürünü Düzenle"
 
@@ -9125,7 +9214,7 @@ msgstr "Uygun Giriş Listeleri"
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:70
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:82
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:390
-#: src/components/routes/settings/Profile/index.tsx:215
+#: src/components/routes/settings/Profile/index.tsx:219
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:89
 #: src/ee/crm/components/ImportSuppressionsModal/index.tsx:25
 #: src/ee/crm/components/NewCampaignModal/index.tsx:101
@@ -9181,17 +9270,17 @@ msgstr "E-posta Gövdesi"
 msgid "Email cancelled"
 msgstr "E-posta iptal edildi"
 
-#: src/components/routes/settings/Profile/index.tsx:128
+#: src/components/routes/settings/Profile/index.tsx:132
 msgid "Email change cancelled successfully"
 msgstr "E-posta değişikliği başarıyla iptal edildi"
 
-#: src/components/routes/settings/Profile/index.tsx:174
+#: src/components/routes/settings/Profile/index.tsx:178
 msgid "Email change pending"
 msgstr "E-posta değişikliği beklemede"
 
-#: src/components/layouts/Event/index.tsx:99
+#: src/components/layouts/Event/index.tsx:100
 #: src/components/layouts/OrganizerLayout/index.tsx:193
-#: src/components/routes/settings/Profile/index.tsx:136
+#: src/components/routes/settings/Profile/index.tsx:140
 msgid "Email confirmation resent successfully"
 msgstr "E-posta onayı başarıyla yeniden gönderildi"
 
@@ -9222,7 +9311,7 @@ msgstr "E-postayla gönder"
 msgid "Email me a link to set a password"
 msgstr "Şifre belirlemem için bana bir bağlantı gönder"
 
-#: src/components/routes/settings/Profile/index.tsx:264
+#: src/components/routes/settings/Profile/index.tsx:282
 msgid "Email me about new orders on the events I can access"
 msgstr "Erişebildiğim etkinliklerdeki yeni siparişler için bana e-posta gönder"
 
@@ -9234,7 +9323,7 @@ msgstr "{organizerName} kaynaklı haber ve güncellemeleri bana e-postayla gönd
 msgid "Email newsletter"
 msgstr "E-posta bülteni"
 
-#: src/components/routes/settings/Profile/index.tsx:154
+#: src/components/routes/settings/Profile/index.tsx:158
 msgid "Email not verified"
 msgstr "E-posta doğrulanmamış"
 
@@ -9242,7 +9331,7 @@ msgstr "E-posta doğrulanmamış"
 msgid "Email or text the people who opted in, and see how each campaign did."
 msgstr "İzin veren kişilere e-posta veya SMS gönderin ve her kampanyanın nasıl sonuç verdiğini görün."
 
-#: src/ee/crm/utilites/labels.ts:274
+#: src/ee/crm/utilites/labels.ts:276
 msgid "Email people who join a segment"
 msgstr "Segmente katılanlara e-posta gönderin"
 
@@ -9388,7 +9477,7 @@ msgstr "Limite ulaşıldığında ürün satışlarını durdurmak için bu kapa
 msgid "Enable this template for sending emails"
 msgstr "E-posta göndermek için bu şablonu etkinleştirin"
 
-#: src/components/forms/ProductForm/index.tsx:481
+#: src/components/forms/ProductForm/index.tsx:482
 msgid "Enable Waitlist"
 msgstr "Bekleme listesini etkinleştir"
 
@@ -9423,11 +9512,11 @@ msgstr "Bitiş gece yarısından sonra olabilir. Birden fazla kişiyi noktalı v
 msgid "End Date"
 msgstr "Bitiş Tarihi"
 
-#: src/components/modals/CreateEventModal/index.tsx:408
+#: src/components/modals/CreateEventModal/index.tsx:409
 msgid "End date and time"
 msgstr "Bitiş tarihi ve saati"
 
-#: src/components/modals/CreateEventModal/index.tsx:130
+#: src/components/modals/CreateEventModal/index.tsx:131
 #: src/components/modals/DuplicateEventModal/index.tsx:88
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:112
 msgid "End date must be after start date"
@@ -9452,7 +9541,7 @@ msgstr "{0} sona erdi"
 msgid "Ends"
 msgstr "Bitiş"
 
-#: src/components/modals/CreateEventModal/index.tsx:399
+#: src/components/modals/CreateEventModal/index.tsx:400
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:46
 msgid "Ends {0}"
 msgstr "{0} sona eriyor"
@@ -9698,7 +9787,7 @@ msgstr "E-posta değişikliğini onaylama hatası"
 msgid "Error loading logs"
 msgstr "Günlükler yüklenirken hata oluştu"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:98
+#: src/components/forms/ProductForm/ProductDrawer.tsx:100
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:890
 msgid "Esc to close"
 msgstr "Kapatmak için Esc"
@@ -9843,8 +9932,8 @@ msgstr "Etkinliğin tamamı"
 msgid "Event location & venue details"
 msgstr "Etkinlik konumu ve mekan detayları"
 
-#: src/components/modals/CreateEventModal/index.tsx:329
 #: src/components/modals/CreateEventModal/index.tsx:330
+#: src/components/modals/CreateEventModal/index.tsx:331
 #: src/components/routes/welcome/FirstEventStep.tsx:214
 msgid "Event name"
 msgstr "Etkinlik adı"
@@ -9853,7 +9942,7 @@ msgstr "Etkinlik adı"
 msgid "Event name is required"
 msgstr "Etkinlik adı gerekli"
 
-#: src/components/modals/CreateEventModal/index.tsx:117
+#: src/components/modals/CreateEventModal/index.tsx:118
 msgid "Event name should be less than 150 characters"
 msgstr "Etkinlik adı 150 karakterden az olmalıdır"
 
@@ -9866,7 +9955,7 @@ msgstr "Etkinlik Mevcut Değil"
 msgid "Event not live"
 msgstr "Etkinlik yayında değil"
 
-#: src/components/layouts/Event/index.tsx:329
+#: src/components/layouts/Event/index.tsx:330
 msgid "Event Page"
 msgstr "Etkinlik Sayfası"
 
@@ -9878,7 +9967,7 @@ msgstr "Etkinlik önizlemesi"
 msgid "Event restored successfully"
 msgstr "Etkinlik başarıyla geri yüklendi"
 
-#: src/components/layouts/Event/index.tsx:135
+#: src/components/layouts/Event/index.tsx:136
 #: src/components/routes/event/Settings/index.tsx:146
 msgid "Event Settings"
 msgstr "Etkinlik ayarları"
@@ -9887,13 +9976,13 @@ msgstr "Etkinlik ayarları"
 msgid "Event setup"
 msgstr "Etkinlik kurulumu"
 
-#: src/components/layouts/Event/index.tsx:223
+#: src/components/layouts/Event/index.tsx:224
 #: src/components/modals/PublishEventModal/index.tsx:153
 #: src/hooks/useEventActions.tsx:45
 msgid "Event status update failed. Please try again later"
 msgstr "Etkinlik durumu güncellenemedi. Lütfen daha sonra tekrar deneyin"
 
-#: src/components/layouts/Event/index.tsx:220
+#: src/components/layouts/Event/index.tsx:221
 #: src/hooks/useEventActions.tsx:42
 msgid "Event status updated"
 msgstr "Etkinlik durumu güncellendi"
@@ -9941,7 +10030,7 @@ msgstr "Etkinlik güncellendi"
 #: src/components/routes/events/Dashboard/index.tsx:81
 #: src/components/routes/organizer/Events/index.tsx:34
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:84
-#: src/components/routes/organizer/Reports/index.tsx:31
+#: src/components/routes/organizer/Reports/index.tsx:50
 #: src/ee/crm/components/ContactDrawer/index.tsx:175
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:61
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:141
@@ -10007,6 +10096,10 @@ msgstr "Her alanın kendi adı olmalı"
 msgid "Every band needs a name"
 msgstr "Her kategorinin bir adı olmalı"
 
+#: src/ee/crm/utilites/labels.ts:182
+msgid "Every campaign gets a quick automatic check before it goes out."
+msgstr "Her kampanya gönderilmeden önce hızlı bir otomatik kontrolden geçer."
+
 #: src/components/common/EmailTemplateEditor/CTAConfiguration.tsx:23
 msgid "Every email template must include a call-to-action button that links to the appropriate page"
 msgstr "Her e-posta şablonu uygun sayfaya bağlanan bir harekete geçirici düğme içermelidir"
@@ -10019,7 +10112,7 @@ msgstr "Her etkinliğin bir gişesi vardır"
 msgid "Every event has a check-in list"
 msgstr "Her etkinliğin bir check-in listesi vardır"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:201
+#: src/ee/crm/components/AudienceShell/index.tsx:206
 msgid "Every order, ticket, check-in and waitlist join, across all your events."
 msgstr "Tüm etkinliklerinizdeki her sipariş, bilet, check-in ve bekleme listesi kaydı."
 
@@ -10104,7 +10197,7 @@ msgstr "İzin veren herkes"
 msgid "Everyone who opted in to texts"
 msgstr "SMS'e izin veren herkes"
 
-#: src/components/forms/ProductForm/index.tsx:401
+#: src/components/forms/ProductForm/index.tsx:402
 msgid "Everything else — tap to edit"
 msgstr "Diğer her şey — düzenlemek için dokunun"
 
@@ -10228,7 +10321,7 @@ msgstr "CSV Dışa Aktar"
 msgid "Export failed. Please try again."
 msgstr "Dışa aktarma başarısız oldu. Lütfen tekrar deneyin."
 
-#: src/components/routes/event/products.tsx:91
+#: src/components/routes/event/products.tsx:96
 msgid "Export purchases"
 msgstr "Satın alımları dışa aktar"
 
@@ -10436,7 +10529,7 @@ msgid "Failed to export orders"
 msgstr "Siparişler dışa aktarılamadı"
 
 #: src/components/modals/ProductPurchasesModal/index.tsx:169
-#: src/components/routes/event/products.tsx:58
+#: src/components/routes/event/products.tsx:63
 msgid "Failed to export purchases. Please try again."
 msgstr "Satın alımlar dışa aktarılamadı. Lütfen tekrar deneyin."
 
@@ -10645,6 +10738,10 @@ msgstr "SSS"
 msgid "Fast payouts to your bank"
 msgstr "Bankanıza hızlı ödemeler"
 
+#: src/components/modals/CreateEventModal/index.tsx:476
+msgid "Faster with an AI assistant"
+msgstr "Yapay zekâ asistanıyla daha hızlı"
+
 #: src/components/routes/admin/Accounts/AccountDetail/AccountFeatureFlags.tsx:39
 msgid "Feature flag updated"
 msgstr "Özellik bayrağı güncellendi"
@@ -10657,6 +10754,10 @@ msgstr "Özellik bayrakları"
 #: src/components/routes/admin/FeatureFlags/index.tsx:127
 msgid "Feature Flags"
 msgstr "Özellik Bayrakları"
+
+#: src/components/routes/settings/Profile/index.tsx:267
+msgid "Feature tips"
+msgstr "Özellik ipuçları"
 
 #: src/components/routes/event/Lineup/LineupPreview.tsx:20
 #: src/utilites/lineup.ts:47
@@ -10705,7 +10806,7 @@ msgstr "Akış"
 
 #: src/components/common/InlineOrderSummary/index.tsx:164
 #: src/components/common/OrdersTable/index.tsx:235
-#: src/components/forms/ProductForm/index.tsx:502
+#: src/components/forms/ProductForm/index.tsx:503
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:88
 #: src/components/routes/settings/TaxesAndFees/index.tsx:126
 msgid "Fees"
@@ -10903,8 +11004,8 @@ msgstr "İlk Fatura Numarası"
 #: src/components/routes/event/Questions/CheckoutPreview.tsx:35
 #: src/components/routes/product-widget/CollectInformation/index.tsx:547
 #: src/components/routes/product-widget/CollectInformation/index.tsx:787
-#: src/components/routes/settings/Profile/index.tsx:199
-#: src/components/routes/settings/Profile/index.tsx:200
+#: src/components/routes/settings/Profile/index.tsx:203
+#: src/components/routes/settings/Profile/index.tsx:204
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:182
 #: src/components/routes/ticket-transfer/Claim/index.tsx:161
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:85
@@ -11138,7 +11239,7 @@ msgstr "Fuaye"
 #: src/components/common/OrderSummary/index.tsx:111
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:160
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:170
-#: src/components/forms/ProductForm/index.tsx:301
+#: src/components/forms/ProductForm/index.tsx:302
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:157
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:229
 #: src/ee/box-office/components/layouts/BoxOffice/AmountSheet.tsx:37
@@ -11385,6 +11486,10 @@ msgstr "GitHub"
 msgid "Give an existing member access"
 msgstr "Mevcut bir üyeye erişim ver"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:99
+msgid "Give each promoter, partner or channel its own tracking link and see exactly what each one brings in."
+msgstr "Her promotöre, iş ortağına veya kanala kendi izleme bağlantısını verin ve her birinin tam olarak ne getirdiğini görün."
+
 #: src/components/routes/event/Lineup/index.tsx:349
 msgid "Give everyone a time"
 msgstr "Herkese bir zaman verin"
@@ -11429,7 +11534,7 @@ msgstr "Daha sonra bulabilmek için bu SMS'e bir ad verin"
 msgid "Give this ticket to someone else. They get their own ticket and this one stops working."
 msgstr "Bu bileti başka birine verin. O kişi kendi biletini alır ve bu bilet çalışmaz."
 
-#: src/components/modals/CreateEventModal/index.tsx:114
+#: src/components/modals/CreateEventModal/index.tsx:115
 msgid "Give your event a name"
 msgstr "Etkinliğine bir ad ver"
 
@@ -11483,7 +11588,7 @@ msgstr "Programa git"
 msgid "Go to seating settings"
 msgstr "Koltuk ayarlarına git"
 
-#: src/components/layouts/Event/index.tsx:234
+#: src/components/layouts/Event/index.tsx:235
 #: src/components/layouts/OrganizerLayout/index.tsx:273
 #: src/ee/crm/components/routes/AudienceOverview/index.tsx:272
 #: src/ee/crm/components/routes/AudienceOverview/index.tsx:298
@@ -11514,6 +11619,10 @@ msgstr "Google Takvim"
 #: src/components/common/CheckIn/CheckInDescriptionModal.tsx:40
 msgid "Got it"
 msgstr "Anladım"
+
+#: src/components/common/FeatureTip/index.tsx:92
+msgid "Got it. We'll save the next tip for another day."
+msgstr "Tamam. Sonraki ipucunu başka bir güne saklıyoruz."
 
 #: src/ee/licensing/components/routes/admin/Licence/index.tsx:33
 #: src/ee/licensing/licenceNotice.ts:80
@@ -11577,7 +11686,7 @@ msgstr "Günlük brüt satışlar"
 msgid "Group by stage or room"
 msgstr "Sahneye veya odaya göre grupla"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:215
+#: src/ee/crm/components/AudienceShell/index.tsx:220
 msgid "Group people by what they did, then email the ones who opted in."
 msgstr "İnsanları yaptıklarına göre gruplayın, ardından izin verenlere e-posta gönderin."
 
@@ -11593,7 +11702,7 @@ msgstr "Listenizi bilet alıcılarının ötesine taşıyın. Herkes eklenmeden 
 msgid "Guest"
 msgstr "Misafir"
 
-#: src/components/layouts/Event/index.tsx:150
+#: src/components/layouts/Event/index.tsx:151
 msgid "Guest Management"
 msgstr "Misafir yönetimi"
 
@@ -11743,7 +11852,7 @@ msgstr "Hi.Events ücreti"
 msgid "Hi.Events hasn't verified this app. Only continue if you started connecting it yourself and you trust it."
 msgstr "Hi.Events bu uygulamayı doğrulamadı. Yalnızca bağlantıyı kendiniz başlattıysanız ve uygulamaya güveniyorsanız devam edin."
 
-#: src/components/routes/organizer/Reports/index.tsx:54
+#: src/components/routes/organizer/Reports/index.tsx:73
 msgid "Hi.Events platform fees and the VAT charged on them, payment by payment."
 msgstr "Hi.Events platform ücretleri ve bunlara uygulanan KDV, ödeme bazında."
 
@@ -11827,6 +11936,10 @@ msgstr "\"Promosyon kodunuz var mı?\" ifadesini gizle"
 msgid "Hide {label}"
 msgstr "{label} öğesini gizle"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:107
+msgid "Hide a ticket until someone enters a promo code. Handy for VIPs, crew or early access."
+msgstr "Biri promosyon kodu girene kadar bir bileti gizleyin. VIP'ler, ekip veya erken erişim için ideal."
+
 #: src/components/common/AdvancedOptions/index.tsx:28
 msgid "Hide advanced options"
 msgstr "Gelişmiş seçenekleri gizle"
@@ -11869,19 +11982,19 @@ msgstr "Hi.Events markasını gizle"
 msgid "Hide Preview"
 msgstr "Önizlemeyi gizle"
 
-#: src/components/forms/ProductForm/index.tsx:445
+#: src/components/forms/ProductForm/index.tsx:446
 msgid "Hide product after sale end date"
 msgstr "Satış bitiş tarihinden sonra ürünü gizle"
 
-#: src/components/forms/ProductForm/index.tsx:442
+#: src/components/forms/ProductForm/index.tsx:443
 msgid "Hide product before sale start date"
 msgstr "Satış başlama tarihinden önce ürünü gizle"
 
-#: src/components/forms/ProductForm/index.tsx:622
+#: src/components/forms/ProductForm/index.tsx:623
 msgid "Hide product unless user has applicable promo code"
 msgstr "Kullanıcının uygun promosyon kodu yoksa ürünü gizle"
 
-#: src/components/forms/ProductForm/index.tsx:461
+#: src/components/forms/ProductForm/index.tsx:462
 msgid "Hide product when sold out"
 msgstr "Tükendiğinde ürünü gizle"
 
@@ -11901,7 +12014,7 @@ msgstr "Tarihi gizle"
 msgid "Hide this category?"
 msgstr "Bu kategori gizlensin mi?"
 
-#: src/components/forms/ProductForm/index.tsx:627
+#: src/components/forms/ProductForm/index.tsx:628
 msgid "Hide this product from customers"
 msgstr "Bu ürünü müşterilerden gizle"
 
@@ -11917,15 +12030,15 @@ msgstr "Tükenenleri gizler"
 msgid "Hiding a product will prevent users from seeing it on the event page."
 msgstr "Bir ürünü gizlemek, kullanıcıların onu etkinlik sayfasında görmesini engeller."
 
-#: src/components/forms/ProductForm/index.tsx:585
+#: src/components/forms/ProductForm/index.tsx:586
 msgid "Highlight"
 msgstr "Vurgula"
 
-#: src/components/forms/ProductForm/index.tsx:599
+#: src/components/forms/ProductForm/index.tsx:600
 msgid "Highlight Message"
 msgstr "Vurgu Mesajı"
 
-#: src/components/forms/ProductForm/index.tsx:592
+#: src/components/forms/ProductForm/index.tsx:593
 msgid "Highlight this product"
 msgstr "Bu ürünü vurgula"
 
@@ -11934,7 +12047,7 @@ msgstr "Bu ürünü vurgula"
 msgid "Highlighted"
 msgstr "Vurgulandı"
 
-#: src/components/forms/ProductForm/index.tsx:593
+#: src/components/forms/ProductForm/index.tsx:594
 msgid "Highlighted products will have a different background color to make them stand out on the event page."
 msgstr "Vurgulanan ürünler, etkinlik sayfasında öne çıkmaları için farklı bir arka plan rengine sahip olacaktır."
 
@@ -11960,7 +12073,7 @@ msgstr "{dateCount} tarihte {0} koltuğu beklet"
 msgid "Hold places for"
 msgstr "Yerleri şu süre ayır"
 
-#: src/components/forms/ProductForm/index.tsx:645
+#: src/components/forms/ProductForm/index.tsx:646
 msgid "Holders can transfer this ticket"
 msgstr "Sahipler bu bileti devredebilir"
 
@@ -11969,7 +12082,7 @@ msgstr "Sahipler bu bileti devredebilir"
 msgid "Homepage Design"
 msgstr "Ana Sayfa Tasarımı"
 
-#: src/components/layouts/Event/index.tsx:137
+#: src/components/layouts/Event/index.tsx:138
 #: src/components/layouts/OrganizerLayout/index.tsx:173
 msgid "Homepage Designer"
 msgstr "Ana Sayfa Tasarımcısı"
@@ -12191,7 +12304,7 @@ msgstr "Widget görünmüyorsa, bir güvenlik eklentisi komut dosyalarını kald
 msgid "If you cancel within 30 days, access comes back, but your events stay unpublished until you publish them again."
 msgstr "30 gün içinde iptal ederseniz erişiminiz geri gelir, ancak etkinlikleriniz siz yeniden yayınlayana kadar yayından kaldırılmış olarak kalır."
 
-#: src/components/routes/settings/Profile/index.tsx:179
+#: src/components/routes/settings/Profile/index.tsx:183
 msgid "If you did not request this change, please immediately change your password."
 msgstr "Bu değişikliği talep etmediyseniz, lütfen hemen şifrenizi değiştirin."
 
@@ -12525,7 +12638,7 @@ msgstr "Anında Stripe ödemeleri"
 msgid "Instructions"
 msgstr "Talimatlar"
 
-#: src/components/layouts/Event/index.tsx:165
+#: src/components/layouts/Event/index.tsx:166
 #: src/components/layouts/OrganizerLayout/index.tsx:181
 #: src/components/modals/DuplicateEventModal/index.tsx:165
 msgid "Integrations"
@@ -12849,7 +12962,7 @@ msgstr "Yeni bitti"
 msgid "Keep connection"
 msgstr "Bağlantıyı koru"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:60
+#: src/components/forms/ProductForm/ProductDrawer.tsx:62
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:46
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:751
 msgid "Keep editing"
@@ -12916,7 +13029,7 @@ msgstr "Anahtarlar oturum açamaz; ekibinizi, ödemelerinizi, profilinizi veya g
 msgid "Keys that never expire stay valid until you revoke them. Only use this for servers you control."
 msgstr "Süresi hiç dolmayan anahtarlar siz iptal edene kadar geçerli kalır. Bunu yalnızca kontrolünüzdeki sunucular için kullanın."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:207
+#: src/ee/crm/components/AudienceShell/index.tsx:212
 msgid "Know who comes back"
 msgstr "Kimin geri geldiğini bilin"
 
@@ -12953,7 +13066,7 @@ msgstr "Yatay"
 #: src/components/common/WidgetEditor/BehaviourPanel.tsx:41
 #: src/components/modals/CreateAttendeeModal/index.tsx:240
 #: src/components/modals/ManageAttendeeModal/index.tsx:197
-#: src/components/routes/settings/Profile/index.tsx:227
+#: src/components/routes/settings/Profile/index.tsx:231
 msgid "Language"
 msgstr "Dil"
 
@@ -13013,7 +13126,7 @@ msgstr "Son 7 gün"
 msgid "Last 90 days"
 msgstr "Son 90 gün"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:92
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:107
 #: src/components/routes/settings/Team/index.tsx:220
 #: src/components/routes/settings/Team/MemberRow.tsx:165
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:59
@@ -13038,8 +13151,8 @@ msgstr "Son onay"
 #: src/components/modals/ManageAttendeeModal/index.tsx:245
 #: src/components/modals/ManageOrderModal/index.tsx:299
 #: src/components/routes/event/Questions/CheckoutPreview.tsx:36
-#: src/components/routes/settings/Profile/index.tsx:206
-#: src/components/routes/settings/Profile/index.tsx:207
+#: src/components/routes/settings/Profile/index.tsx:210
+#: src/components/routes/settings/Profile/index.tsx:211
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:189
 #: src/components/routes/ticket-transfer/Claim/index.tsx:162
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:86
@@ -13202,6 +13315,10 @@ msgstr "Sol kanat"
 msgid "Length"
 msgstr "Uzunluk"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:72
+msgid "Let attendees pass a ticket to a friend, or resell it through your event page. The seller is refunded automatically."
+msgstr "Katılımcılar biletlerini bir arkadaşlarına devretsin ya da etkinlik sayfanız üzerinden yeniden satsın. Satıcıya otomatik olarak iade yapılır."
+
 #: src/ee/seating/components/routes/event/Seating/SeatingRulesCard.tsx:46
 msgid "Let buyers change their seat after booking"
 msgstr "Alıcıların rezervasyondan sonra koltuk değiştirmesine izin ver"
@@ -13254,6 +13371,10 @@ msgstr "Ekibinizin Okta, Microsoft Entra ID veya Google Workspace ile giriş yap
 #: src/ee/sso/components/SingleSignOn/SsoSetupDrawer.tsx:69
 msgid "Let your team sign in with your identity provider"
 msgstr "Ekibinizin kimlik sağlayıcınızla giriş yapmasına izin verin"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:117
+msgid "Let your tiers release themselves"
+msgstr "Fiyat seviyeleriniz kendiliğinden açılsın"
 
 #: src/components/routes/admin/FeatureFlags/featureFlagLabels.ts:19
 msgid "Lets accounts connect their identity provider, verify email domains and require single sign-on."
@@ -13352,7 +13473,7 @@ msgstr "Kadro"
 msgid "Lineup & schedule"
 msgstr "Sanatçılar ve program"
 
-#: src/components/layouts/Event/index.tsx:136
+#: src/components/layouts/Event/index.tsx:137
 #: src/components/routes/event/Lineup/index.tsx:58
 msgid "Lineup & Schedule"
 msgstr "Kadro ve Program"
@@ -13472,7 +13593,7 @@ msgstr "İlan kapatıldı. Satıcıya e-posta gönderildi."
 msgid "Listing withdrawn. Your ticket works again."
 msgstr "İlan geri çekildi. Biletiniz yeniden geçerli."
 
-#: src/components/layouts/Event/index.tsx:263
+#: src/components/layouts/Event/index.tsx:264
 #: src/components/layouts/OrganizerLayout/index.tsx:300
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:122
 #: src/components/routes/event/Lineup/EventStatusBadge.tsx:8
@@ -13638,6 +13759,10 @@ msgstr "Erişimi mi kaybettiniz?"
 #: src/components/routes/settings/Security/index.tsx:200
 msgid "Lost your phone or switching apps? Turn it off, then on again to connect a new authenticator."
 msgstr "Telefonunuzu mu kaybettiniz veya uygulama mı değiştiriyorsunuz? Yeni bir kimlik doğrulayıcı bağlamak için kapatıp tekrar açın."
+
+#: src/components/modals/CreateProductModal/index.tsx:101
+msgid "Lots of tickets to add?"
+msgstr "Eklenecek çok bilet mi var?"
 
 #: src/ee/seating/components/routes/organizer/SeatMaps/index.tsx:66
 msgid "Main auditorium"
@@ -13881,7 +14006,7 @@ msgstr "Maks Alıcı / Mesaj"
 msgid "Maximum {cap} per order"
 msgstr "Sipariş başına en fazla {cap}"
 
-#: src/components/forms/ProductForm/index.tsx:539
+#: src/components/forms/ProductForm/index.tsx:540
 msgid "Maximum Per Order"
 msgstr "Sipariş Başına Maksimum"
 
@@ -14012,7 +14137,7 @@ msgid "Message Sent"
 msgstr "Mesaj Gönderildi"
 
 #: src/components/layouts/Admin/index.tsx:30
-#: src/components/layouts/Event/index.tsx:154
+#: src/components/layouts/Event/index.tsx:155
 #: src/components/routes/event/messages.tsx:235
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:146
 msgid "Messages"
@@ -14052,11 +14177,11 @@ msgstr "Asma kat ayakta"
 msgid "Min {min} per order"
 msgstr "Sipariş başına en az {min}"
 
-#: src/components/forms/ProductForm/index.tsx:537
+#: src/components/forms/ProductForm/index.tsx:538
 msgid "Minimum Per Order"
 msgstr "Sipariş Başına Minimum"
 
-#: src/components/forms/ProductForm/index.tsx:324
+#: src/components/forms/ProductForm/index.tsx:325
 msgid "Minimum Price"
 msgstr "Minimum Fiyat"
 
@@ -14368,7 +14493,7 @@ msgstr "Biletlerim"
 #: src/components/forms/CheckInListForm/index.tsx:100
 #: src/components/forms/ProductCategoryForm/index.tsx:15
 #: src/components/forms/ProductCategoryForm/index.tsx:16
-#: src/components/forms/ProductForm/index.tsx:208
+#: src/components/forms/ProductForm/index.tsx:209
 #: src/components/forms/TaxAndFeeForm/index.tsx:62
 #: src/components/modals/DuplicateEventModal/index.tsx:223
 #: src/components/routes/admin/Configurations/index.tsx:224
@@ -14378,7 +14503,7 @@ msgstr "Biletlerim"
 #: src/components/routes/organizer/People/index.tsx:119
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:368
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:226
-#: src/components/routes/settings/Profile/index.tsx:195
+#: src/components/routes/settings/Profile/index.tsx:199
 #: src/ee/box-office/components/forms/BoxOfficeForm/index.tsx:91
 #: src/ee/crm/components/routes/AudienceAutomations/AutomationModal.tsx:156
 #: src/ee/crm/components/routes/AudienceCampaign/index.tsx:571
@@ -14476,7 +14601,7 @@ msgstr "hiç"
 #: src/components/common/PromoCodeTable/index.tsx:119
 #: src/components/common/WebhookTable/index.tsx:160
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:22
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:93
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:108
 #: src/components/routes/settings/Team/MemberRow.tsx:166
 msgid "Never"
 msgstr "Asla"
@@ -14533,7 +14658,7 @@ msgstr "Engellenmiş olarak eklenen yeni kişiler"
 msgid "New email campaign"
 msgstr "Yeni e-posta kampanyası"
 
-#: src/components/modals/CreateEventModal/index.tsx:281
+#: src/components/modals/CreateEventModal/index.tsx:282
 msgid "New event"
 msgstr "Yeni etkinlik"
 
@@ -14572,7 +14697,7 @@ msgstr "Yeni etiket"
 msgid "New location"
 msgstr "Yeni konum"
 
-#: src/components/routes/settings/Profile/index.tsx:263
+#: src/components/routes/settings/Profile/index.tsx:281
 msgid "New order emails"
 msgstr "Yeni sipariş e-postaları"
 
@@ -14584,8 +14709,8 @@ msgstr "Yeni siparişler kitlenize zaten kendiliğinden eklenir. Bir şey günce
 msgid "New orders won't overwrite a name you set here."
 msgstr "Yeni siparişler burada belirlediğiniz adın üzerine yazmaz."
 
-#: src/components/modals/CreateEventModal/index.tsx:254
-#: src/components/modals/CreateEventModal/index.tsx:274
+#: src/components/modals/CreateEventModal/index.tsx:255
+#: src/components/modals/CreateEventModal/index.tsx:275
 msgid "New organizer"
 msgstr "Yeni organizatör"
 
@@ -14716,7 +14841,7 @@ msgstr "Sonraki gönderim: {at}, {title} ({date}) sona erdikten sonra."
 msgid "Next send: {at}, before {title} on {date}."
 msgstr "Sonraki gönderim: {at}, {title} ({date}) öncesinde."
 
-#: src/components/modals/CreateEventModal/index.tsx:475
+#: src/components/modals/CreateEventModal/index.tsx:483
 msgid "Next, you'll add tickets and set up your event page."
 msgstr "Sırada bilet eklemek ve etkinlik sayfanı ayarlamak var."
 
@@ -14736,6 +14861,10 @@ msgstr "Sonraki: ödeme"
 #: src/components/routes/product-widget/Payment/index.tsx:121
 msgid "Next: review your order"
 msgstr "Sonraki: siparişinizi gözden geçirin"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:45
+msgid "Nice problem to have. Turn on the waitlist so people can queue for a spot instead of leaving empty-handed."
+msgstr "Güzel bir sorun. Bekleme listesini açın, insanlar eli boş dönmek yerine bir yer için sıraya girebilsin."
 
 #: src/constants/eventCategories.ts:4
 msgid "Nightlife"
@@ -14913,7 +15042,7 @@ msgstr "Bu dönemde tamamlanmış sipariş yok"
 msgid "No configurations found"
 msgstr "Yapılandırma bulunamadı"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:61
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:76
 msgid "No connected apps"
 msgstr "Bağlı uygulama yok"
 
@@ -15102,11 +15231,11 @@ msgstr "Önümüzdeki 7 gün içinde başlayan canlı etkinlik yok"
 msgid "No logs found"
 msgstr "Günlük bulunamadı"
 
-#: src/ee/crm/utilites/labels.ts:233
+#: src/ee/crm/utilites/labels.ts:235
 msgid "No longer opted in to marketing emails"
 msgstr "Artık pazarlama e-postalarına izni yok"
 
-#: src/ee/crm/utilites/labels.ts:233
+#: src/ee/crm/utilites/labels.ts:235
 msgid "No longer opted in to text messages, or their number changed"
 msgstr "Artık SMS'e izni yok veya numarası değişti"
 
@@ -15286,7 +15415,7 @@ msgstr "Okuyucu yok (yalnızca nakit)"
 msgid "No reader is online. Check the reader's power and Wi-Fi, then reload this page."
 msgstr "Hiçbir okuyucu çevrimiçi değil. Okuyucunun gücünü ve Wi-Fi'ını kontrol edip sayfayı yenileyin."
 
-#: src/ee/crm/utilites/labels.ts:265
+#: src/ee/crm/utilites/labels.ts:267
 msgid "No reason was recorded"
 msgstr "Sebep kaydedilmedi"
 
@@ -15562,7 +15691,7 @@ msgstr "Ekibinizde henüz doğrulanmış bir alan adı kullanan kimse yok. Böyl
 msgid "Nobody selected has the {tag} tag"
 msgstr "Seçilenlerin hiçbirinde {tag} etiketi yok"
 
-#: src/ee/crm/utilites/labels.ts:201
+#: src/ee/crm/utilites/labels.ts:203
 msgid "Nobody this automation was meant for had opted in to marketing emails, so nothing was sent."
 msgstr "Bu otomasyonun hedeflediği kişilerden hiçbiri pazarlama e-postalarına izin vermemişti, bu yüzden hiçbir şey gönderilmedi."
 
@@ -15575,7 +15704,7 @@ msgstr "Henüz kimse yok"
 msgid "Nobody yet. Search your saved profiles or type a new name above."
 msgstr "Henüz kimse yok. Kayıtlı profillerinizde arayın veya yukarıya yeni bir isim yazın."
 
-#: src/ee/crm/utilites/labels.ts:218
+#: src/ee/crm/utilites/labels.ts:220
 msgid "Nobody you chose could receive this campaign at its scheduled time, so it's back in your drafts. Choose who to send it to and try again."
 msgstr "Seçtiğiniz kişilerden hiçbiri planlanan zamanda bu kampanyayı alamadı, bu yüzden kampanya taslaklarınıza geri döndü. Kime göndereceğinizi seçip tekrar deneyin."
 
@@ -15957,7 +16086,7 @@ msgstr "Tarih"
 msgid "Occurrence Cancelled"
 msgstr "Tarih iptal edildi"
 
-#: src/components/layouts/Event/index.tsx:131
+#: src/components/layouts/Event/index.tsx:132
 #: src/components/routes/event/OccurrencesTab/index.tsx:498
 msgid "Occurrence Schedule"
 msgstr "Tarih programı"
@@ -16001,6 +16130,10 @@ msgstr "Kapalı"
 #: src/components/modals/OfferWaitlistModal/index.tsx:229
 msgid "Offer"
 msgstr "Teklif Et"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:127
+msgid "Offer merch, parking or drink tokens as add-ons, right in checkout."
+msgstr "Hatıra ürünleri, otopark veya içecek jetonlarını doğrudan ödeme adımında ek ürün olarak sunun."
 
 #: src/components/common/WaitlistTable/index.tsx:80
 msgid "Offer Spot"
@@ -16113,7 +16246,7 @@ msgstr "ayın {position} {day} günü"
 msgid "On the day"
 msgstr "Etkinlik günü"
 
-#: src/components/forms/ProductForm/index.tsx:452
+#: src/components/forms/ProductForm/index.tsx:453
 msgid "On the event page"
 msgstr "Etkinlik sayfasında"
 
@@ -16145,15 +16278,15 @@ msgstr "Organizatör sayfanızda"
 msgid "On your phone? Open in authenticator app"
 msgstr "Telefonunuzda mısınız? Kimlik doğrulama uygulamasında aç"
 
-#: src/ee/crm/utilites/labels.ts:324
+#: src/ee/crm/utilites/labels.ts:326
 msgid "Once a day · {audience}"
 msgstr "Günde bir kez · {audience}"
 
-#: src/ee/crm/utilites/labels.ts:285
+#: src/ee/crm/utilites/labels.ts:287
 msgid "Once a day, email regulars who haven't booked in six months. Nobody gets it more than twice a year."
 msgstr "Günde bir kez, altı aydır rezervasyon yapmayan müdavimlere e-posta gönderin. Kimse bunu yılda iki defadan fazla almaz."
 
-#: src/ee/crm/utilites/labels.ts:286
+#: src/ee/crm/utilites/labels.ts:288
 msgid "Once a day, welcome people who booked with you for the first time. Each person gets it once."
 msgstr "Günde bir kez, sizden ilk kez rezervasyon yapanlara hoş geldiniz deyin. Her kişi bunu bir kez alır."
 
@@ -16187,7 +16320,7 @@ msgstr "Tek sütun, yukarıdan aşağıya"
 
 #: src/components/common/WidgetEditor/CustomiseGroups.tsx:97
 #: src/components/common/WidgetEditor/CustomiseGroups.tsx:118
-#: src/components/modals/CreateEventModal/index.tsx:225
+#: src/components/modals/CreateEventModal/index.tsx:226
 msgid "One date"
 msgstr "Tek tarih"
 
@@ -16199,12 +16332,16 @@ msgstr "Son bir adım"
 msgid "One of these addresses marked a campaign as spam, so the merged contact won't receive campaigns."
 msgstr "Bu adreslerden biri bir kampanyayı spam olarak işaretledi, bu nedenle birleştirilen kişi kampanya almayacak."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:27
+msgid "One of your dates is filling up"
+msgstr "Tarihlerinizden biri doluyor"
+
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:57
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:69
 msgid "One pool shared by every date."
 msgstr "Tüm tarihlerin paylaştığı tek bir havuz."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:200
+#: src/ee/crm/components/AudienceShell/index.tsx:205
 msgid "One profile per person"
 msgstr "Kişi başına tek profil"
 
@@ -16274,7 +16411,7 @@ msgstr "Sadece {capacity} kaldı"
 msgid "Only {keptEmail} decides marketing consent, and it isn't subscribed, so the merged contact won't receive campaigns. Keep the other contact to keep them subscribed."
 msgstr "Pazarlama iznini yalnızca {keptEmail} belirler ve bu adres abone değil, bu nedenle birleştirilen kişi kampanya almayacak. Abone kalması için diğer kişiyi tutun."
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:130
+#: src/components/forms/ProductForm/ProductDrawer.tsx:134
 msgid "Only a name is required — everything else has sensible defaults"
 msgstr "Yalnızca bir ad gerekir — diğer her şeyin makul varsayılanları var"
 
@@ -16298,7 +16435,7 @@ msgstr "Bu ayarları yalnızca hesap yöneticileri değiştirebilir."
 msgid "Only admins can manage team access."
 msgstr "Ekip erişimini yalnızca yöneticiler yönetebilir."
 
-#: src/components/forms/ProductForm/index.tsx:560
+#: src/components/forms/ProductForm/index.tsx:561
 msgid "Only available as an add-on"
 msgstr "Yalnızca ek ürün olarak sunulur"
 
@@ -16452,6 +16589,7 @@ msgstr "Aç"
 msgid "Open and click rates are a share of delivered emails and only cover streams with tracking turned on. Hard bounces are highlighted at 2% or more."
 msgstr "Açılma ve tıklanma oranları teslim edilen e-postalara göre hesaplanır ve yalnızca izlemenin açık olduğu akışları kapsar. Kalıcı geri dönmeler %2 ve üzerinde vurgulanır."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:83
 #: src/ee/crm/components/EventDashboardAudience/index.tsx:163
 msgid "Open Audience"
 msgstr "Kitleyi aç"
@@ -16471,6 +16609,10 @@ msgstr "Check-in'i aç"
 #: src/components/routes/event/CheckInLists/index.tsx:58
 msgid "Open Check-In"
 msgstr "Check-In'i Aç"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:54
+msgid "Open check-in lists"
+msgstr "Giriş listelerini aç"
 
 #: src/components/common/CheckInListList/index.tsx:167
 #: src/components/common/CheckInListTable/index.tsx:165
@@ -16534,6 +16676,10 @@ msgstr "Zaman çizelgesini aç"
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:173
 msgid "Open your authenticator app, tap the + button and scan the code."
 msgstr "Kimlik doğrulama uygulamanızı açın, + düğmesine dokunun ve kodu tarayın."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:119
+msgid "Open your tickets"
+msgstr "Biletleri aç"
 
 #: src/components/routes/admin/EmailDelivery/index.tsx:97
 #: src/ee/crm/components/routes/AudienceCampaign/Recipients.tsx:37
@@ -16607,7 +16753,7 @@ msgstr "Abonelikten çıktı"
 msgid "Opted out of text messages"
 msgstr "SMS aboneliğinden çıktı"
 
-#: src/ee/crm/utilites/labels.ts:231
+#: src/ee/crm/utilites/labels.ts:233
 msgid "Opted out of text messages before it reached them"
 msgstr "Kendisine ulaşmadan önce SMS aboneliğinden çıktı"
 
@@ -16820,7 +16966,7 @@ msgstr "Sipariş sahipleri"
 msgid "Order ID"
 msgstr "Sipariş Kimliği"
 
-#: src/components/forms/ProductForm/index.tsx:531
+#: src/components/forms/ProductForm/index.tsx:532
 msgid "Order limits"
 msgstr "Sipariş sınırları"
 
@@ -16929,7 +17075,7 @@ msgstr "sipariş"
 #: src/components/common/OccurrenceAttendeesAndOrders/index.tsx:65
 #: src/components/common/WidgetEditor/WidgetStats.tsx:16
 #: src/components/layouts/Admin/index.tsx:29
-#: src/components/layouts/Event/index.tsx:145
+#: src/components/layouts/Event/index.tsx:146
 #: src/components/modals/ManageOccurrenceModal/index.tsx:183
 #: src/components/routes/admin/Attribution/index.tsx:140
 #: src/components/routes/admin/Dashboard/index.tsx:224
@@ -16998,7 +17144,7 @@ msgstr "Organizasyon Adı"
 #: src/components/common/TeamAccessFields/index.tsx:96
 #: src/components/common/WidgetEditor/SectionsPicker.tsx:36
 #: src/components/layouts/EventHomepage/index.tsx:219
-#: src/components/modals/CreateEventModal/index.tsx:270
+#: src/components/modals/CreateEventModal/index.tsx:271
 #: src/components/routes/admin/SpamEvents/index.tsx:147
 #: src/components/routes/admin/SpamEvents/index.tsx:331
 #: src/components/routes/events/Dashboard/index.tsx:116
@@ -17014,7 +17160,7 @@ msgstr "Organizatör"
 msgid "Organizer archived successfully"
 msgstr "Organizatör başarıyla arşivlendi"
 
-#: src/components/layouts/Event/index.tsx:111
+#: src/components/layouts/Event/index.tsx:112
 #: src/components/layouts/OrganizerLayout/index.tsx:113
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:158
 msgid "Organizer Dashboard"
@@ -17152,7 +17298,7 @@ msgstr "Özel ayar kaldırıldı"
 msgid "Override the global default for this account."
 msgstr "Bu hesap için genel varsayılanı geçersiz kıl."
 
-#: src/components/layouts/Event/index.tsx:117
+#: src/components/layouts/Event/index.tsx:118
 #: src/components/layouts/OrganizerLayout/index.tsx:131
 msgid "Overview"
 msgstr "Genel Bakış"
@@ -17204,7 +17350,7 @@ msgstr "Sayfa: {pageCount}"
 msgid "paid"
 msgstr "ödendi"
 
-#: src/components/forms/ProductForm/index.tsx:300
+#: src/components/forms/ProductForm/index.tsx:301
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:439
 msgid "Paid"
 msgstr "Ödendi"
@@ -17575,7 +17721,7 @@ msgstr "Bekleyen davetler"
 msgid "Pending review"
 msgstr "İnceleme bekliyor"
 
-#: src/components/layouts/Event/index.tsx:259
+#: src/components/layouts/Event/index.tsx:260
 #: src/components/routes/admin/Messages/index.tsx:270
 #: src/utilites/eventSummary.ts:28
 msgid "Pending Review"
@@ -17904,6 +18050,10 @@ msgstr "Plan"
 msgid "Planning an event?"
 msgstr "Bir etkinlik mi planlıyorsunuz?"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:71
+msgid "Plans change. Tickets can too."
+msgstr "Planlar değişir. Biletler de değişebilir."
+
 #: src/ee/licensing/components/routes/admin/Licence/index.tsx:50
 msgid "Platform"
 msgstr "Platform"
@@ -17921,7 +18071,7 @@ msgstr "Platform ücreti"
 msgid "Platform fee of {0} deducted from your payout"
 msgstr "Ödemenizden {0} platform ücreti düşülür"
 
-#: src/components/routes/organizer/Reports/index.tsx:53
+#: src/components/routes/organizer/Reports/index.tsx:72
 msgid "Platform fees"
 msgstr "Platform ücretleri"
 
@@ -17953,7 +18103,7 @@ msgstr "Lütfen e-posta ve şifrenizi kontrol edin ve tekrar deneyin"
 msgid "Please check your email is valid"
 msgstr "Lütfen e-postanızın geçerli olduğunu kontrol edin"
 
-#: src/components/routes/settings/Profile/index.tsx:149
+#: src/components/routes/settings/Profile/index.tsx:153
 msgid "Please check your email to confirm your email address"
 msgstr "E-posta adresinizi onaylamak için lütfen e-postanızı kontrol edin"
 
@@ -18152,8 +18302,8 @@ msgstr "Şunun için ödeme önizlemesi"
 msgid "Preview as"
 msgstr "Şu kişi olarak önizle"
 
-#: src/components/layouts/Event/index.tsx:322
-#: src/components/layouts/Event/index.tsx:326
+#: src/components/layouts/Event/index.tsx:323
+#: src/components/layouts/Event/index.tsx:327
 msgid "Preview Event page"
 msgstr "Etkinlik sayfasını önizle"
 
@@ -18191,7 +18341,7 @@ msgstr "Önceki fotoğraf"
 
 #: src/components/common/AttendeeTicket/index.tsx:156
 #: src/components/common/ProductsTable/index.tsx:93
-#: src/components/forms/ProductForm/index.tsx:324
+#: src/components/forms/ProductForm/index.tsx:325
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:173
 msgid "Price"
 msgstr "Fiyat"
@@ -18232,11 +18382,11 @@ msgstr "Bu tarihteki fiyat"
 msgid "Price Tier"
 msgstr "Fiyat kademesi"
 
-#: src/components/forms/ProductForm/index.tsx:357
+#: src/components/forms/ProductForm/index.tsx:358
 msgid "Price Tiers"
 msgstr "Fiyat Kademeleri"
 
-#: src/components/forms/ProductForm/index.tsx:292
+#: src/components/forms/ProductForm/index.tsx:293
 msgid "Pricing"
 msgstr "Fiyatlandırma"
 
@@ -18321,7 +18471,7 @@ msgstr "Sipariş işleniyor"
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:442
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:580
 #: src/components/common/WaitlistTable/index.tsx:167
-#: src/components/forms/ProductForm/index.tsx:239
+#: src/components/forms/ProductForm/index.tsx:240
 #: src/components/modals/ManageAttendeeModal/index.tsx:254
 #: src/components/modals/OfferWaitlistModal/index.tsx:169
 #: src/components/routes/event/orders.tsx:68
@@ -18333,7 +18483,7 @@ msgstr "Ürün"
 msgid "Product answers"
 msgstr "Ürün yanıtları"
 
-#: src/components/forms/ProductForm/index.tsx:278
+#: src/components/forms/ProductForm/index.tsx:279
 msgid "Product Category"
 msgstr "Ürün Kategorisi"
 
@@ -18353,7 +18503,7 @@ msgstr "Ürün Silindi"
 msgid "Product deleted successfully"
 msgstr "Ürün başarıyla silindi"
 
-#: src/components/forms/ProductForm/index.tsx:309
+#: src/components/forms/ProductForm/index.tsx:310
 msgid "Product Price Type"
 msgstr "Ürün Fiyat Türü"
 
@@ -18377,8 +18527,8 @@ msgstr "Ürün ayarları başarıyla kaydedildi"
 msgid "Product Tier"
 msgstr "Ürün Katmanı"
 
-#: src/components/forms/ProductForm/index.tsx:224
-#: src/components/forms/ProductForm/index.tsx:267
+#: src/components/forms/ProductForm/index.tsx:225
+#: src/components/forms/ProductForm/index.tsx:268
 msgid "Product Type"
 msgstr "Ürün Türü"
 
@@ -18386,7 +18536,7 @@ msgstr "Ürün Türü"
 msgid "Product Updated"
 msgstr "Ürün Güncellendi"
 
-#: src/components/routes/settings/Profile/index.tsx:251
+#: src/components/routes/settings/Profile/index.tsx:255
 msgid "Product updates"
 msgstr "Ürün güncellemeleri"
 
@@ -18424,7 +18574,7 @@ msgstr "Profesyonel"
 
 #: src/components/layouts/SettingsLayout/index.tsx:62
 #: src/components/routes/event/Lineup/ProfileDrawer.tsx:271
-#: src/components/routes/settings/Profile/index.tsx:170
+#: src/components/routes/settings/Profile/index.tsx:174
 msgid "Profile"
 msgstr "Profil"
 
@@ -18436,7 +18586,7 @@ msgstr "Profil oluşturuldu. Artık fotoğraf ekleyebilirsiniz."
 msgid "Profile deleted"
 msgstr "Profil silindi"
 
-#: src/components/routes/settings/Profile/index.tsx:95
+#: src/components/routes/settings/Profile/index.tsx:99
 msgid "Profile updated successfully"
 msgstr "Profil başarıyla güncellendi"
 
@@ -18449,7 +18599,7 @@ msgid "Profiles belong to the organizer. You need access to the organizer to edi
 msgstr "Profiller organizatöre aittir. Bunları düzenlemek için organizatöre erişiminiz olmalıdır."
 
 #: src/components/common/CheckIn/CheckInInfoModal.tsx:47
-#: src/ee/crm/components/AudienceShell/index.tsx:162
+#: src/ee/crm/components/AudienceShell/index.tsx:167
 #: src/ee/crm/components/ImportProgress/index.tsx:45
 msgid "Progress"
 msgstr "İlerleme"
@@ -18475,7 +18625,7 @@ msgstr "Promosyon kodu {0}"
 msgid "Promo code only"
 msgstr "Yalnızca promosyon koduyla"
 
-#: src/components/forms/ProductForm/index.tsx:620
+#: src/components/forms/ProductForm/index.tsx:621
 msgid "Promo Code page"
 msgstr "Promosyon Kodu sayfası"
 
@@ -18489,7 +18639,7 @@ msgstr "Promosyon kodu gerekli"
 msgid "Promo codes"
 msgstr "Promosyon kodları"
 
-#: src/components/layouts/Event/index.tsx:146
+#: src/components/layouts/Event/index.tsx:147
 #: src/components/routes/event/promo-codes.tsx:34
 msgid "Promo Codes"
 msgstr "Promosyon Kodları"
@@ -18517,6 +18667,10 @@ msgstr "En az bir adres alanı girin (mekan, sokak, şehir veya ülke)."
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:440
 msgid "Provide the following before Stripe's next review to keep payouts flowing."
 msgstr "Ödemelerin sürmesi için Stripe'ın bir sonraki incelemesinden önce şunları sağlayın."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:106
+msgid "Psst. Secret tickets."
+msgstr "Psst. Gizli biletler."
 
 #: src/components/forms/ProductForm/ledgerSummaries.ts:184
 msgid "Public"
@@ -18663,6 +18817,10 @@ msgstr "Sorular"
 msgid "Questions & Answers"
 msgstr "Sorular ve Cevaplar"
 
+#: src/components/common/ReportWorkspace/index.tsx:110
+msgid "Questions about your numbers?"
+msgstr "Rakamlarınızla ilgili sorularınız mı var?"
+
 #: src/utilites/homepageSections.ts:58
 msgid "Questions and answers people can expand."
 msgstr "Açılabilen sorular ve yanıtlar."
@@ -18711,11 +18869,11 @@ msgstr "Ürünlere ekleyebileceğiniz oranlar. Bu hesaptaki tüm organizatörler
 msgid "Re-offer Spot"
 msgstr "Yeri Yeniden Teklif Et"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:214
+#: src/ee/crm/components/AudienceShell/index.tsx:219
 msgid "Reach the right people"
 msgstr "Doğru kişilere ulaşın"
 
-#: src/ee/crm/utilites/labels.ts:335
+#: src/ee/crm/utilites/labels.ts:337
 msgid "Reaches contacts from a recent import"
 msgstr "Yakın tarihli bir içe aktarmadaki kişilere ulaşır"
 
@@ -18763,7 +18921,7 @@ msgstr "Görselleri göremeyen kişilere sesli okunur ve görseller engellendiğ
 
 #: src/components/routes/oauth/Connect/index.tsx:123
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:52
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:73
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:250
 msgid "Read and write"
 msgstr "Okuma ve yazma"
@@ -18778,7 +18936,7 @@ msgid "Read only"
 msgstr "Salt okunur"
 
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:52
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:73
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:261
 msgid "Read-only"
 msgstr "Salt okunur"
@@ -18854,7 +19012,7 @@ msgstr "Nedenler"
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:282
 #: src/components/routes/auth/Register/index.tsx:183
-#: src/components/routes/settings/Profile/index.tsx:252
+#: src/components/routes/settings/Profile/index.tsx:256
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:197
 msgid "Receive product updates from {0}."
 msgstr "{0}'ten ürün güncellemeleri alın."
@@ -18921,7 +19079,7 @@ msgstr "Önerilen"
 msgid "Record Refund"
 msgstr "İadeyi Kaydet"
 
-#: src/ee/crm/utilites/labels.ts:273
+#: src/ee/crm/utilites/labels.ts:275
 msgid "Recover abandoned checkouts"
 msgstr "Yarıda bırakılan ödemeleri geri kazanın"
 
@@ -19014,7 +19172,7 @@ msgstr "Kitleniz tüm siparişler ve check-in'ler üzerinden yenilensin mi?"
 msgid "Refreshing your audience in the background"
 msgstr "Kitleniz arka planda yenileniyor"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:133
+#: src/ee/crm/components/AudienceShell/index.tsx:138
 msgid "Refreshing… {refreshPercent}%"
 msgstr "Yenileniyor… %{refreshPercent}"
 
@@ -19122,7 +19280,7 @@ msgstr "Gönderen adınızı ComReg'e kaydedin, yoksa SMS'ler \"Likely Scam\" ol
 msgid "Register your sender name with the ACMA (needs an ABN), or texts show as \"Unverified\". Texts end with an opt-out link."
 msgstr "Gönderen adınızı ACMA'ya kaydedin (ABN gerekir), yoksa SMS'ler \"Unverified\" olarak görünür. SMS'ler bir abonelikten çıkma bağlantısıyla biter."
 
-#: src/components/layouts/Event/index.tsx:140
+#: src/components/layouts/Event/index.tsx:141
 #: src/components/routes/event/Questions/QuestionsBuilder.tsx:194
 msgid "Registration Questions"
 msgstr "Kayıt soruları"
@@ -19147,7 +19305,7 @@ msgstr "{0} koltuğu serbest bırak"
 msgid "Release {0} seats on {dateCount} dates"
 msgstr "{dateCount} tarihte {0} koltuğu serbest bırak"
 
-#: src/components/forms/ProductForm/index.tsx:391
+#: src/components/forms/ProductForm/index.tsx:392
 msgid "Release tiers in order"
 msgstr "Kademeleri sırayla aç"
 
@@ -19157,7 +19315,7 @@ msgstr "Kademeleri sırayla aç"
 msgid "Remaining"
 msgstr "Kalan"
 
-#: src/ee/crm/utilites/labels.ts:272
+#: src/ee/crm/utilites/labels.ts:274
 msgid "Remind people before an event"
 msgstr "Etkinlikten önce hatırlatın"
 
@@ -19224,7 +19382,7 @@ msgstr "Tümünü kaldır"
 msgid "Remove card reader"
 msgstr "Kart okuyucuyu kaldır"
 
-#: src/components/modals/CreateEventModal/index.tsx:365
+#: src/components/modals/CreateEventModal/index.tsx:366
 msgid "Remove description"
 msgstr "Açıklamayı kaldır"
 
@@ -19401,7 +19559,7 @@ msgstr "{label} öğesini yeniden sırala"
 msgid "Reorder option {position}"
 msgstr "Seçenek {position} öğesini yeniden sırala"
 
-#: src/components/modals/CreateEventModal/index.tsx:419
+#: src/components/modals/CreateEventModal/index.tsx:420
 msgid "Repeat"
 msgstr "Tekrarla"
 
@@ -19409,7 +19567,7 @@ msgstr "Tekrarla"
 msgid "Repeat buyers"
 msgstr "Tekrar satın alanlar"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:208
+#: src/ee/crm/components/AudienceShell/index.tsx:213
 msgid "Repeat rate, regulars who have drifted away, and who never turns up."
 msgstr "Tekrar oranı, uzaklaşan müdavimler ve hiç gelmeyenler."
 
@@ -19417,7 +19575,7 @@ msgstr "Tekrar oranı, uzaklaşan müdavimler ve hiç gelmeyenler."
 msgid "Repeated"
 msgstr "Tekrarlanan"
 
-#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:227
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:905
 msgid "Repeats"
 msgstr "Tekrar"
@@ -19460,11 +19618,12 @@ msgstr "E-postalarınızdan birini spam olarak bildirdi. Kampanyalar bu kişiyi 
 msgid "Reporting period: {currentLabel}"
 msgstr "Raporlama dönemi: {currentLabel}"
 
-#: src/components/common/ReportWorkspace/index.tsx:73
-#: src/components/common/ReportWorkspace/index.tsx:79
-#: src/components/layouts/Event/index.tsx:121
+#: src/components/common/ReportWorkspace/index.tsx:74
+#: src/components/common/ReportWorkspace/index.tsx:80
+#: src/components/layouts/Event/index.tsx:122
 #: src/components/layouts/OrganizerLayout/index.tsx:119
 #: src/components/routes/event/Reports/index.tsx:25
+#: src/components/routes/organizer/Reports/index.tsx:33
 msgid "Reports"
 msgstr "Raporlar"
 
@@ -19580,13 +19739,13 @@ msgstr "Onayı yeniden gönder"
 msgid "Resend Confirmation Email"
 msgstr "Onay E-postasını Yeniden Gönder"
 
-#: src/components/layouts/Event/index.tsx:342
+#: src/components/layouts/Event/index.tsx:343
 #: src/components/modals/PublishEventModal/index.tsx:94
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:169
 msgid "Resend email"
 msgstr "E-postayı yeniden gönder"
 
-#: src/components/routes/settings/Profile/index.tsx:162
+#: src/components/routes/settings/Profile/index.tsx:166
 msgid "Resend email confirmation"
 msgstr "E-posta onayını tekrar gönder"
 
@@ -19826,7 +19985,7 @@ msgstr "Bu hesaptaki başka bir organizatörün Stripe bağlantısını yeniden 
 #: src/components/common/StatsCharts/index.tsx:70
 #: src/components/common/WidgetEditor/WidgetStats.tsx:18
 #: src/components/routes/admin/Attribution/index.tsx:134
-#: src/components/routes/organizer/Reports/index.tsx:24
+#: src/components/routes/organizer/Reports/index.tsx:43
 #: src/ee/crm/components/routes/AudienceCampaigns/index.tsx:193
 msgid "Revenue"
 msgstr "Gelir"
@@ -19928,6 +20087,10 @@ msgstr "Yuvarlak"
 msgid "Round tables for dinners."
 msgstr "Akşam yemekleri için yuvarlak masalar."
 
+#: src/ee/crm/utilites/labels.ts:339
+msgid "Routine check"
+msgstr "Rutin kontrol"
+
 #: src/ee/seating/components/SeatMapDesigner/Inspector.tsx:285
 msgid "Row label"
 msgstr "Sıra etiketi"
@@ -19990,7 +20153,7 @@ msgstr "Satış"
 msgid "Sale complete"
 msgstr "Satış tamamlandı"
 
-#: src/components/forms/ProductForm/index.tsx:438
+#: src/components/forms/ProductForm/index.tsx:439
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:196
 msgid "Sale End Date"
 msgstr "Satış Bitiş Tarihi"
@@ -20016,11 +20179,11 @@ msgstr "Satış süresi doldu"
 msgid "Sale Period"
 msgstr "Satış Dönemi"
 
-#: src/components/forms/ProductForm/index.tsx:429
+#: src/components/forms/ProductForm/index.tsx:430
 msgid "Sale period dates apply across all dates in your schedule. To adjust prices, per-date quantities or availability for individual dates, use the overrides on the <0>Occurrence Schedule page</0>."
 msgstr "Satış dönemi tarihleri programınızdaki tüm tarihler için geçerlidir. Tek tek tarihlerin fiyatlarını, tarih başına miktarlarını veya uygunluğunu ayarlamak için <0>Tarih Programı sayfasındaki</0> geçersiz kılmaları kullanın."
 
-#: src/components/forms/ProductForm/index.tsx:436
+#: src/components/forms/ProductForm/index.tsx:437
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:192
 msgid "Sale Start Date"
 msgstr "Satış Başlangıç Tarihi"
@@ -20029,7 +20192,7 @@ msgstr "Satış Başlangıç Tarihi"
 msgid "Sale starts {0}"
 msgstr "Satış başlıyor {0}"
 
-#: src/components/forms/ProductForm/index.tsx:422
+#: src/components/forms/ProductForm/index.tsx:423
 msgid "Sale window"
 msgstr "Satış dönemi"
 
@@ -20107,11 +20270,11 @@ msgstr "Bu etkinliğin her tarihi için satışlar, katılım ve check-in'ler."
 msgid "Sales, availability and check-in switch to the date you pick."
 msgstr "Satış, müsaitlik ve giriş seçtiğiniz tarihe geçer."
 
-#: src/components/routes/organizer/Reports/index.tsx:32
+#: src/components/routes/organizer/Reports/index.tsx:51
 msgid "Sales, orders and page views for every event, across all time."
 msgstr "Tüm zamanlar için her etkinliğin satışları, siparişleri ve sayfa görüntülemeleri."
 
-#: src/components/routes/organizer/Reports/index.tsx:25
+#: src/components/routes/organizer/Reports/index.tsx:44
 msgid "Sales, refunds, tax and fees from completed orders across all your events, day by day. Days are counted in UTC."
 msgstr "Tüm etkinliklerinizdeki tamamlanan siparişlerin satışları, iadeleri, vergileri ve ücretleri, gün gün. Günler UTC'ye göre sayılır."
 
@@ -20353,7 +20516,7 @@ msgstr "Özel ayar kaydedildiğinde, bu organizatör şu anda sistem varsayılan
 msgid "Saving changes this Messaging Service at Twilio"
 msgstr "Kaydetmek, Twilio'daki bu Messaging Service'i değiştirir"
 
-#: src/ee/crm/utilites/labels.ts:271
+#: src/ee/crm/utilites/labels.ts:273
 msgid "Say thanks after an event"
 msgstr "Etkinlikten sonra teşekkür edin"
 
@@ -20403,6 +20566,10 @@ msgstr "\"{campaignTitle}\" zamanla"
 msgid "Schedule ({slotRowCount})"
 msgstr "Program ({slotRowCount})"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:64
+msgid "Schedule a reminder"
+msgstr "Hatırlatma zamanla"
+
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:112
 msgid "Schedule added"
 msgstr "Program eklendi"
@@ -20437,7 +20604,7 @@ msgstr "Mesajı zamanla"
 msgid "Schedule preview"
 msgstr "Program önizlemesi"
 
-#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:227
 msgid "Schedule set up next"
 msgstr "Program bir sonraki adımda ayarlanır"
 
@@ -20642,7 +20809,7 @@ msgstr "Organizatör ara"
 msgid "Search organizers and events"
 msgstr "Organizatör ve etkinlik ara"
 
-#: src/components/routes/event/products.tsx:74
+#: src/components/routes/event/products.tsx:79
 msgid "Search products"
 msgstr "Ürünleri ara"
 
@@ -20772,7 +20939,7 @@ msgstr "Koltuk satışları ve beklemedeki koltuklar"
 msgid "Seat spacing"
 msgstr "Koltuk aralığı"
 
-#: src/components/layouts/Event/index.tsx:139
+#: src/components/layouts/Event/index.tsx:140
 #: src/components/routes/event/Reports/index.tsx:62
 #: src/ee/seating/components/routes/event/Seating/AttachSeatMap.tsx:40
 #: src/ee/seating/components/routes/event/Seating/index.tsx:62
@@ -20885,7 +21052,7 @@ msgstr "Stripe'ın hâlâ neye ihtiyacı olduğuna bakın"
 msgid "See whether campaigns can reach these addresses, including people you deleted. Paste up to 50, one per line or separated by commas."
 msgstr "Sildiğiniz kişiler dahil, kampanyaların bu adreslere ulaşıp ulaşamayacağını görün. Her satıra bir tane veya virgülle ayırarak en fazla 50 adres yapıştırın."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:170
+#: src/ee/crm/components/AudienceShell/index.tsx:175
 msgid "See who your audience really is"
 msgstr "Kitlenizin gerçekte kim olduğunu görün"
 
@@ -20982,7 +21149,7 @@ msgstr "Katılımcı grubu seçin"
 msgid "Select camera"
 msgstr "Kamera seç"
 
-#: src/components/forms/ProductForm/index.tsx:281
+#: src/components/forms/ProductForm/index.tsx:282
 msgid "Select category..."
 msgstr "Kategori seç..."
 
@@ -21019,7 +21186,7 @@ msgstr "Ürün Katmanı Seç"
 msgid "Select products"
 msgstr "Ürünleri seç"
 
-#: src/components/forms/ProductForm/index.tsx:567
+#: src/components/forms/ProductForm/index.tsx:568
 msgid "Select products..."
 msgstr "Ürün seç..."
 
@@ -21050,7 +21217,7 @@ msgstr "Bu mesajı hangi katılımcıların alacağını seçin"
 msgid "Select which events will trigger this webhook"
 msgstr "Bu webhook'u tetikleyecek etkinlikleri seçin"
 
-#: src/components/forms/ProductForm/index.tsx:497
+#: src/components/forms/ProductForm/index.tsx:498
 msgid "Select..."
 msgstr "Seç..."
 
@@ -21099,6 +21266,10 @@ msgstr "Kapıda sat"
 msgid "Sell cash only"
 msgstr "Yalnızca nakit sat"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:126
+msgid "Sell more than the ticket"
+msgstr "Sadece bilet değil, daha fazlasını satışa sunun"
+
 #: src/components/layouts/AuthLayout/AuthShell.tsx:55
 #: src/components/routes/auth/Register/index.tsx:103
 msgid "Sell out your event."
@@ -21113,6 +21284,10 @@ msgstr "Bu bileti sat"
 #: src/ee/box-office/components/routes/event/BoxOffices/index.tsx:48
 msgid "Sell tickets at the door with cash, comps, or a card reader."
 msgstr "Kapıda nakit, davetiye veya kart okuyucu ile bilet satın."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:90
+msgid "Sell tickets on your own website"
+msgstr "Biletlerinizi kendi web sitenizde satışa sunun"
 
 #: src/components/common/WidgetEditor/index.tsx:232
 msgid "Sell tickets on your own website. Pick a widget, then paste its code into your site."
@@ -21138,7 +21313,7 @@ msgstr "Satıcı"
 msgid "Selling as {signedInName}"
 msgstr "{signedInName} olarak satış"
 
-#: src/components/forms/ProductForm/index.tsx:601
+#: src/components/forms/ProductForm/index.tsx:602
 msgid "Selling fast 🔥"
 msgstr "Hızlı satılıyor 🔥"
 
@@ -21512,6 +21687,10 @@ msgstr "Sınırsız yap (sınırı kaldır)"
 msgid "Set up"
 msgstr "Kur"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:108
+msgid "Set up a hidden ticket"
+msgstr "Gizli bilet ayarla"
+
 #: src/components/routes/event/OccurrencesTab/index.tsx:608
 msgid "Set up a recurring schedule to automatically create dates, or add them one at a time."
 msgstr "Tarihlerin otomatik oluşturulması için yinelenen bir program kurun veya tarihleri tek tek ekleyin."
@@ -21546,6 +21725,10 @@ msgstr "SMS'i ayarla"
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:99
 msgid "Set up the tickets you'll sell and their prices"
 msgstr "Satacağınız biletleri ve fiyatlarını belirleyin"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:73
+msgid "Set up transfers"
+msgstr "Devirleri ayarla"
 
 #: src/components/routes/settings/Security/EnableTwoFactorModal.tsx:15
 msgid "Set up two-factor authentication"
@@ -21585,7 +21768,7 @@ msgstr "Ayarlar"
 msgid "Settings section"
 msgstr "Ayarlar bölümü"
 
-#: src/components/layouts/Event/index.tsx:128
+#: src/components/layouts/Event/index.tsx:129
 msgid "Setup & Design"
 msgstr "Kurulum ve Tasarım"
 
@@ -21630,13 +21813,17 @@ msgstr "Paylaş"
 msgid "Share \"{name}\""
 msgstr "\"{name}\" formunu paylaş"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:53
+msgid "Share a check-in list with your door team. They scan tickets with their phone camera, no account needed."
+msgstr "Kapı ekibinizle bir giriş listesi paylaşın. Biletleri telefon kamerasıyla tararlar, hesap gerekmez."
+
 #: src/components/common/AffiliateTable/index.tsx:161
 #: src/components/common/AffiliateTable/index.tsx:227
 msgid "Share Affiliate Link"
 msgstr "Bağlı Kuruluş Bağlantısını Paylaş"
 
-#: src/components/layouts/Event/index.tsx:279
-#: src/components/layouts/Event/index.tsx:285
+#: src/components/layouts/Event/index.tsx:280
+#: src/components/layouts/Event/index.tsx:286
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:101
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:130
 msgid "Share Event"
@@ -21728,7 +21915,7 @@ msgstr "Ödemede göster"
 msgid "Show attendee notes to non-logged-in staff"
 msgstr "Katılımcı notlarını oturum açmamış personele göster"
 
-#: src/components/forms/ProductForm/index.tsx:459
+#: src/components/forms/ProductForm/index.tsx:460
 msgid "Show available product quantity"
 msgstr "Mevcut ürün miktarını göster"
 
@@ -21842,6 +22029,10 @@ msgstr "SMS izni onay kutusunu göster"
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:136
 msgid "Show text message opt-in checkbox by default"
 msgstr "SMS izni onay kutusunu varsayılan olarak göster"
+
+#: src/components/routes/settings/Profile/index.tsx:268
+msgid "Show the occasional tip about features and AI assistants that fit what you're working on"
+msgstr "Üzerinde çalıştığınız şeye uyan özellikler ve yapay zekâ asistanları hakkında ara sıra ipucu göster"
 
 #: src/components/forms/QuestionForm/index.tsx:254
 msgid "Show this question"
@@ -22427,11 +22618,11 @@ msgstr "Başkası mı ödüyor? Ödeme bilgilerini paylaşın"
 msgid "Someone just took {0}. Pick another seat, or let us find similar seats for you."
 msgstr "{0} az önce başkası tarafından alındı. Başka bir koltuk seçin ya da sizin için benzer koltuklar bulalım."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:189
+#: src/ee/crm/components/AudienceShell/index.tsx:194
 msgid "Someone with edit access needs to try again."
 msgstr "Düzenleme yetkisi olan birinin tekrar denemesi gerekiyor."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:190
+#: src/ee/crm/components/AudienceShell/index.tsx:195
 msgid "Someone with edit access needs to turn this on."
 msgstr "Düzenleme yetkisi olan birinin bunu açması gerekiyor."
 
@@ -22451,7 +22642,7 @@ msgstr "Bir şeyler yanlış gitti"
 msgid "Something went wrong and nothing from this file was imported. Please try again."
 msgstr "Bir sorun oluştu ve bu dosyadan hiçbir şey içe aktarılmadı. Lütfen tekrar deneyin."
 
-#: src/ee/crm/utilites/labels.ts:253
+#: src/ee/crm/utilites/labels.ts:255
 msgid "Something went wrong before this could be sent"
 msgstr "Gönderilemeden önce bir sorun oluştu"
 
@@ -22475,7 +22666,7 @@ msgstr "Bizim tarafımızda bir sorun oluştu. Lütfen tekrar deneyin."
 msgid "Something went wrong partway through, so only part of this file was imported. Import the same file again to finish: rows that are already in don't create duplicates."
 msgstr "İşlem sırasında bir sorun oluştu, bu yüzden dosyanın yalnızca bir kısmı içe aktarıldı. Tamamlamak için aynı dosyayı yeniden içe aktarın: zaten eklenmiş satırlar yinelenen kayıt oluşturmaz."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:173
+#: src/ee/crm/components/AudienceShell/index.tsx:178
 msgid "Something went wrong while building your audience. Nothing was lost."
 msgstr "Kitleniz oluşturulurken bir sorun oluştu. Hiçbir şey kaybolmadı."
 
@@ -22502,7 +22693,7 @@ msgstr "Bir şeyler ters gitti. Lütfen daha sonra tekrar deneyin."
 
 #: src/components/common/StatusToggle/index.tsx:75
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:30
-#: src/components/layouts/Event/index.tsx:103
+#: src/components/layouts/Event/index.tsx:104
 #: src/components/layouts/OrganizerLayout/index.tsx:197
 #: src/components/routes/admin/DeletionRequests/index.tsx:69
 #: src/components/routes/admin/Users/index.tsx:33
@@ -22516,11 +22707,11 @@ msgstr "Bir şeyler ters gitti. Lütfen daha sonra tekrar deneyin."
 #: src/components/routes/oauth/Connect/index.tsx:72
 #: src/components/routes/product-widget/SelectProducts/index.tsx:383
 #: src/components/routes/settings/Account/DeleteAccountSection.tsx:79
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:30
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:33
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:123
 #: src/components/routes/settings/ApiKeys/index.tsx:81
-#: src/components/routes/settings/Profile/index.tsx:129
-#: src/components/routes/settings/Profile/index.tsx:139
+#: src/components/routes/settings/Profile/index.tsx:133
+#: src/components/routes/settings/Profile/index.tsx:143
 #: src/components/routes/settings/Security/DisableTwoFactorModal.tsx:46
 #: src/components/routes/settings/Security/index.tsx:52
 #: src/components/routes/settings/Security/index.tsx:100
@@ -22787,7 +22978,7 @@ msgstr "Başla"
 msgid "Start check-in"
 msgstr "Check-in'i başlat"
 
-#: src/components/modals/CreateEventModal/index.tsx:387
+#: src/components/modals/CreateEventModal/index.tsx:388
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:35
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:55
 msgid "Start date"
@@ -22804,7 +22995,7 @@ msgstr "Başlangıç Tarihi"
 msgid "Start date & time"
 msgstr "Başlangıç tarihi ve saati"
 
-#: src/components/modals/CreateEventModal/index.tsx:392
+#: src/components/modals/CreateEventModal/index.tsx:393
 msgid "Start date and time"
 msgstr "Başlangıç tarihi ve saati"
 
@@ -23239,7 +23430,7 @@ msgstr "E-posta değişikliği başarıyla onaylandı"
 msgid "Successfully created attendee"
 msgstr "Katılımcı başarıyla oluşturuldu"
 
-#: src/components/modals/CreateProductModal/index.tsx:63
+#: src/components/modals/CreateProductModal/index.tsx:64
 msgid "Successfully Created Product"
 msgstr "Ürün Başarıyla Oluşturuldu"
 
@@ -23328,7 +23519,7 @@ msgstr "Platform ücreti varsayılanları başarıyla güncellendi"
 msgid "Successfully Updated Platform Fee Settings"
 msgstr "Platform ücreti ayarları başarıyla güncellendi"
 
-#: src/components/modals/EditProductModal/index.tsx:106
+#: src/components/modals/EditProductModal/index.tsx:110
 msgid "Successfully updated product"
 msgstr "Ürün başarıyla güncellendi"
 
@@ -23472,7 +23663,7 @@ msgid "System Default"
 msgstr "Sistem Varsayılanı"
 
 #: src/components/common/CapacityHelp/index.tsx:65
-#: src/components/forms/ProductForm/index.tsx:209
+#: src/components/forms/ProductForm/index.tsx:210
 msgid "T-shirt"
 msgstr "Tişört"
 
@@ -23481,7 +23672,7 @@ msgstr "Tişört"
 msgid "T-shirt size"
 msgstr "Tişört bedeni"
 
-#: src/components/forms/ProductForm/index.tsx:240
+#: src/components/forms/ProductForm/index.tsx:241
 msgid "T-shirts, mugs and more"
 msgstr "Tişörtler, kupalar ve daha fazlası"
 
@@ -23586,7 +23777,7 @@ msgstr "Seçili {0} oturumdaki katılımcılar hedefleniyor."
 #: src/components/routes/event/Reports/ProductSalesReport/index.tsx:28
 #: src/components/routes/event/Reports/ProductSalesReport/index.tsx:42
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:67
-#: src/components/routes/organizer/Reports/index.tsx:38
+#: src/components/routes/organizer/Reports/index.tsx:57
 #: src/components/routes/organizer/Reports/RevenueSummaryReport/index.tsx:31
 #: src/components/routes/organizer/Reports/TaxSummaryReport/index.tsx:31
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:91
@@ -23598,7 +23789,7 @@ msgstr "Vergi"
 msgid "Tax collected"
 msgstr "Tahsil edilen vergi"
 
-#: src/components/routes/organizer/Reports/index.tsx:39
+#: src/components/routes/organizer/Reports/index.tsx:58
 msgid "Tax collected on completed orders, by tax and event."
 msgstr "Tamamlanan siparişlerde tahsil edilen vergi, vergi ve etkinliğe göre."
 
@@ -23627,12 +23818,12 @@ msgid "Tax updated"
 msgstr "Vergi güncellendi"
 
 #: src/components/common/InlineOrderSummary/index.tsx:195
-#: src/components/forms/ProductForm/index.tsx:499
+#: src/components/forms/ProductForm/index.tsx:500
 #: src/components/routes/settings/TaxesAndFees/index.tsx:123
 msgid "Taxes"
 msgstr "Vergiler"
 
-#: src/components/forms/ProductForm/index.tsx:489
+#: src/components/forms/ProductForm/index.tsx:490
 msgid "Taxes & fees"
 msgstr "Vergiler ve ücretler"
 
@@ -23645,11 +23836,11 @@ msgstr "Uygulanan vergiler ve ücretler"
 msgid "Taxes and fees"
 msgstr "Vergiler ve ücretler"
 
-#: src/components/forms/ProductForm/index.tsx:496
+#: src/components/forms/ProductForm/index.tsx:497
 msgid "Taxes and Fees"
 msgstr "Vergiler ve Ücretler"
 
-#: src/components/layouts/Event/index.tsx:168
+#: src/components/layouts/Event/index.tsx:169
 #: src/components/layouts/OrganizerLayout/index.tsx:184
 #: src/components/layouts/SettingsLayout/index.tsx:67
 #: src/components/routes/event/Team/index.tsx:13
@@ -23658,7 +23849,7 @@ msgstr "Vergiler ve Ücretler"
 msgid "Team"
 msgstr "Ekip"
 
-#: src/components/layouts/Event/index.tsx:169
+#: src/components/layouts/Event/index.tsx:170
 #: src/components/layouts/OrganizerLayout/index.tsx:185
 msgid "Team Access"
 msgstr "Ekip erişimi"
@@ -23946,7 +24137,7 @@ msgstr "Otomatik kontrol bu kampanyayı onaylamadı"
 msgid "The automatic check is still running"
 msgstr "Otomatik kontrol hâlâ sürüyor"
 
-#: src/ee/crm/utilites/labels.ts:261
+#: src/ee/crm/utilites/labels.ts:263
 msgid "The campaign was stopped first"
 msgstr "Önce kampanya durduruldu"
 
@@ -23971,7 +24162,7 @@ msgstr "Aradığınız check-in listesi mevcut değil."
 msgid "The code will expire in 10 minutes. Check your spam folder if you don't see the email."
 msgstr "Kod 10 dakika içinde sona erecek. E-postayı görmüyorsanız spam klasörünüzü kontrol edin."
 
-#: src/ee/crm/utilites/labels.ts:263
+#: src/ee/crm/utilites/labels.ts:265
 msgid "The contact was deleted first"
 msgstr "Önce kişi silindi"
 
@@ -24069,7 +24260,7 @@ msgstr "Anahtar, {accountName} içinde sizin yapabildiğiniz her şeyi yapabilir
 msgid "The language the attendee will receive emails in."
 msgstr "Katılımcının e-postaları alacağı dil."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:223
+#: src/ee/crm/components/AudienceShell/index.tsx:228
 msgid "The last audience refresh didn't finish"
 msgstr "Son kitle yenilemesi tamamlanmadı"
 
@@ -24113,19 +24304,19 @@ msgstr "Erişmeye çalıştığınız bağlantının süresi doldu veya artık g
 msgid "The link you clicked is invalid."
 msgstr "Tıkladığınız bağlantı geçersiz."
 
-#: src/ee/crm/utilites/labels.ts:241
+#: src/ee/crm/utilites/labels.ts:243
 msgid "The mail service couldn't take the email"
 msgstr "E-posta hizmeti e-postayı kabul edemedi"
 
-#: src/ee/crm/utilites/labels.ts:245
+#: src/ee/crm/utilites/labels.ts:247
 msgid "The mail service didn't confirm it took the email. Not retried, in case the email did go out."
 msgstr "E-posta hizmeti e-postayı aldığını doğrulamadı. E-posta gönderilmiş olabileceği için yeniden denenmedi."
 
-#: src/ee/crm/utilites/labels.ts:239
+#: src/ee/crm/utilites/labels.ts:241
 msgid "The mail service lists this address as inactive"
 msgstr "E-posta hizmetinde bu adres etkin değil olarak listeleniyor"
 
-#: src/ee/crm/utilites/labels.ts:251
+#: src/ee/crm/utilites/labels.ts:253
 msgid "The mail service refused this email"
 msgstr "E-posta hizmeti bu e-postayı reddetti"
 
@@ -24422,15 +24613,15 @@ msgstr "Adresi bir e-postayı reddetti. Kampanyalar bu kişiyi atlar."
 msgid "Their email address"
 msgstr "Alıcının e-posta adresi"
 
-#: src/ee/crm/utilites/labels.ts:235
+#: src/ee/crm/utilites/labels.ts:237
 msgid "Their email address changed first"
 msgstr "Önce e-posta adresi değişti"
 
-#: src/ee/crm/utilites/labels.ts:255
+#: src/ee/crm/utilites/labels.ts:257
 msgid "Their mobile number changed or was removed first"
 msgstr "Önce cep telefonu numarası değişti veya kaldırıldı"
 
-#: src/ee/crm/utilites/labels.ts:257
+#: src/ee/crm/utilites/labels.ts:259
 msgid "Their number is in a country you no longer send to"
 msgstr "Numarası artık gönderim yapmadığınız bir ülkede"
 
@@ -24503,7 +24694,7 @@ msgstr "Bu rakamlar yol göstericidir. Ödeme geçmişinin tamamı Stripe panonu
 msgid "These people opted in to marketing emails from us"
 msgstr "Bu kişiler bizden pazarlama e-postası almaya izin verdi"
 
-#: src/components/forms/ProductForm/index.tsx:360
+#: src/components/forms/ProductForm/index.tsx:361
 msgid "These prices apply across all dates in your schedule, and each tier's quantity can be per date or a total across all dates. Sale dates on tiers apply globally. You can override prices and per-date quantities for individual dates on the <0>Occurrence Schedule page</0>."
 msgstr "Bu fiyatlar programınızdaki tüm tarihler için geçerlidir ve her kademenin miktarı tarih başına veya tüm tarihler için toplam olabilir. Kademelerin satış tarihleri genel olarak geçerlidir. Tek tek tarihler için fiyatları ve tarih başına miktarları <0>Tarih Programı sayfasında</0> geçersiz kılabilirsiniz."
 
@@ -24607,7 +24798,7 @@ msgstr "Bu cevap çok uzun. Kaydetmeden önce kısaltın."
 msgid "This answer means you can't register for this event."
 msgstr "Bu yanıtla bu etkinliğe kaydolamazsınız."
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:24
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:27
 msgid "this app"
 msgstr "bu uygulama"
 
@@ -24623,19 +24814,19 @@ msgstr "Bu katılımcının ödenmemiş siparişi var."
 msgid "This automated email is scheduled, so it can't be edited."
 msgstr "Bu otomatik e-posta planlandığı için düzenlenemez."
 
-#: src/ee/crm/utilites/labels.ts:220
+#: src/ee/crm/utilites/labels.ts:222
 msgid "This automated email waited too long for review, so it was cancelled and nobody received it."
 msgstr "Bu otomatik e-posta incelenmek için çok uzun süre bekledi; bu yüzden iptal edildi ve kimse almadı."
 
-#: src/ee/crm/utilites/labels.ts:222
+#: src/ee/crm/utilites/labels.ts:224
 msgid "This automated email was stopped because its automation was switched off or deleted. Nobody else will get it."
 msgstr "Bu otomatik e-posta, otomasyonu kapatıldığı veya silindiği için durduruldu. Başka kimse almayacak."
 
-#: src/ee/crm/utilites/labels.ts:185
+#: src/ee/crm/utilites/labels.ts:187
 msgid "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us at {supportEmail} if you think that's a mistake."
 msgstr "Bu otomatik e-posta gönderim için onaylanmadı, bu yüzden kimse almadı. Otomasyonun e-postasını kontrol edin veya bunun bir hata olduğunu düşünüyorsanız bize şu adresten ulaşın: {supportEmail}."
 
-#: src/ee/crm/utilites/labels.ts:189
+#: src/ee/crm/utilites/labels.ts:191
 msgid "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us if you think that's a mistake."
 msgstr "Bu otomatik e-posta gönderim için onaylanmadı, bu yüzden kimse almadı. Otomasyonun e-postasını kontrol edin veya bunun bir hata olduğunu düşünüyorsanız bize ulaşın."
 
@@ -24675,15 +24866,15 @@ msgstr "Bu gişe artık yok. Organizatörden yeni bir bağlantı isteyin."
 msgid "This browser can't open .xlsx files. Save the file as CSV and try again."
 msgstr "Bu tarayıcı .xlsx dosyalarını açamıyor. Dosyayı CSV olarak kaydedip tekrar deneyin."
 
-#: src/ee/crm/utilites/labels.ts:216
+#: src/ee/crm/utilites/labels.ts:218
 msgid "This campaign couldn't be sent at its scheduled time, so it's back in your drafts and nobody received it. Press Send to see what needs fixing."
 msgstr "Bu kampanya planlanan zamanda gönderilemedi; bu yüzden taslaklarınıza geri döndü ve kimse almadı. Nelerin düzeltilmesi gerektiğini görmek için Gönder düğmesine basın."
 
-#: src/ee/crm/utilites/labels.ts:213
+#: src/ee/crm/utilites/labels.ts:215
 msgid "This campaign couldn't be sent in time after its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it."
 msgstr "Bu kampanya planlanan zamanın ardından vaktinde gönderilemedi; bu yüzden taslaklarınıza geri döndü ve kimse almadı. Hâlâ göndermek istiyorsanız yeniden planlayın."
 
-#: src/ee/crm/utilites/labels.ts:224
+#: src/ee/crm/utilites/labels.ts:226
 msgid "This campaign didn't go out as planned. If it's in your drafts, press Send to see what needs fixing."
 msgstr "Bu kampanya planlandığı gibi gönderilmedi. Taslaklarınızdaysa nelerin düzeltilmesi gerektiğini görmek için Gönder düğmesine basın."
 
@@ -24695,7 +24886,7 @@ msgstr "Bu kampanya artık mevcut değil."
 msgid "This campaign is scheduled, so it can't be edited. Move it back to draft to change it."
 msgstr "Bu kampanya planlandığı için düzenlenemez. Değiştirmek için taslağa geri alın."
 
-#: src/ee/crm/utilites/labels.ts:203
+#: src/ee/crm/utilites/labels.ts:205
 msgid "This campaign stopped because its organizer was deleted."
 msgstr "Bu kampanya, organizatörü silindiği için durduruldu."
 
@@ -24711,11 +24902,11 @@ msgstr "Bu kampanya harcamaya göre filtrelenmiş kişilere gönderildi, bu yüz
 msgid "This campaign was stopped before it finished. Anyone who hadn't received it yet was skipped."
 msgstr "Bu kampanya tamamlanmadan durduruldu. Henüz almamış olanlar atlandı."
 
-#: src/ee/crm/utilites/labels.ts:186
+#: src/ee/crm/utilites/labels.ts:188
 msgid "This campaign wasn't approved to send. Edit it and try again, or contact us at {supportEmail} if you think that's a mistake."
 msgstr "Bu kampanyanın gönderilmesi onaylanmadı. Düzenleyip tekrar deneyin veya bunun bir hata olduğunu düşünüyorsanız bize şu adresten ulaşın: {supportEmail}."
 
-#: src/ee/crm/utilites/labels.ts:190
+#: src/ee/crm/utilites/labels.ts:192
 msgid "This campaign wasn't approved to send. Edit it and try again, or contact us if you think that's a mistake."
 msgstr "Bu kampanyanın gönderilmesi onaylanmadı. Düzenleyip tekrar deneyin veya bunun bir hata olduğunu düşünüyorsanız bizimle iletişime geçin."
 
@@ -24880,7 +25071,7 @@ msgstr "Bu etkinlik yayınlanmadı. Satışlar yine de kaydedilir."
 msgid "This event is open to healthcare professionals only."
 msgstr "Bu etkinlik yalnızca sağlık profesyonellerine açıktır."
 
-#: src/components/layouts/Event/index.tsx:203
+#: src/components/layouts/Event/index.tsx:204
 msgid "This event is pending manual review and cannot be published until the review is complete."
 msgstr "Bu etkinlik manuel inceleme bekliyor ve inceleme tamamlanana kadar yayınlanamaz."
 
@@ -25108,7 +25299,7 @@ msgstr "Bu organizatör"
 msgid "This organizer profile is not published yet"
 msgstr "Bu organizatör profili henüz yayınlanmadı"
 
-#: src/components/forms/ProductForm/index.tsx:625
+#: src/components/forms/ProductForm/index.tsx:626
 msgid "This overrides all visibility settings and will hide the product from all customers."
 msgstr "Bu tüm görünürlük ayarlarını geçersiz kılar ve ürünü tüm müşterilerden gizler."
 
@@ -25136,7 +25327,7 @@ msgstr "Bu ürün etkinlik sayfasında vurgulanmıştır"
 msgid "This product is sold out"
 msgstr "Bu ürün tükendi"
 
-#: src/components/forms/ProductForm/index.tsx:561
+#: src/components/forms/ProductForm/index.tsx:562
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "Bu ürün etkinlik sayfasında tek başına görünmez — alıcılar onu yalnızca bağlı olduğu ürünlerin ek ürünü olarak görür."
 
@@ -25338,7 +25529,7 @@ msgstr "bilet"
 #: src/components/common/AttendeeTicket/index.tsx:149
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:442
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:580
-#: src/components/forms/ProductForm/index.tsx:232
+#: src/components/forms/ProductForm/index.tsx:233
 #: src/components/modals/CreateAttendeeModal/index.tsx:247
 #: src/components/modals/ManageAttendeeModal/index.tsx:150
 #: src/components/modals/ManageAttendeeModal/index.tsx:294
@@ -25379,7 +25570,7 @@ msgstr "Bilet Tasarımı"
 msgid "Ticket design saved successfully"
 msgstr "Bilet tasarımı başarıyla kaydedildi"
 
-#: src/components/layouts/Event/index.tsx:138
+#: src/components/layouts/Event/index.tsx:139
 msgid "Ticket Designer"
 msgstr "Bilet Tasarımcısı"
 
@@ -25445,7 +25636,7 @@ msgstr "Bilet logosu"
 msgid "Ticket Not Found"
 msgstr "Bilet Bulunamadı"
 
-#: src/components/routes/event/products.tsx:136
+#: src/components/routes/event/products.tsx:141
 msgid "Ticket or Product"
 msgstr "Bilet veya Ürün"
 
@@ -25457,7 +25648,7 @@ msgstr "Bilet Önizlemesi:"
 msgid "Ticket price"
 msgstr "Bilet fiyatı"
 
-#: src/components/layouts/Event/index.tsx:156
+#: src/components/layouts/Event/index.tsx:157
 #: src/components/routes/event/Resale/index.tsx:72
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:260
 msgid "Ticket resale"
@@ -25524,7 +25715,7 @@ msgstr "Bilet iptal edildi"
 msgid "Ticket was used"
 msgstr "Bilet kullanıldı"
 
-#: src/components/layouts/Event/index.tsx:143
+#: src/components/layouts/Event/index.tsx:144
 msgid "Ticketing & Sales"
 msgstr "Biletleme ve Satış"
 
@@ -25546,8 +25737,8 @@ msgstr "bilet"
 msgid "Tickets"
 msgstr "Biletler"
 
-#: src/components/layouts/Event/index.tsx:144
-#: src/components/routes/event/products.tsx:68
+#: src/components/layouts/Event/index.tsx:145
+#: src/components/routes/event/products.tsx:73
 msgid "Tickets & Products"
 msgstr "Biletler ve Ürünler"
 
@@ -25649,11 +25840,11 @@ msgstr "Biletler: {ticketsLabel}. Olağan katılım oranı: {usualRate}."
 msgid "Tier {0}"
 msgstr "Seviye {0}"
 
-#: src/components/forms/ProductForm/index.tsx:351
+#: src/components/forms/ProductForm/index.tsx:352
 msgid "Tiered products allow you to offer multiple price options for the same product. This is perfect for early bird products, or offering different price options for different groups of people."
 msgstr "Kademeli ürünler aynı ürün için birden fazla fiyat seçeneği sunmanıza olanak tanır. Bu erken rezervasyon ürünleri veya farklı insan grupları için farklı fiyat seçenekleri sunmak için mükemmeldir."
 
-#: src/components/forms/ProductForm/index.tsx:303
+#: src/components/forms/ProductForm/index.tsx:304
 msgid "Tiers"
 msgstr "Kademeler"
 
@@ -25729,8 +25920,8 @@ msgid "Timetable"
 msgstr "Zaman çizelgesi"
 
 #: src/components/forms/OrganizerForm/index.tsx:60
-#: src/components/modals/CreateEventModal/index.tsx:427
 #: src/components/modals/CreateEventModal/index.tsx:428
+#: src/components/modals/CreateEventModal/index.tsx:429
 #: src/components/modals/CreateOrganizerModal/index.tsx:59
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:185
 #: src/components/routes/auth/AcceptInvitation/index.tsx:243
@@ -25738,7 +25929,7 @@ msgstr "Zaman çizelgesi"
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:171
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:491
 #: src/components/routes/settings/Account/index.tsx:96
-#: src/components/routes/settings/Profile/index.tsx:239
+#: src/components/routes/settings/Profile/index.tsx:243
 #: src/components/routes/welcome/FirstEventStep.tsx:276
 msgid "Timezone"
 msgstr "Saat Dilimi"
@@ -25750,6 +25941,14 @@ msgstr "Saat dilimi gerekli"
 #: src/components/common/ThemeColorControls/index.tsx:111
 msgid "Tints the blurred cover image behind your page"
 msgstr "Sayfanızın arkasındaki bulanık kapak görselini renklendirir"
+
+#: src/components/common/FeatureTip/index.tsx:121
+msgid "Tip"
+msgstr "İpucu"
+
+#: src/components/common/FeatureTip/index.tsx:108
+msgid "Tips are off. You can turn them back on in your <0>profile</0>."
+msgstr "İpuçları kapalı. Bunları <0>profilinizden</0> yeniden açabilirsiniz."
 
 #: src/components/routes/admin/Announcements/index.tsx:119
 #: src/components/routes/admin/Announcements/index.tsx:391
@@ -25775,7 +25974,7 @@ msgstr "-"
 msgid "To"
 msgstr "Kime"
 
-#: src/components/routes/settings/Profile/index.tsx:287
+#: src/components/routes/settings/Profile/index.tsx:305
 msgid "To change the email you sign in with, confirm it's you. We'll send a confirmation link to {0}."
 msgstr "Giriş yaptığınız e-postayı değiştirmek için kimliğinizi doğrulayın. {0} adresine bir onay bağlantısı göndereceğiz."
 
@@ -26043,7 +26242,7 @@ msgstr "Daha fazla tarih görmek için filtrelerinizi ayarlayın."
 
 #: src/components/common/ReportView/index.tsx:248
 #: src/components/routes/product-widget/SelectProducts/index.tsx:1121
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:54
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:69
 #: src/components/routes/settings/ApiKeys/index.tsx:189
 #: src/components/routes/settings/ApiReference/index.tsx:83
 #: src/components/routes/settings/Organizers/index.tsx:41
@@ -26056,8 +26255,8 @@ msgstr "Daha fazla tarih görmek için filtrelerinizi ayarlayın."
 #: src/ee/box-office/components/layouts/BoxOffice/index.tsx:88
 #: src/ee/box-office/components/layouts/BoxOffice/tabs/SellTab.tsx:451
 #: src/ee/box-office/components/layouts/BoxOffice/tabs/SellTab.tsx:462
-#: src/ee/crm/components/AudienceShell/index.tsx:183
-#: src/ee/crm/components/AudienceShell/index.tsx:234
+#: src/ee/crm/components/AudienceShell/index.tsx:188
+#: src/ee/crm/components/AudienceShell/index.tsx:239
 #: src/ee/crm/components/ImportProgress/index.tsx:77
 #: src/ee/crm/components/LoadError/index.tsx:10
 #: src/ee/crm/components/routes/CampaignUnsubscribe/index.tsx:47
@@ -26114,6 +26313,10 @@ msgstr "Yeniden satışı kapat"
 msgid "Turn off ticket resale?"
 msgstr "Bilet yeniden satışı kapatılsın mı?"
 
+#: src/components/common/FeatureTip/index.tsx:98
+msgid "Turn off tips"
+msgstr "İpuçlarını kapat"
+
 #: src/components/common/WidgetEditor/BehaviourPanel.tsx:53
 msgid "Turn off to set the height yourself: give the widget element a height on your page and the widget fills it."
 msgstr "Yüksekliği kendiniz ayarlamak için kapatın: sayfanızdaki widget öğesine bir yükseklik verin, widget bu alanı doldurur."
@@ -26153,6 +26356,10 @@ msgstr "Yeniden satışı aç"
 msgid "Turn on sign-in with {providerName} and verify a domain first."
 msgstr "Önce {providerName} ile girişi açın ve bir alan adı doğrulayın."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:46
+msgid "Turn on the waitlist"
+msgstr "Bekleme listesini aç"
+
 #: src/components/routes/event/Resale/ResaleSettings.tsx:47
 msgid "Turn on ticket resale?"
 msgstr "Bilet yeniden satışı açılsın mı?"
@@ -26173,7 +26380,7 @@ msgstr "Sesi aç"
 msgid "Turn this email on? Organizers who match the trigger from now on will start receiving it."
 msgstr "Bu e-posta açılsın mı? Bundan sonra tetikleyiciye uyan organizatörler bu e-postayı almaya başlayacak."
 
-#: src/ee/crm/utilites/labels.ts:247
+#: src/ee/crm/utilites/labels.ts:249
 msgid "Twilio accepted the text, but the mobile network couldn't deliver it. The number may be a landline, switched off or blocked by the network."
 msgstr "Twilio SMS'i kabul etti, ancak mobil ağ teslim edemedi. Numara sabit hat olabilir, kapalı olabilir veya ağ tarafından engellenmiş olabilir."
 
@@ -26185,11 +26392,11 @@ msgstr "Twilio hesabı"
 msgid "Twilio Account SID"
 msgstr "Twilio Account SID"
 
-#: src/ee/crm/utilites/labels.ts:241
+#: src/ee/crm/utilites/labels.ts:243
 msgid "Twilio couldn't take the text"
 msgstr "Twilio SMS'i kabul edemedi"
 
-#: src/ee/crm/utilites/labels.ts:244
+#: src/ee/crm/utilites/labels.ts:246
 msgid "Twilio didn't answer in time. Not retried, in case the text did go out."
 msgstr "Twilio zamanında yanıt vermedi. SMS gönderilmiş olabileceği için yeniden denenmedi."
 
@@ -26197,11 +26404,11 @@ msgstr "Twilio zamanında yanıt vermedi. SMS gönderilmiş olabileceği için y
 msgid "Twilio disconnected"
 msgstr "Twilio bağlantısı kesildi"
 
-#: src/ee/crm/utilites/labels.ts:239
+#: src/ee/crm/utilites/labels.ts:241
 msgid "Twilio lists this number as opted out"
 msgstr "Twilio'da bu numara abonelikten çıkmış olarak listeleniyor"
 
-#: src/ee/crm/utilites/labels.ts:250
+#: src/ee/crm/utilites/labels.ts:252
 msgid "Twilio refused this number. It may not be a mobile, or your sender can't reach it."
 msgstr "Twilio bu numarayı reddetti. Cep telefonu numarası olmayabilir veya göndereniniz bu numaraya ulaşamıyor olabilir."
 
@@ -26344,7 +26551,7 @@ msgstr "Katılımcı check-out'u yapılamadı"
 msgid "Unable to complete sale"
 msgstr "Satış tamamlanamadı"
 
-#: src/components/modals/CreateProductModal/index.tsx:72
+#: src/components/modals/CreateProductModal/index.tsx:73
 msgid "Unable to create product. Please check the your details"
 msgstr "Ürün oluşturulamadı. Lütfen bilgilerinizi kontrol edin"
 
@@ -26531,7 +26738,7 @@ msgstr "Sınırsız kullanıma izin verildi"
 msgid "Unnamed"
 msgstr "Adsız"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:71
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:86
 msgid "Unnamed app"
 msgstr "Adsız uygulama"
 
@@ -26614,7 +26821,7 @@ msgstr "Bu kişi e-posta aboneliğinden çıkarılsın mı?"
 msgid "Unsubscribed"
 msgstr "Abonelikten çıktı"
 
-#: src/ee/crm/utilites/labels.ts:231
+#: src/ee/crm/utilites/labels.ts:233
 msgid "Unsubscribed before it reached them"
 msgstr "Kendisine ulaşmadan önce abonelikten çıktı"
 
@@ -26963,7 +27170,7 @@ msgstr "Erken erişim bağlantısını kullandı veya tıklayıp ardından sipar
 msgid "Used to measure and personalise ads."
 msgstr "Reklamları ölçmek ve kişiselleştirmek için kullanılır."
 
-#: src/components/routes/settings/Profile/index.tsx:216
+#: src/components/routes/settings/Profile/index.tsx:220
 msgid "Used to sign in. Changing it sends a confirmation link to the new address."
 msgstr "Giriş yapmak için kullanılır. Değiştirildiğinde yeni adrese bir onay bağlantısı gönderilir."
 
@@ -26995,6 +27202,10 @@ msgstr "Ana sayfa tasarımınızdaki renkleri ve yazı tipini kullanır, siz de�
 #: src/components/common/WidgetEditor/AppearancePanel.tsx:68
 msgid "Uses the colours and font from your homepage design. If you change the design, copy the code again to update the button."
 msgstr "Ana sayfa tasarımınızın renklerini ve yazı tipini kullanır. Tasarımı değiştirirseniz düğmeyi güncellemek için kodu yeniden kopyalayın."
+
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:52
+msgid "Using another assistant? Add this MCP server URL to it."
+msgstr "Başka bir asistan mı kullanıyorsunuz? Bu MCP sunucu URL'sini ona ekleyin."
 
 #: src/ee/licensing/components/LicenceModal/index.tsx:157
 msgid "Using them for real events? Get an Enterprise licence and put its key in <0>APP_LICENCE_KEY</0>."
@@ -27185,7 +27396,7 @@ msgstr "E-postayı Doğrula"
 msgid "Verify recovery code"
 msgstr "Kurtarma kodunu doğrula"
 
-#: src/components/layouts/Event/index.tsx:339
+#: src/components/layouts/Event/index.tsx:340
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:163
 msgid "Verify your email"
 msgstr "E-postanızı doğrulayın"
@@ -27326,7 +27537,7 @@ msgstr "Mesajı görüntüle"
 msgid "View on event page"
 msgstr "Etkinlik sayfasında görüntüle"
 
-#: src/components/layouts/Event/index.tsx:249
+#: src/components/layouts/Event/index.tsx:250
 #: src/components/layouts/OrganizerLayout/index.tsx:288
 msgid "View only"
 msgstr "Yalnızca görüntüleme"
@@ -27409,7 +27620,7 @@ msgstr "Vimeo"
 msgid "VIP check-in list"
 msgstr "VIP check-in listesi"
 
-#: src/components/forms/ProductForm/index.tsx:209
+#: src/components/forms/ProductForm/index.tsx:210
 msgid "VIP Ticket"
 msgstr "VIP Bilet"
 
@@ -27482,9 +27693,9 @@ msgstr "Onay bekliyor"
 msgid "Waiting to send"
 msgstr "Gönderilmeyi bekliyor"
 
-#: src/components/forms/ProductForm/index.tsx:471
+#: src/components/forms/ProductForm/index.tsx:472
 #: src/components/layouts/AuthLayout/AuthShell.tsx:16
-#: src/components/layouts/Event/index.tsx:155
+#: src/components/layouts/Event/index.tsx:156
 #: src/components/routes/event/Settings/index.tsx:90
 #: src/components/routes/event/Settings/Sections/WaitlistSettings/index.tsx:56
 #: src/components/routes/event/SoldOutWaitlist/index.tsx:73
@@ -27796,7 +28007,7 @@ msgstr "Bu akış planı yüklenemedi. Bu etkinliğe erişiminiz olduğunu kontr
 msgid "We couldn't load your audience overview."
 msgstr "Kitle özetinizi yükleyemedik."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:150
+#: src/ee/crm/components/AudienceShell/index.tsx:155
 msgid "We couldn't load your audience."
 msgstr "Kitlenizi yükleyemedik."
 
@@ -27872,7 +28083,7 @@ msgstr "Bu dosyayı okuyamadık. Geçerli bir .xlsx veya .csv dosyası olduğunu
 msgid "We couldn't read your clipboard. Press Ctrl+V or ⌘+V to paste instead."
 msgstr "Panonuzu okuyamadık. Bunun yerine yapıştırmak için Ctrl+V veya ⌘+V tuşlarına basın."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:113
+#: src/ee/crm/components/AudienceShell/index.tsx:118
 #: src/ee/crm/hooks/useResyncAudience.ts:17
 msgid "We couldn't refresh your audience. Please try again later."
 msgstr "Kitleniz yenilenemedi. Lütfen daha sonra tekrar deneyin."
@@ -27935,7 +28146,7 @@ msgstr "{providerName} ile giriş yapmanızı sağlayamadık"
 msgid "We couldn't sign you up. Please try again."
 msgstr "Kaydınızı yapamadık. Lütfen tekrar deneyin."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:114
+#: src/ee/crm/components/AudienceShell/index.tsx:119
 msgid "We couldn't start building your audience. Please try again."
 msgstr "Kitlenizi oluşturmaya başlayamadık. Lütfen tekrar deneyin."
 
@@ -27995,19 +28206,19 @@ msgstr "Bu güncellemenin takibini kaybettik. Nelerin değiştiğini görmek iç
 msgid "We partner with Stripe to send payouts straight to your bank account."
 msgstr "Ödemeleri doğrudan banka hesabınıza göndermek için Stripe ile çalışıyoruz."
 
-#: src/ee/crm/utilites/labels.ts:195
+#: src/ee/crm/utilites/labels.ts:197
 msgid "We paused this campaign because too many addresses rejected it. It won't start again, and nobody else will get it."
 msgstr "Çok fazla adres reddettiği için bu kampanyayı duraklattık. Yeniden başlamayacak ve başka kimse almayacak."
 
-#: src/ee/crm/utilites/labels.ts:193
+#: src/ee/crm/utilites/labels.ts:195
 msgid "We paused this campaign because too many recipients marked it as spam. It won't start again, and nobody else will get it."
 msgstr "Çok fazla alıcı spam olarak işaretlediği için bu kampanyayı duraklattık. Yeniden başlamayacak ve başka kimse almayacak."
 
-#: src/ee/crm/utilites/labels.ts:197
+#: src/ee/crm/utilites/labels.ts:199
 msgid "We paused this campaign because Twilio stopped accepting your saved account details or Messaging Service. It won't start again, and nobody else will get it. Check your Twilio connection before sending another."
 msgstr "Twilio kayıtlı hesap bilgilerinizi veya Messaging Service'inizi kabul etmeyi bıraktığı için bu kampanyayı duraklattık. Yeniden başlamayacak ve başka kimse almayacak. Başka bir kampanya göndermeden önce Twilio bağlantınızı kontrol edin."
 
-#: src/ee/crm/utilites/labels.ts:199
+#: src/ee/crm/utilites/labels.ts:201
 msgid "We paused this campaign because Twilio was disconnected while it was sending. It won't start again, and nobody else will get it."
 msgstr "Gönderim sırasında Twilio bağlantısı kesildiği için bu kampanyayı duraklattık. Yeniden başlamayacak ve başka kimse almayacak."
 
@@ -28032,7 +28243,7 @@ msgstr "{submittedTo} adresine bir bağlantı gönderdik. Aboneliğinizi onaylam
 msgid "We sent a verification link to {0}"
 msgstr "{0} adresine bir doğrulama bağlantısı gönderdik"
 
-#: src/ee/crm/utilites/labels.ts:205
+#: src/ee/crm/utilites/labels.ts:207
 msgid "We stopped this campaign because the account was suspended. It won't start again, and nobody else will get it."
 msgstr "Hesap askıya alındığı için bu kampanyayı durdurduk. Yeniden başlamayacak ve başka kimse almayacak."
 
@@ -28048,7 +28259,7 @@ msgstr "Ödemenizi onaylayamadık. Lütfen tekrar deneyin veya destek ile ileti�
 msgid "We were unable to validate your VAT number after multiple attempts. We'll continue trying in the background. Please check back later."
 msgstr "Birden fazla denemeden sonra KDV numaranızı doğrulayamadık. Arka planda denemeye devam edeceğiz. Lütfen daha sonra tekrar kontrol edin."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:174
+#: src/ee/crm/components/AudienceShell/index.tsx:179
 msgid "We'll build a profile for every person from the orders and check-ins you already have. Nothing changes for your attendees."
 msgstr "Elinizdeki siparişlerden ve check-in'lerden her kişi için bir profil oluşturacağız. Katılımcılarınız için hiçbir şey değişmez."
 
@@ -28093,7 +28304,7 @@ msgstr "KDV numaranızı arka planda doğrulayacağız. Herhangi bir sorun olurs
 msgid "We're processing your order. Please wait..."
 msgstr "Siparişinizi işliyoruz. Lütfen bekleyin..."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:160
+#: src/ee/crm/components/AudienceShell/index.tsx:165
 msgid "We're reading your past orders, tickets and check-ins. You can leave this page; it carries on in the background."
 msgstr "Geçmiş siparişlerinizi, biletlerinizi ve check-in'lerinizi okuyoruz. Bu sayfadan ayrılabilirsiniz; işlem arka planda devam eder."
 
@@ -28148,7 +28359,7 @@ msgstr "Webhook bildirim göndermeyecek"
 msgid "Webhook will send notifications"
 msgstr "Webhook bildirim gönderecek"
 
-#: src/components/layouts/Event/index.tsx:167
+#: src/components/layouts/Event/index.tsx:168
 #: src/components/layouts/OrganizerLayout/index.tsx:182
 #: src/components/modals/DuplicateEventModal/index.tsx:167
 #: src/components/routes/event/Webhooks/index.tsx:74
@@ -28205,7 +28416,7 @@ msgstr "Tekrar hoş geldiniz"
 msgid "Welcome back{0} 👋"
 msgstr "Tekrar hoş geldin{0} 👋"
 
-#: src/ee/crm/utilites/labels.ts:276
+#: src/ee/crm/utilites/labels.ts:278
 msgid "Welcome first-timers"
 msgstr "İlk kez gelenleri karşılayın"
 
@@ -28217,7 +28428,7 @@ msgstr "Sağlıklı yaşam"
 msgid "What"
 msgstr "Ne"
 
-#: src/components/forms/ProductForm/index.tsx:350
+#: src/components/forms/ProductForm/index.tsx:351
 msgid "What are Tiered Products?"
 msgstr "Kademeli Ürünler nedir?"
 
@@ -28241,7 +28452,7 @@ msgstr "Bu kod hangi ürünler için geçerli? (Varsayılan olarak tümü için 
 msgid "What products should this capacity apply to?"
 msgstr "Bu kapasite hangi ürünler için geçerli olmalı?"
 
-#: src/components/modals/CreateEventModal/index.tsx:350
+#: src/components/modals/CreateEventModal/index.tsx:351
 msgid "What should people expect?"
 msgstr "Katılımcılar neler bekleyebilir?"
 
@@ -28390,7 +28601,7 @@ msgstr "Giriş açıldığında"
 msgid "When customers purchase tickets, their orders will appear here."
 msgstr "Müşteriler bilet satın aldığında, siparişleri burada görünecektir."
 
-#: src/ee/crm/utilites/labels.ts:315
+#: src/ee/crm/utilites/labels.ts:317
 msgid "When each date ends · ticket holders"
 msgstr "Her tarih bittiğinde · bilet sahipleri"
 
@@ -28430,11 +28641,11 @@ msgstr "Satışlar ne zaman açılır"
 msgid "When someone joins"
 msgstr "Biri katıldığında"
 
-#: src/ee/crm/utilites/labels.ts:284
+#: src/ee/crm/utilites/labels.ts:286
 msgid "When someone joins a segment, like your subscribers or your VIPs, send them an email."
 msgstr "Biri bir segmente katıldığında, örneğin abonelerinize veya VIP'lerinize, ona bir e-posta gönderin."
 
-#: src/ee/crm/utilites/labels.ts:319
+#: src/ee/crm/utilites/labels.ts:321
 msgid "When someone joins the segment · {audience}"
 msgstr "Biri segmente katıldığında · {audience}"
 
@@ -28442,7 +28653,7 @@ msgstr "Biri segmente katıldığında · {audience}"
 msgid "When someone picks an event"
 msgstr "Biri bir etkinlik seçtiğinde"
 
-#: src/ee/crm/utilites/labels.ts:283
+#: src/ee/crm/utilites/labels.ts:285
 msgid "When someone starts booking but doesn't finish, send them back to the event."
 msgstr "Biri rezervasyona başlayıp tamamlamadığında, onu etkinliğe geri getirin."
 
@@ -28454,11 +28665,11 @@ msgstr "Şu sorunun yanıtı"
 msgid "When the event starts"
 msgstr "Etkinlik başladığında"
 
-#: src/ee/crm/utilites/labels.ts:280
+#: src/ee/crm/utilites/labels.ts:282
 msgid "When you publish a new event, email your audience about it with a link to book."
 msgstr "Yeni bir etkinlik yayınladığınızda, kitlenize rezervasyon bağlantısı içeren bir e-posta gönderin."
 
-#: src/ee/crm/utilites/labels.ts:321
+#: src/ee/crm/utilites/labels.ts:323
 msgid "When you publish an event · {audience}"
 msgstr "Bir etkinlik yayınladığınızda · {audience}"
 
@@ -28526,6 +28737,10 @@ msgstr "Kimler alır"
 msgid "Who's on?"
 msgstr "Sahnede kim var?"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:98
+msgid "Who's selling your tickets?"
+msgstr "Biletlerinizi kim satıyor?"
+
 #: src/components/common/TeamAccessFields/index.tsx:112
 #: src/components/common/TeamAccessPanel/index.tsx:90
 #: src/components/routes/settings/Team/MemberRow.tsx:45
@@ -28548,7 +28763,7 @@ msgstr "Widget oluşturuldu"
 msgid "Widget deleted"
 msgstr "Widget silindi"
 
-#: src/components/layouts/Event/index.tsx:166
+#: src/components/layouts/Event/index.tsx:167
 #: src/components/layouts/OrganizerLayout/index.tsx:174
 msgid "Widget Embed"
 msgstr "Widget Yerleştirme"
@@ -28575,7 +28790,7 @@ msgstr "Widget türü"
 msgid "Width"
 msgstr "Genişlik"
 
-#: src/ee/crm/utilites/labels.ts:275
+#: src/ee/crm/utilites/labels.ts:277
 msgid "Win back lapsed regulars"
 msgstr "Uzaklaşan müdavimleri geri kazanın"
 
@@ -28613,7 +28828,7 @@ msgstr "İş e-postası"
 msgid "Working"
 msgstr "Çalışıyor"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:142
+#: src/components/forms/ProductForm/ProductDrawer.tsx:146
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:84
 #: src/components/modals/CreateProductCategoryModal/index.tsx:58
 #: src/components/modals/CreatePromoCodeModal/index.tsx:59
@@ -28720,7 +28935,7 @@ msgstr "Evet - Geçerli bir AB KDV kayıt numaram var"
 msgid "Yes, cancel my order"
 msgstr "Evet, siparişimi iptal et"
 
-#: src/components/forms/ProductForm/index.tsx:523
+#: src/components/forms/ProductForm/index.tsx:524
 msgid "Yes, remove them"
 msgstr "Evet, kaldır"
 
@@ -28807,7 +29022,7 @@ msgstr "Sipariş başına en fazla {max} koltuk seçebilirsiniz"
 msgid "You can configure additional service fees and taxes in your account settings."
 msgstr "Hesap ayarlarınızda ek hizmet ücretleri ve vergileri yapılandırabilirsiniz."
 
-#: src/components/forms/ProductForm/index.tsx:617
+#: src/components/forms/ProductForm/index.tsx:618
 msgid "You can create a promo code which targets this product on the"
 msgstr "Bu ürünü hedefleyen bir promosyon kodu oluşturabilirsiniz"
 
@@ -28871,7 +29086,7 @@ msgstr "Bu bileti satışta olduğu sürece kullanamazsınız."
 msgid "You cannot archive the last active organizer on your account."
 msgstr "Hesabınızdaki son aktif organizatörü arşivleyemezsiniz."
 
-#: src/components/forms/ProductForm/index.tsx:218
+#: src/components/forms/ProductForm/index.tsx:219
 msgid "You cannot change the product type as there are attendees associated with this product."
 msgstr "Bu ürünle ilişkili katılımcılar olduğu için ürün türünü değiştiremezsiniz."
 
@@ -28896,7 +29111,7 @@ msgstr "Sağlayıcı bilgilerini değiştirdiniz, bu yüzden istemci sırrını 
 msgid "You confirmed it's you. Continue within a few minutes."
 msgstr "Kimliğinizi doğruladınız. Birkaç dakika içinde devam edin."
 
-#: src/components/layouts/Event/index.tsx:232
+#: src/components/layouts/Event/index.tsx:233
 msgid "You don't have access to this event"
 msgstr "Bu etkinliğe erişiminiz yok"
 
@@ -28928,11 +29143,11 @@ msgstr "Mesajlaşma limitinize ulaştınız."
 msgid "You have run out of time to complete your order."
 msgstr "Siparişinizi tamamlamak için zamanınız doldu."
 
-#: src/components/forms/ProductForm/index.tsx:521
+#: src/components/forms/ProductForm/index.tsx:522
 msgid "You have taxes and fees added to a Free Product. Would you like to remove them?"
 msgstr "Ücretsiz Bir Ürüne eklenen vergiler ve ücretleriniz var. Bunları kaldırmak ister misiniz?"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:57
+#: src/components/forms/ProductForm/ProductDrawer.tsx:59
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:43
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:748
 msgid "You have unsaved changes. Are you sure you want to discard them?"
@@ -29066,7 +29281,7 @@ msgstr "Bir sonraki ekranda nasıl ödeyeceğinizi ve ödenecek tutarı görecek
 msgid "You'll see how to pay and the amount due on the next screen."
 msgstr "Bir sonraki ekranda nasıl ödeyeceğinizi ve ödenecek tutarı göreceksiniz."
 
-#: src/components/modals/CreateEventModal/index.tsx:374
+#: src/components/modals/CreateEventModal/index.tsx:375
 msgid "You'll set the dates and schedule after the event is created."
 msgstr "Tarihleri ve programı etkinlik oluşturulduktan sonra ayarlayacaksın."
 
@@ -29227,7 +29442,7 @@ msgstr "Katılımcılarınız başarıyla dışa aktarıldı."
 msgid "Your attendees will appear here once they have registered for your event. You can also manually add attendees."
 msgstr "Katılımcılarınız etkinliğinize kaydolduktan sonra burada görünecek. Ayrıca elle katılımcı ekleyebilirsiniz."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:224
+#: src/ee/crm/components/AudienceShell/index.tsx:229
 msgid "Your audience is still here and new orders keep being added. Some older details may be out of date until a refresh finishes."
 msgstr "Kitleniz hâlâ burada ve yeni siparişler eklenmeye devam ediyor. Bir yenileme tamamlanana kadar bazı eski bilgiler güncel olmayabilir."
 
@@ -29267,7 +29482,7 @@ msgstr "Bilgileriniz"
 msgid "Your Email"
 msgstr "E-postanız"
 
-#: src/components/routes/settings/Profile/index.tsx:176
+#: src/components/routes/settings/Profile/index.tsx:180
 msgid "Your email request change to <0>{0}</0> is pending. Please check your email to confirm"
 msgstr "<0>{0}</0> adresine e-posta değişiklik talebiniz beklemede. Onaylamak için lütfen e-postanızı kontrol edin"
 
@@ -29360,7 +29575,7 @@ msgstr "Adınız"
 msgid "Your Name"
 msgstr "Adınız"
 
-#: src/components/routes/settings/Profile/index.tsx:171
+#: src/components/routes/settings/Profile/index.tsx:175
 msgid "Your name, sign-in email and preferences."
 msgstr "Adınız, giriş e-postanız ve tercihleriniz."
 

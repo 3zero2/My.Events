@@ -13,12 +13,12 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
-#: src/components/layouts/Event/index.tsx:262
+#: src/components/layouts/Event/index.tsx:263
 #: src/components/layouts/OrganizerLayout/index.tsx:299
 msgid "- Click to Publish"
 msgstr "- Click to Publish"
 
-#: src/components/layouts/Event/index.tsx:264
+#: src/components/layouts/Event/index.tsx:265
 #: src/components/layouts/OrganizerLayout/index.tsx:301
 msgid "- Click to Unpublish"
 msgstr "- Click to Unpublish"
@@ -71,7 +71,7 @@ msgstr "{0, plural, one {# check-in} other {# check-ins}}"
 msgid "{0, plural, one {# contact added} other {# contacts added}}"
 msgstr "{0, plural, one {# contact added} other {# contacts added}}"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:164
+#: src/ee/crm/components/AudienceShell/index.tsx:169
 msgid "{0, plural, one {# contact found so far} other {# contacts found so far}}"
 msgstr "{0, plural, one {# contact found so far} other {# contacts found so far}}"
 
@@ -629,21 +629,25 @@ msgstr "{count} add-ons"
 msgid "{count} times"
 msgstr "{count} times"
 
-#: src/ee/crm/utilites/labels.ts:316
+#: src/ee/crm/utilites/labels.ts:318
 msgid "{days, plural, one {# day after each date ends · ticket holders} other {# days after each date ends · ticket holders}}"
 msgstr "{days, plural, one {# day after each date ends · ticket holders} other {# days after each date ends · ticket holders}}"
 
-#: src/ee/crm/utilites/labels.ts:310
+#: src/ee/crm/utilites/labels.ts:312
 msgid "{days, plural, one {# day before each date · subscribers without a ticket} other {# days before each date · subscribers without a ticket}}"
 msgstr "{days, plural, one {# day before each date · subscribers without a ticket} other {# days before each date · subscribers without a ticket}}"
 
-#: src/ee/crm/utilites/labels.ts:309
+#: src/ee/crm/utilites/labels.ts:311
 msgid "{days, plural, one {# day before each date · ticket holders} other {# days before each date · ticket holders}}"
 msgstr "{days, plural, one {# day before each date · ticket holders} other {# days before each date · ticket holders}}"
 
 #: src/ee/sso/components/SingleSignOn/AccessSettings.tsx:16
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr "{days, plural, one {# day} other {# days}}"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:22
+msgid "{days, plural, one {Doors open in # day} other {Doors open in # days}}"
+msgstr "{days, plural, one {Doors open in # day} other {Doors open in # days}}"
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:25
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:47
@@ -657,6 +661,10 @@ msgstr "{days} days before"
 #: src/components/common/Countdown/index.tsx:68
 msgid "{days} days, {hours} hours, {minutes} minutes, and {seconds} seconds"
 msgstr "{days} days, {hours} hours, {minutes} minutes, and {seconds} seconds"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:62
+msgid "{daysToGo, plural, one {# day to go} other {# days to go}}"
+msgstr "{daysToGo, plural, one {# day to go} other {# days to go}}"
 
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:29
 msgid "{diffHr}h ago"
@@ -673,6 +681,10 @@ msgstr "{diffSec}s ago"
 #: src/ee/sso/components/SingleSignOn/EnforcementPanel.tsx:127
 msgid "{enforcedCount, plural, one {# member will need to sign in with {providerName}.} other {# members will need to sign in with {providerName}.}}"
 msgstr "{enforcedCount, plural, one {# member will need to sign in with {providerName}.} other {# members will need to sign in with {providerName}.}}"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:81
+msgid "{eventCount, plural, one {# event in. Meet your regulars.} other {# events in. Meet your regulars.}}"
+msgstr "{eventCount, plural, one {# event in. Meet your regulars.} other {# events in. Meet your regulars.}}"
 
 #: src/components/routes/settings/Team/MemberRow.tsx:52
 msgid "{eventCount, plural, one {# event} other {# events}}"
@@ -714,7 +726,7 @@ msgstr "{hours, plural, one {# hour} other {# hours}}"
 msgid "{hours, plural, one {The last email wasn't sent: it waited more than # hour for review. The next one is sent for review again.} other {The last email wasn't sent: it waited more than # hours for review. The next one is sent for review again.}}"
 msgstr "{hours, plural, one {The last email wasn't sent: it waited more than # hour for review. The next one is sent for review again.} other {The last email wasn't sent: it waited more than # hours for review. The next one is sent for review again.}}"
 
-#: src/ee/crm/utilites/labels.ts:209
+#: src/ee/crm/utilites/labels.ts:211
 msgid "{hours, plural, one {This campaign couldn't be sent within # hour of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.} other {This campaign couldn't be sent within # hours of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.}}"
 msgstr "{hours, plural, one {This campaign couldn't be sent within # hour of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.} other {This campaign couldn't be sent within # hours of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.}}"
 
@@ -939,6 +951,18 @@ msgstr "{peopleAdded, plural, one {# person added} other {# people added}}"
 msgid "{productCount} ticket types configured"
 msgstr "{productCount} ticket types configured"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:118
+msgid "{productName} has {tierCount} price tiers. Turn on sequential release and each one opens as the last sells out."
+msgstr "{productName} has {tierCount} price tiers. Turn on sequential release and each one opens as the last sells out."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:34
+msgid "{productName} is {percentSold}% sold"
+msgstr "{productName} is {percentSold}% sold"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:31
+msgid "{productName} is sold out"
+msgstr "{productName} is sold out"
+
 #: src/components/routes/event/HomepageDesigner/SectionsEditor/SectionContentEditor.tsx:224
 msgid "{provider} video found"
 msgstr "{provider} video found"
@@ -1128,7 +1152,7 @@ msgstr "{used} (no limit)"
 msgid "{used} of {capacity}"
 msgstr "{used} of {capacity}"
 
-#: src/ee/crm/utilites/labels.ts:304
+#: src/ee/crm/utilites/labels.ts:306
 msgid "{wait} after a checkout is abandoned · {audience}"
 msgstr "{wait} after a checkout is abandoned · {audience}"
 
@@ -1152,15 +1176,15 @@ msgstr "+ {formattedAmount} fees & tax"
 msgid "+ {formattedAmount} tax"
 msgstr "+ {formattedAmount} tax"
 
-#: src/components/modals/CreateEventModal/index.tsx:448
+#: src/components/modals/CreateEventModal/index.tsx:449
 msgid "+ Category"
 msgstr "+ Category"
 
-#: src/components/modals/CreateEventModal/index.tsx:459
+#: src/components/modals/CreateEventModal/index.tsx:460
 msgid "+ Description"
 msgstr "+ Description"
 
-#: src/components/modals/CreateEventModal/index.tsx:400
+#: src/components/modals/CreateEventModal/index.tsx:401
 msgid "+ End time"
 msgstr "+ End time"
 
@@ -1252,7 +1276,7 @@ msgstr "<0>Linked event:</0> {eventTitle}"
 msgid "<0>Opted in through an import only:</0> {importOnlyLabel}"
 msgstr "<0>Opted in through an import only:</0> {importOnlyLabel}"
 
-#: src/components/forms/ProductForm/index.tsx:326
+#: src/components/forms/ProductForm/index.tsx:327
 msgid "<0>Please enter the price excluding taxes and fees.</0><1>Taxes and fees can be added below.</1>"
 msgstr "<0>Please enter the price excluding taxes and fees.</0><1>Taxes and fees can be added below.</1>"
 
@@ -1316,7 +1340,7 @@ msgstr "1 attendee is registered for this session."
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:25
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:47
-#: src/ee/crm/utilites/labels.ts:294
+#: src/ee/crm/utilites/labels.ts:296
 msgid "1 day"
 msgstr "1 day"
 
@@ -1337,7 +1361,7 @@ msgid "1 day before event"
 msgstr "1 day before event"
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:28
-#: src/ee/crm/utilites/labels.ts:296
+#: src/ee/crm/utilites/labels.ts:298
 msgid "1 hour"
 msgstr "1 hour"
 
@@ -1468,7 +1492,7 @@ msgstr "3 days after a draft event is created, if nothing on the account is live
 msgid "3 days after signup, if the account owner has confirmed their email but hasn't created an event."
 msgstr "3 days after signup, if the account owner has confirmed their email but hasn't created an event."
 
-#: src/ee/crm/utilites/labels.ts:292
+#: src/ee/crm/utilites/labels.ts:294
 msgid "3 hours"
 msgstr "3 hours"
 
@@ -1524,7 +1548,7 @@ msgstr "A check-in list lets staff scan tickets at the door on a phone, tablet, 
 msgid "A compact, centred card"
 msgstr "A compact, centred card"
 
-#: src/ee/crm/utilites/labels.ts:282
+#: src/ee/crm/utilites/labels.ts:284
 msgid "A few days before each date, remind ticket holders, or nudge subscribers who haven't booked yet."
 msgstr "A few days before each date, remind ticket holders, or nudge subscribers who haven't booked yet."
 
@@ -1579,6 +1603,10 @@ msgstr "A profile can have up to {MAX_IMAGES} photos."
 #: src/components/forms/PromoCodeForm/index.tsx:148
 msgid "A promo code with no discount can be used to reveal hidden products."
 msgstr "A promo code with no discount can be used to reveal hidden products."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:63
+msgid "A quick reminder the day before cuts no-shows. Write it now and schedule it to send itself."
+msgstr "A quick reminder the day before cuts no-shows. Write it now and schedule it to send itself."
 
 #: src/components/routes/event/Settings/Sections/EventTypeSettings/index.tsx:71
 msgid "A recurring event can become a single event when it has exactly one active date and no orders. The date's own prices, product visibility, capacity and label are removed; its time and location are kept."
@@ -1716,7 +1744,7 @@ msgstr "Accepting makes this ticket yours. The sender's copy stops working strai
 #: src/components/common/TeamAccessFields/index.tsx:205
 #: src/components/common/TeamAccessFields/index.tsx:207
 #: src/components/common/TeamAccessPanel/index.tsx:118
-#: src/components/forms/ProductForm/index.tsx:610
+#: src/components/forms/ProductForm/index.tsx:611
 #: src/components/routes/oauth/Connect/index.tsx:117
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:237
 #: src/components/routes/settings/Team/index.tsx:218
@@ -1803,7 +1831,7 @@ msgstr "Account name"
 msgid "Account not found"
 msgstr "Account not found"
 
-#: src/ee/crm/utilites/labels.ts:333
+#: src/ee/crm/utilites/labels.ts:335
 msgid "Account not trusted yet"
 msgstr "Account not trusted yet"
 
@@ -1839,7 +1867,7 @@ msgstr "Account updated successfully"
 msgid "Account verification revoked"
 msgstr "Account verification revoked"
 
-#: src/ee/crm/utilites/labels.ts:331
+#: src/ee/crm/utilites/labels.ts:333
 msgid "Account's first campaign"
 msgstr "Account's first campaign"
 
@@ -1967,7 +1995,7 @@ msgstr "Active members"
 msgid "Active payment methods"
 msgstr "Active payment methods"
 
-#: src/components/routes/event/products.tsx:99
+#: src/components/routes/event/products.tsx:104
 msgid "Active purchases"
 msgstr "Active purchases"
 
@@ -2085,6 +2113,10 @@ msgstr "Add a text label"
 #: src/components/routes/event/Lineup/ScheduleBuilder/ScheduleItemModal.tsx:85
 msgid "Add a title or pick someone from the lineup"
 msgstr "Add a title or pick someone from the lineup"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:100
+msgid "Add a tracking link"
+msgstr "Add a tracking link"
 
 #: src/components/common/WidgetEditor/InstallPanel.tsx:96
 msgid "Add after the embed code"
@@ -2204,6 +2236,14 @@ msgstr "Add event details"
 msgid "Add follow-up question"
 msgstr "Add follow-up question"
 
+#: src/components/common/AgentHint/AgentPluginButtons.tsx:39
+msgid "Add Hi.Events to ChatGPT (opens in a new tab)"
+msgstr "Add Hi.Events to ChatGPT (opens in a new tab)"
+
+#: src/components/common/AgentHint/AgentPluginButtons.tsx:25
+msgid "Add Hi.Events to Claude (opens in a new tab)"
+msgstr "Add Hi.Events to Claude (opens in a new tab)"
+
 #: src/components/routes/event/Lineup/ProfileLinksField.tsx:63
 msgid "Add link"
 msgstr "Add link"
@@ -2308,6 +2348,10 @@ msgstr "Add tag"
 msgid "Add tax or fee"
 msgstr "Add tax or fee"
 
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:48
+msgid "Add the Hi.Events app to Claude or ChatGPT and sign in. No key needed."
+msgstr "Add the Hi.Events app to Claude or ChatGPT and sign in. No key needed."
+
 #: src/ee/sso/components/SingleSignOn/providers.tsx:65
 msgid "Add the redirect URI below and allow the openid, email and profile scopes."
 msgstr "Add the redirect URI below and allow the openid, email and profile scopes."
@@ -2342,7 +2386,7 @@ msgstr "Add tickets"
 msgid "Add tickets or products to this event to see their sales here."
 msgstr "Add tickets or products to this event to see their sales here."
 
-#: src/components/forms/ProductForm/index.tsx:385
+#: src/components/forms/ProductForm/index.tsx:386
 msgid "Add tier"
 msgstr "Add tier"
 
@@ -2394,11 +2438,11 @@ msgstr "Add your social media handles and website URL. These will be displayed o
 msgid "Add-on only"
 msgstr "Add-on only"
 
-#: src/components/forms/ProductForm/index.tsx:566
+#: src/components/forms/ProductForm/index.tsx:567
 msgid "Add-on products"
 msgstr "Add-on products"
 
-#: src/components/forms/ProductForm/index.tsx:547
+#: src/components/forms/ProductForm/index.tsx:548
 #: src/components/routes/product-widget/SelectProducts/index.tsx:520
 msgid "Add-ons"
 msgstr "Add-ons"
@@ -2519,7 +2563,7 @@ msgstr "Admin Dashboard"
 msgid "Admins"
 msgstr "Admins"
 
-#: src/components/forms/ProductForm/index.tsx:233
+#: src/components/forms/ProductForm/index.tsx:234
 msgid "Admits attendees to your event"
 msgstr "Admits attendees to your event"
 
@@ -2565,7 +2609,7 @@ msgstr "Affiliate sales will not be tracked. This will deactivate the affiliate.
 msgid "Affiliate updated successfully"
 msgstr "Affiliate updated successfully"
 
-#: src/components/layouts/Event/index.tsx:147
+#: src/components/layouts/Event/index.tsx:148
 #: src/components/modals/DuplicateEventModal/index.tsx:126
 #: src/components/routes/event/Affiliates/index.tsx:63
 msgid "Affiliates"
@@ -2583,11 +2627,11 @@ msgstr "Affiliates help you track sales generated by partners and influencers. C
 msgid "after"
 msgstr "after"
 
-#: src/ee/crm/utilites/labels.ts:281
+#: src/ee/crm/utilites/labels.ts:283
 msgid "After an event ends, thank everyone who had a ticket."
 msgstr "After an event ends, thank everyone who had a ticket."
 
-#: src/components/forms/ProductForm/index.tsx:636
+#: src/components/forms/ProductForm/index.tsx:637
 msgid "After purchase"
 msgstr "After purchase"
 
@@ -2609,7 +2653,11 @@ msgstr "Age check (18+)"
 msgid "Agenda"
 msgstr "Agenda"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:43
+#: src/components/common/AgentHint/index.tsx:25
+msgid "AI assistant tip"
+msgstr "AI assistant tip"
+
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:57
 msgid "AI assistants such as Claude and ChatGPT connect by signing in, without a key. Add this MCP server URL to your assistant to connect it."
 msgstr "AI assistants such as Claude and ChatGPT connect by signing in, without a key. Add this MCP server URL to your assistant to connect it."
 
@@ -2758,7 +2806,7 @@ msgstr "All Occurrences"
 msgid "All Products"
 msgstr "All Products"
 
-#: src/components/routes/event/products.tsx:102
+#: src/components/routes/event/products.tsx:107
 msgid "All purchases, including cancelled"
 msgstr "All purchases, including cancelled"
 
@@ -2829,11 +2877,11 @@ msgstr "Allow attendees to update their ticket information (name, email) via a s
 msgid "Allow buyers to copy their details to all attendees"
 msgstr "Allow buyers to copy their details to all attendees"
 
-#: src/components/forms/ProductForm/index.tsx:479
+#: src/components/forms/ProductForm/index.tsx:480
 msgid "Allow customers to join a waitlist when this product is sold out"
 msgstr "Allow customers to join a waitlist when this product is sold out"
 
-#: src/components/forms/ProductForm/index.tsx:478
+#: src/components/forms/ProductForm/index.tsx:479
 msgid "Allow customers to join a waitlist when this product is sold out. Customers join the waitlist for a specific date."
 msgstr "Allow customers to join a waitlist when this product is sold out. Customers join the waitlist for a specific date."
 
@@ -3027,7 +3075,7 @@ msgstr "An opt-out from any address stops campaigns to this person."
 msgid "An optional description of this category to display on the event page."
 msgstr "An optional description of this category to display on the event page."
 
-#: src/components/forms/ProductForm/index.tsx:600
+#: src/components/forms/ProductForm/index.tsx:601
 msgid "An optional message to display on the highlighted product, e.g. \"Selling fast 🔥\" or \"Best value\""
 msgstr "An optional message to display on the highlighted product, e.g. \"Selling fast 🔥\" or \"Best value\""
 
@@ -3051,7 +3099,7 @@ msgstr "Analytics"
 msgid "and"
 msgstr "and"
 
-#: src/ee/crm/utilites/labels.ts:270
+#: src/ee/crm/utilites/labels.ts:272
 msgid "Announce new events"
 msgstr "Announce new events"
 
@@ -3192,11 +3240,11 @@ msgstr "API keys can't be created while you're impersonating someone."
 msgid "API reference"
 msgstr "API reference"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:29
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:32
 msgid "App disconnected"
 msgstr "App disconnected"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:79
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:94
 msgid "App on your computer"
 msgstr "App on your computer"
 
@@ -3265,11 +3313,11 @@ msgstr "Applies to every tier of this ticket"
 msgid "Applies to sessions started through {providerName}. People then sign in again."
 msgstr "Applies to sessions started through {providerName}. People then sign in again."
 
-#: src/components/forms/ProductForm/index.tsx:653
+#: src/components/forms/ProductForm/index.tsx:654
 msgid "Applies when ticket resale is enabled in the event settings."
 msgstr "Applies when ticket resale is enabled in the event settings."
 
-#: src/components/forms/ProductForm/index.tsx:646
+#: src/components/forms/ProductForm/index.tsx:647
 msgid "Applies when ticket transfers are enabled in the event settings. Turn this off for tickets that must stay with the person they were issued to."
 msgstr "Applies when ticket transfers are enabled in the event settings. Turn this off for tickets that must stay with the person they were issued to."
 
@@ -3461,7 +3509,7 @@ msgstr "Are you sure you want to delete this webhook?"
 msgid "Are you sure you want to leave?"
 msgstr "Are you sure you want to leave?"
 
-#: src/components/layouts/Event/index.tsx:212
+#: src/components/layouts/Event/index.tsx:213
 msgid "Are you sure you want to make this event draft? This will make the event invisible to the public"
 msgstr "Are you sure you want to make this event draft? This will make the event invisible to the public"
 
@@ -3563,7 +3611,7 @@ msgstr "As"
 msgid "As your business is based in Ireland, Irish VAT at 23% applies automatically to all platform fees."
 msgstr "As your business is based in Ireland, Irish VAT at 23% applies automatically to all platform fees."
 
-#: src/components/layouts/Event/index.tsx:233
+#: src/components/layouts/Event/index.tsx:234
 #: src/components/layouts/OrganizerLayout/index.tsx:272
 msgid "Ask an account admin to give you access, or open one of your own events."
 msgstr "Ask an account admin to give you access, or open one of your own events."
@@ -3575,6 +3623,14 @@ msgstr "Ask an account admin to update your permissions."
 #: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Ask buyers to use their order reference when paying"
 msgstr "Ask buyers to use their order reference when paying"
+
+#: src/components/common/ReportWorkspace/index.tsx:111
+msgid "Ask Claude or ChatGPT things like \"Which tickets sold best last month?\""
+msgstr "Ask Claude or ChatGPT things like \"Which tickets sold best last month?\""
+
+#: src/components/modals/CreateProductModal/index.tsx:102
+msgid "Ask Claude or ChatGPT to create them all in one go, with prices, quantities and sale dates."
+msgstr "Ask Claude or ChatGPT to create them all in one go, with prices, quantities and sale dates."
 
 #: src/components/forms/QuestionForm/index.tsx:224
 msgid "Ask for"
@@ -3782,7 +3838,7 @@ msgstr "attendees"
 #: src/components/common/ProductsTable/index.tsx:96
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:530
 #: src/components/common/StatBoxes/index.tsx:75
-#: src/components/layouts/Event/index.tsx:151
+#: src/components/layouts/Event/index.tsx:152
 #: src/components/modals/ManageOccurrenceModal/index.tsx:179
 #: src/components/modals/ManageOrderModal/index.tsx:356
 #: src/components/routes/admin/Dashboard/index.tsx:285
@@ -3800,7 +3856,7 @@ msgstr "attendees"
 msgid "Attendees"
 msgstr "Attendees"
 
-#: src/components/routes/organizer/Reports/index.tsx:47
+#: src/components/routes/organizer/Reports/index.tsx:66
 msgid "Attendees and check-ins for every event, across all time."
 msgstr "Attendees and check-ins for every event, across all time."
 
@@ -3858,6 +3914,10 @@ msgstr "Audience Campaigns"
 #: src/ee/licensing/components/LicenceModal/index.tsx:67
 msgid "Audience contacts can still be viewed and deleted. New orders stop being added, automations and scheduled campaigns stop sending, and segments and campaigns can't be created or sent."
 msgstr "Audience contacts can still be viewed and deleted. New orders stop being added, automations and scheduled campaigns stop sending, and segments and campaigns can't be created or sent."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:82
+msgid "Audience gathers every buyer from every event into one list, so you can email the people most likely to come back."
+msgstr "Audience gathers every buyer from every event into one list, so you can email the people most likely to come back."
 
 #: src/ee/crm/components/AudienceShell/index.tsx:75
 msgid "Audience hasn't been turned on for this account yet."
@@ -4046,7 +4106,7 @@ msgstr "Awesome Organizer Ltd."
 #: src/components/layouts/EventHomepage/Lineup/ProfileModal.tsx:52
 #: src/components/layouts/EventHomepage/Lineup/SessionModal.tsx:82
 #: src/components/layouts/SettingsLayout/index.tsx:60
-#: src/components/modals/CreateEventModal/index.tsx:251
+#: src/components/modals/CreateEventModal/index.tsx:252
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:151
 #: src/ee/box-office/components/layouts/BoxOffice/AttendeeQuestionsStage.tsx:118
 #: src/ee/box-office/components/layouts/BoxOffice/TenderStage.tsx:55
@@ -4192,8 +4252,8 @@ msgstr "Base Price"
 msgid "Based on {0}. This event keeps its own copy."
 msgstr "Based on {0}. This event keeps its own copy."
 
-#: src/components/forms/ProductForm/index.tsx:443
-#: src/components/forms/ProductForm/index.tsx:446
+#: src/components/forms/ProductForm/index.tsx:444
+#: src/components/forms/ProductForm/index.tsx:447
 msgid "Based on the global sale period above, not per date"
 msgstr "Based on the global sale period above, not per date"
 
@@ -4357,7 +4417,7 @@ msgstr "Booths"
 msgid "Borders"
 msgstr "Borders"
 
-#: src/ee/crm/utilites/labels.ts:259
+#: src/ee/crm/utilites/labels.ts:261
 msgid "Bought a ticket before it reached them"
 msgstr "Bought a ticket before it reached them"
 
@@ -4373,7 +4433,7 @@ msgstr "Bounce cleared"
 msgid "Bounced"
 msgstr "Bounced"
 
-#: src/ee/crm/utilites/labels.ts:237
+#: src/ee/crm/utilites/labels.ts:239
 msgid "Bounced or marked as spam before it reached them"
 msgstr "Bounced or marked as spam before it reached them"
 
@@ -4399,7 +4459,7 @@ msgstr "box office"
 msgid "Box office"
 msgstr "Box office"
 
-#: src/components/layouts/Event/index.tsx:153
+#: src/components/layouts/Event/index.tsx:154
 #: src/components/routes/event/orders.tsx:86
 #: src/ee/box-office/components/common/BoxOfficeTable/index.tsx:65
 #: src/ee/box-office/components/routes/event/BoxOffices/index.tsx:50
@@ -4474,7 +4534,7 @@ msgstr "Bring over the people other tools couldn't email, so you never email the
 msgid "Browse every endpoint in the API reference"
 msgstr "Browse every endpoint in the API reference"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:183
+#: src/ee/crm/components/AudienceShell/index.tsx:188
 msgid "Build my audience"
 msgstr "Build my audience"
 
@@ -4486,7 +4546,7 @@ msgstr "Build the schedule"
 msgid "Build your lineup"
 msgstr "Build your lineup"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:159
+#: src/ee/crm/components/AudienceShell/index.tsx:164
 msgid "Building your audience…"
 msgstr "Building your audience…"
 
@@ -4576,7 +4636,7 @@ msgstr "Buyer's mobile number"
 msgid "Buyers can add a mobile number if they want to."
 msgstr "Buyers can add a mobile number if they want to."
 
-#: src/components/forms/ProductForm/index.tsx:576
+#: src/components/forms/ProductForm/index.tsx:577
 msgid "Buyers can add these to their order when they select this product at checkout."
 msgstr "Buyers can add these to their order when they select this product at checkout."
 
@@ -4584,7 +4644,7 @@ msgstr "Buyers can add these to their order when they select this product at che
 msgid "Buyers can move to a free seat in the same band from their ticket page until the event starts."
 msgstr "Buyers can move to a free seat in the same band from their ticket page until the event starts."
 
-#: src/components/forms/ProductForm/index.tsx:652
+#: src/components/forms/ProductForm/index.tsx:653
 msgid "Buyers can resell this ticket"
 msgstr "Buyers can resell this ticket"
 
@@ -4809,13 +4869,13 @@ msgstr "Can't use your authenticator app or recovery codes?"
 #: src/components/common/WaitlistTable/index.tsx:124
 #: src/components/common/WaitlistTable/index.tsx:145
 #: src/components/common/WidgetEditor/NameModal.tsx:43
-#: src/components/forms/ProductForm/ProductDrawer.tsx:134
+#: src/components/forms/ProductForm/ProductDrawer.tsx:138
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:76
 #: src/components/modals/CreateAffiliateModal/index.tsx:88
 #: src/components/modals/CreateAttendeeModal/index.tsx:335
 #: src/components/modals/CreateCapacityAssignmentModal/index.tsx:75
 #: src/components/modals/CreateCheckInListModal/index.tsx:104
-#: src/components/modals/CreateEventModal/index.tsx:478
+#: src/components/modals/CreateEventModal/index.tsx:486
 #: src/components/modals/CreateOrganizerModal/index.tsx:66
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:89
 #: src/components/modals/CreateProductCategoryModal/index.tsx:56
@@ -4936,7 +4996,7 @@ msgstr "Cancel deletion"
 msgid "Cancel deletion request"
 msgstr "Cancel deletion request"
 
-#: src/components/routes/settings/Profile/index.tsx:187
+#: src/components/routes/settings/Profile/index.tsx:191
 msgid "Cancel email change"
 msgstr "Cancel email change"
 
@@ -5044,7 +5104,7 @@ msgstr "Capacity assignments"
 msgid "Capacity management"
 msgstr "Capacity management"
 
-#: src/components/layouts/Event/index.tsx:159
+#: src/components/layouts/Event/index.tsx:160
 msgid "Capacity Management"
 msgstr "Capacity Management"
 
@@ -5122,7 +5182,7 @@ msgstr "Cash tendered"
 msgid "Categories allow you to group products together. For example, you might have a category for \"Tickets\" and another for \"Merchandise\"."
 msgstr "Categories allow you to group products together. For example, you might have a category for \"Tickets\" and another for \"Merchandise\"."
 
-#: src/components/forms/ProductForm/index.tsx:279
+#: src/components/forms/ProductForm/index.tsx:280
 msgid "Categories help you organize your products. This title will be displayed on the public event page."
 msgstr "Categories help you organize your products. This title will be displayed on the public event page."
 
@@ -5131,8 +5191,8 @@ msgid "Categories reordered successfully."
 msgstr "Categories reordered successfully."
 
 #: src/components/common/WidgetEditor/ContentFields.tsx:178
-#: src/components/modals/CreateEventModal/index.tsx:449
-#: src/components/routes/event/products.tsx:146
+#: src/components/modals/CreateEventModal/index.tsx:450
+#: src/components/routes/event/products.tsx:151
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:90
 #: src/components/routes/welcome/FirstEventStep.tsx:245
 msgid "Category"
@@ -5178,7 +5238,7 @@ msgstr "Change due"
 msgid "Change duration"
 msgstr "Change duration"
 
-#: src/components/routes/settings/Profile/index.tsx:288
+#: src/components/routes/settings/Profile/index.tsx:306
 msgid "Change email"
 msgstr "Change email"
 
@@ -5455,7 +5515,7 @@ msgstr "Check-in list not found"
 msgid "Check-in lists"
 msgstr "Check-in lists"
 
-#: src/components/layouts/Event/index.tsx:152
+#: src/components/layouts/Event/index.tsx:153
 #: src/components/routes/event/CheckInLists/index.tsx:38
 msgid "Check-In Lists"
 msgstr "Check-In Lists"
@@ -5488,7 +5548,7 @@ msgstr "Check-In Status"
 msgid "Check-In URL copied to clipboard"
 msgstr "Check-In URL copied to clipboard"
 
-#: src/components/routes/organizer/Reports/index.tsx:46
+#: src/components/routes/organizer/Reports/index.tsx:65
 #: src/ee/crm/components/ContactDrawer/index.tsx:177
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:63
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:143
@@ -5679,7 +5739,7 @@ msgstr "Choose an account"
 msgid "Choose an area"
 msgstr "Choose an area"
 
-#: src/components/modals/CreateEventModal/index.tsx:135
+#: src/components/modals/CreateEventModal/index.tsx:136
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:198
 msgid "Choose an organizer"
 msgstr "Choose an organizer"
@@ -5729,7 +5789,7 @@ msgstr "Choose Code, paste the code below, and click Update."
 msgid "Choose dates"
 msgstr "Choose dates"
 
-#: src/components/modals/CreateEventModal/index.tsx:269
+#: src/components/modals/CreateEventModal/index.tsx:270
 msgid "Choose organizer"
 msgstr "Choose organizer"
 
@@ -5765,7 +5825,7 @@ msgstr "Choose what buyers and attendees are asked at checkout."
 msgid "Choose what to filter by"
 msgstr "Choose what to filter by"
 
-#: src/components/modals/CreateEventModal/index.tsx:122
+#: src/components/modals/CreateEventModal/index.tsx:123
 msgid "Choose when your event starts"
 msgstr "Choose when your event starts"
 
@@ -5931,12 +5991,12 @@ msgstr "close"
 #: src/components/common/SideDrawer/index.tsx:117
 #: src/components/common/TicketResale/SellTicketModal.tsx:122
 #: src/components/common/WidgetEditor/WidgetPreview.tsx:128
-#: src/components/forms/ProductForm/ProductDrawer.tsx:100
+#: src/components/forms/ProductForm/ProductDrawer.tsx:102
 #: src/components/layouts/CheckIn/AttendeeDetailSheet.tsx:208
 #: src/components/layouts/EventHomepage/Lineup/ProfileModal.tsx:56
 #: src/components/layouts/EventHomepage/Lineup/SessionModal.tsx:86
 #: src/components/layouts/EventHomepage/Sections/GallerySection.tsx:122
-#: src/components/modals/CreateEventModal/index.tsx:288
+#: src/components/modals/CreateEventModal/index.tsx:289
 #: src/components/modals/JoinWaitlistModal/index.tsx:117
 #: src/components/modals/JoinWaitlistModal/index.tsx:144
 #: src/components/modals/RefundOrderModal/index.tsx:172
@@ -6035,7 +6095,7 @@ msgstr "Collaborate with your team to create amazing events together."
 msgid "Collapse {label}"
 msgstr "Collapse {label}"
 
-#: src/components/forms/ProductForm/index.tsx:463
+#: src/components/forms/ProductForm/index.tsx:464
 msgid "Collapse this product when the event page is initially loaded"
 msgstr "Collapse this product when the event page is initially loaded"
 
@@ -6268,7 +6328,7 @@ msgstr "Confirm Email Change"
 
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:124
 #: src/components/common/VerifyEmailModal/index.tsx:78
-#: src/components/routes/settings/Profile/index.tsx:286
+#: src/components/routes/settings/Profile/index.tsx:304
 msgid "Confirm it's you"
 msgstr "Confirm it's you"
 
@@ -6319,7 +6379,7 @@ msgstr "Confirm your email address"
 msgid "Confirm your email address to take signups"
 msgstr "Confirm your email address to take signups"
 
-#: src/components/layouts/Event/index.tsx:340
+#: src/components/layouts/Event/index.tsx:341
 msgid "Confirm your email to access all features."
 msgstr "Confirm your email to access all features."
 
@@ -6433,11 +6493,11 @@ msgid "Connect your Twilio account before sending text messages."
 msgstr "Connect your Twilio account before sending text messages."
 
 #: src/components/routes/admin/Dashboard/index.tsx:317
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:103
 msgid "Connected"
 msgstr "Connected"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:41
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:44
 msgid "Connected apps"
 msgstr "Connected apps"
 
@@ -6941,7 +7001,7 @@ msgstr "Couldn't load this report"
 msgid "Couldn't load your API keys"
 msgstr "Couldn't load your API keys"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:53
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:68
 msgid "Couldn't load your connected apps"
 msgstr "Couldn't load your connected apps"
 
@@ -7032,7 +7092,7 @@ msgid "Covers every ticket"
 msgstr "Covers every ticket"
 
 #: src/components/routes/event/attendees.tsx:252
-#: src/components/routes/event/products.tsx:124
+#: src/components/routes/event/products.tsx:129
 #: src/components/routes/event/promo-codes.tsx:58
 msgid "Create"
 msgstr "Create"
@@ -7116,9 +7176,17 @@ msgstr "Create account"
 msgid "Create Affiliate"
 msgstr "Create Affiliate"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:128
+msgid "Create an add-on"
+msgstr "Create an add-on"
+
 #: src/components/routes/admin/Announcements/index.tsx:245
 msgid "Create an announcement to show a message to your users."
 msgstr "Create an announcement to show a message to your users."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:92
+msgid "Create an embed"
+msgstr "Create an embed"
 
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:82
 msgid "Create an event to see how it performs here."
@@ -7136,7 +7204,7 @@ msgstr "Create and change events, orders, attendees and more."
 msgid "Create and change events, tickets, questions and settings."
 msgstr "Create and change events, tickets, questions and settings."
 
-#: src/components/routes/event/products.tsx:67
+#: src/components/routes/event/products.tsx:72
 msgid "Create and configure tickets and merchandise for sale."
 msgstr "Create and configure tickets and merchandise for sale."
 
@@ -7213,7 +7281,7 @@ msgstr "Create Date"
 msgid "Create discounts, access codes for hidden tickets, and special offers."
 msgstr "Create discounts, access codes for hidden tickets, and special offers."
 
-#: src/components/modals/CreateEventModal/index.tsx:492
+#: src/components/modals/CreateEventModal/index.tsx:500
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:412
 #: src/components/routes/welcome/FirstEventStep.tsx:300
 msgid "Create event"
@@ -7237,7 +7305,7 @@ msgstr "Create form"
 msgid "Create key"
 msgstr "Create key"
 
-#: src/components/forms/ProductForm/index.tsx:573
+#: src/components/forms/ProductForm/index.tsx:574
 msgid "Create more tickets or products to offer them as add-ons"
 msgstr "Create more tickets or products to offer them as add-ons"
 
@@ -7264,7 +7332,7 @@ msgstr "Create Organizer"
 msgid "Create payment link"
 msgstr "Create payment link"
 
-#: src/components/modals/CreateProductModal/index.tsx:93
+#: src/components/modals/CreateProductModal/index.tsx:94
 msgid "Create Product"
 msgstr "Create Product"
 
@@ -7295,7 +7363,7 @@ msgstr "Create seat map"
 msgid "Create tax"
 msgstr "Create tax"
 
-#: src/components/forms/ProductForm/index.tsx:514
+#: src/components/forms/ProductForm/index.tsx:515
 msgid "Create Tax or Fee"
 msgstr "Create Tax or Fee"
 
@@ -7307,7 +7375,7 @@ msgstr "Create template"
 msgid "Create the profile first, then add photos here."
 msgstr "Create the profile first, then add photos here."
 
-#: src/components/modals/CreateProductModal/index.tsx:90
+#: src/components/modals/CreateProductModal/index.tsx:91
 msgid "Create Ticket or Product"
 msgstr "Create Ticket or Product"
 
@@ -7397,8 +7465,8 @@ msgid "CTA label is required"
 msgstr "CTA label is required"
 
 #: src/components/forms/OrganizerForm/index.tsx:51
-#: src/components/modals/CreateEventModal/index.tsx:437
 #: src/components/modals/CreateEventModal/index.tsx:438
+#: src/components/modals/CreateEventModal/index.tsx:439
 #: src/components/modals/CreateOrganizerModal/index.tsx:50
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:194
 #: src/components/routes/admin/Dashboard/index.tsx:200
@@ -7609,7 +7677,7 @@ msgid "Dark"
 msgstr "Dark"
 
 #: src/components/layouts/Admin/index.tsx:25
-#: src/components/layouts/Event/index.tsx:118
+#: src/components/layouts/Event/index.tsx:119
 #: src/components/routes/admin/Dashboard/index.tsx:332
 #: src/components/routes/event/OccurrencesTab/OccurrenceMenu.tsx:60
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:158
@@ -8208,13 +8276,17 @@ msgstr "Delivery status for each person"
 msgid "Depth"
 msgstr "Depth"
 
+#: src/components/modals/CreateEventModal/index.tsx:477
+msgid "Describe your event to Claude or ChatGPT and it sets it up for you, tickets and all."
+msgstr "Describe your event to Claude or ChatGPT and it sets it up for you, tickets and all."
+
 #: src/components/common/WidgetEditor/SectionsPicker.tsx:32
 #: src/components/forms/ProductCategoryForm/index.tsx:29
-#: src/components/forms/ProductForm/index.tsx:406
-#: src/components/forms/ProductForm/index.tsx:412
+#: src/components/forms/ProductForm/index.tsx:407
+#: src/components/forms/ProductForm/index.tsx:413
 #: src/components/forms/QuestionForm/index.tsx:123
 #: src/components/forms/TaxAndFeeForm/index.tsx:106
-#: src/components/modals/CreateEventModal/index.tsx:351
+#: src/components/modals/CreateEventModal/index.tsx:352
 #: src/components/modals/DuplicateEventModal/index.tsx:252
 #: src/components/routes/admin/SpamEvents/index.tsx:321
 #: src/components/routes/event/Lineup/ScheduleBuilder/ScheduleItemModal.tsx:200
@@ -8317,13 +8389,13 @@ msgstr "Disabling this capacity will track sales but not stop them when the limi
 #: src/components/common/DesignerShell/index.tsx:160
 #: src/components/common/SettingsPage/index.tsx:161
 #: src/components/common/WidgetEditor/index.tsx:94
-#: src/components/forms/ProductForm/ProductDrawer.tsx:60
+#: src/components/forms/ProductForm/ProductDrawer.tsx:62
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:46
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:751
 msgid "Discard"
 msgstr "Discard"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:54
+#: src/components/forms/ProductForm/ProductDrawer.tsx:56
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:40
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:745
 msgid "Discard changes?"
@@ -8342,8 +8414,8 @@ msgid "Disclaimers, contact info or a thank-you note, on a single line"
 msgstr "Disclaimers, contact info or a thank-you note, on a single line"
 
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:118
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:32
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:99
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:35
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:114
 #: src/components/routes/settings/Security/SignInMethods.tsx:217
 #: src/components/routes/settings/Security/SignInMethods.tsx:251
 #: src/ee/crm/components/SmsSettings/index.tsx:216
@@ -8351,12 +8423,12 @@ msgstr "Disclaimers, contact info or a thank-you note, on a single line"
 msgid "Disconnect"
 msgstr "Disconnect"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:103
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:118
 #: src/components/routes/settings/Security/SignInMethods.tsx:247
 msgid "Disconnect {0}"
 msgstr "Disconnect {0}"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:27
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:30
 msgid "Disconnect {name}? It stops working with your account straight away."
 msgstr "Disconnect {name}? It stops working with your account straight away."
 
@@ -8417,6 +8489,11 @@ msgstr "Dismiss setup checklist"
 msgid "Dismiss this message"
 msgstr "Dismiss this message"
 
+#: src/components/common/AgentHint/index.tsx:39
+#: src/components/common/FeatureTip/index.tsx:127
+msgid "Dismiss tip"
+msgstr "Dismiss tip"
+
 #: src/components/routes/admin/Announcements/index.tsx:158
 msgid "Dismissed"
 msgstr "Dismissed"
@@ -8441,8 +8518,8 @@ msgstr "Do you have any accessibility needs?"
 msgid "Document Label"
 msgstr "Document Label"
 
-#: src/components/modals/CreateEventModal/index.tsx:225
-#: src/components/modals/CreateEventModal/index.tsx:418
+#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:419
 msgid "Doesn't repeat"
 msgstr "Doesn't repeat"
 
@@ -8471,7 +8548,7 @@ msgid "Don't let buyers leave a single empty seat"
 msgstr "Don't let buyers leave a single empty seat"
 
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:469
-#: src/components/forms/ProductForm/index.tsx:302
+#: src/components/forms/ProductForm/index.tsx:303
 #: src/utilites/eventListingLabels.ts:22
 msgid "Donation"
 msgstr "Donation"
@@ -8505,6 +8582,14 @@ msgstr "Door staff sign in with the box office link and a PIN — no account nee
 #: src/ee/seating/components/lib/templates.ts:176
 msgid "Doors"
 msgstr "Doors"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:15
+msgid "Doors open today"
+msgstr "Doors open today"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:19
+msgid "Doors open tomorrow"
+msgstr "Doors open tomorrow"
 
 #: src/components/common/TwoFactor/RecoveryCodesDisplay.tsx:87
 msgid "Download"
@@ -8543,7 +8628,7 @@ msgstr "Download spreadsheet (.xlsx)"
 msgid "Downloading Invoice"
 msgstr "Downloading Invoice"
 
-#: src/components/layouts/Event/index.tsx:261
+#: src/components/layouts/Event/index.tsx:262
 #: src/components/layouts/OrganizerLayout/index.tsx:298
 #: src/components/routes/admin/Announcements/index.tsx:134
 #: src/components/routes/admin/Announcements/index.tsx:482
@@ -8618,6 +8703,10 @@ msgstr "Draw rows of seats"
 #: src/components/routes/event/Lineup/ImportLineupModal.tsx:430
 msgid "Drop a spreadsheet here or click to choose"
 msgstr "Drop a spreadsheet here or click to choose"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:91
+msgid "Drop a ticket widget, a buy button or your lineup into any site. It takes about two minutes."
+msgstr "Drop a ticket widget, a buy button or your lineup into any site. It takes about two minutes."
 
 #: src/components/common/CapacityHelp/index.tsx:31
 msgid "Drop-in"
@@ -8814,7 +8903,7 @@ msgstr "Each ticket is issued to its own attendee, so it reaches the right perso
 msgid "Each ticket keeps the price set on the ticket itself — only change it here if a band should cost more or less."
 msgstr "Each ticket keeps the price set on the ticket itself — only change it here if a band should cost more or less."
 
-#: src/components/forms/ProductForm/index.tsx:392
+#: src/components/forms/ProductForm/index.tsx:393
 msgid "Each tier goes on sale only after the tiers above it sell out or end. Every tier except the last needs a quantity."
 msgstr "Each tier goes on sale only after the tiers above it sell out or end. Every tier except the last needs a quantity."
 
@@ -9005,8 +9094,8 @@ msgstr "Edit name"
 msgid "Edit Order Details"
 msgstr "Edit Order Details"
 
-#: src/components/modals/EditProductModal/index.tsx:117
 #: src/components/modals/EditProductModal/index.tsx:121
+#: src/components/modals/EditProductModal/index.tsx:125
 msgid "Edit Product"
 msgstr "Edit Product"
 
@@ -9125,7 +9214,7 @@ msgstr "Eligible Check-In Lists"
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:70
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:82
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:390
-#: src/components/routes/settings/Profile/index.tsx:215
+#: src/components/routes/settings/Profile/index.tsx:219
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:89
 #: src/ee/crm/components/ImportSuppressionsModal/index.tsx:25
 #: src/ee/crm/components/NewCampaignModal/index.tsx:101
@@ -9181,17 +9270,17 @@ msgstr "Email Body"
 msgid "Email cancelled"
 msgstr "Email cancelled"
 
-#: src/components/routes/settings/Profile/index.tsx:128
+#: src/components/routes/settings/Profile/index.tsx:132
 msgid "Email change cancelled successfully"
 msgstr "Email change cancelled successfully"
 
-#: src/components/routes/settings/Profile/index.tsx:174
+#: src/components/routes/settings/Profile/index.tsx:178
 msgid "Email change pending"
 msgstr "Email change pending"
 
-#: src/components/layouts/Event/index.tsx:99
+#: src/components/layouts/Event/index.tsx:100
 #: src/components/layouts/OrganizerLayout/index.tsx:193
-#: src/components/routes/settings/Profile/index.tsx:136
+#: src/components/routes/settings/Profile/index.tsx:140
 msgid "Email confirmation resent successfully"
 msgstr "Email confirmation resent successfully"
 
@@ -9222,7 +9311,7 @@ msgstr "Email it"
 msgid "Email me a link to set a password"
 msgstr "Email me a link to set a password"
 
-#: src/components/routes/settings/Profile/index.tsx:264
+#: src/components/routes/settings/Profile/index.tsx:282
 msgid "Email me about new orders on the events I can access"
 msgstr "Email me about new orders on the events I can access"
 
@@ -9234,7 +9323,7 @@ msgstr "Email me news and updates from {organizerName}"
 msgid "Email newsletter"
 msgstr "Email newsletter"
 
-#: src/components/routes/settings/Profile/index.tsx:154
+#: src/components/routes/settings/Profile/index.tsx:158
 msgid "Email not verified"
 msgstr "Email not verified"
 
@@ -9242,7 +9331,7 @@ msgstr "Email not verified"
 msgid "Email or text the people who opted in, and see how each campaign did."
 msgstr "Email or text the people who opted in, and see how each campaign did."
 
-#: src/ee/crm/utilites/labels.ts:274
+#: src/ee/crm/utilites/labels.ts:276
 msgid "Email people who join a segment"
 msgstr "Email people who join a segment"
 
@@ -9388,7 +9477,7 @@ msgstr "Enable this capacity to stop product sales when the limit is reached"
 msgid "Enable this template for sending emails"
 msgstr "Enable this template for sending emails"
 
-#: src/components/forms/ProductForm/index.tsx:481
+#: src/components/forms/ProductForm/index.tsx:482
 msgid "Enable Waitlist"
 msgstr "Enable Waitlist"
 
@@ -9423,11 +9512,11 @@ msgstr "End can be after midnight. Separate several people with a semicolon."
 msgid "End Date"
 msgstr "End Date"
 
-#: src/components/modals/CreateEventModal/index.tsx:408
+#: src/components/modals/CreateEventModal/index.tsx:409
 msgid "End date and time"
 msgstr "End date and time"
 
-#: src/components/modals/CreateEventModal/index.tsx:130
+#: src/components/modals/CreateEventModal/index.tsx:131
 #: src/components/modals/DuplicateEventModal/index.tsx:88
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:112
 msgid "End date must be after start date"
@@ -9452,7 +9541,7 @@ msgstr "Ended {0}"
 msgid "Ends"
 msgstr "Ends"
 
-#: src/components/modals/CreateEventModal/index.tsx:399
+#: src/components/modals/CreateEventModal/index.tsx:400
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:46
 msgid "Ends {0}"
 msgstr "Ends {0}"
@@ -9698,7 +9787,7 @@ msgstr "Error confirming email change"
 msgid "Error loading logs"
 msgstr "Error loading logs"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:98
+#: src/components/forms/ProductForm/ProductDrawer.tsx:100
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:890
 msgid "Esc to close"
 msgstr "Esc to close"
@@ -9843,8 +9932,8 @@ msgstr "Event lifetime"
 msgid "Event location & venue details"
 msgstr "Event location & venue details"
 
-#: src/components/modals/CreateEventModal/index.tsx:329
 #: src/components/modals/CreateEventModal/index.tsx:330
+#: src/components/modals/CreateEventModal/index.tsx:331
 #: src/components/routes/welcome/FirstEventStep.tsx:214
 msgid "Event name"
 msgstr "Event name"
@@ -9853,7 +9942,7 @@ msgstr "Event name"
 msgid "Event name is required"
 msgstr "Event name is required"
 
-#: src/components/modals/CreateEventModal/index.tsx:117
+#: src/components/modals/CreateEventModal/index.tsx:118
 msgid "Event name should be less than 150 characters"
 msgstr "Event name should be less than 150 characters"
 
@@ -9866,7 +9955,7 @@ msgstr "Event Not Available"
 msgid "Event not live"
 msgstr "Event not live"
 
-#: src/components/layouts/Event/index.tsx:329
+#: src/components/layouts/Event/index.tsx:330
 msgid "Event Page"
 msgstr "Event Page"
 
@@ -9878,7 +9967,7 @@ msgstr "Event Preview"
 msgid "Event restored successfully"
 msgstr "Event restored successfully"
 
-#: src/components/layouts/Event/index.tsx:135
+#: src/components/layouts/Event/index.tsx:136
 #: src/components/routes/event/Settings/index.tsx:146
 msgid "Event Settings"
 msgstr "Event Settings"
@@ -9887,13 +9976,13 @@ msgstr "Event Settings"
 msgid "Event setup"
 msgstr "Event setup"
 
-#: src/components/layouts/Event/index.tsx:223
+#: src/components/layouts/Event/index.tsx:224
 #: src/components/modals/PublishEventModal/index.tsx:153
 #: src/hooks/useEventActions.tsx:45
 msgid "Event status update failed. Please try again later"
 msgstr "Event status update failed. Please try again later"
 
-#: src/components/layouts/Event/index.tsx:220
+#: src/components/layouts/Event/index.tsx:221
 #: src/hooks/useEventActions.tsx:42
 msgid "Event status updated"
 msgstr "Event status updated"
@@ -9941,7 +10030,7 @@ msgstr "Event Updated"
 #: src/components/routes/events/Dashboard/index.tsx:81
 #: src/components/routes/organizer/Events/index.tsx:34
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:84
-#: src/components/routes/organizer/Reports/index.tsx:31
+#: src/components/routes/organizer/Reports/index.tsx:50
 #: src/ee/crm/components/ContactDrawer/index.tsx:175
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:61
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:141
@@ -10007,6 +10096,10 @@ msgstr "Every area needs its own name"
 msgid "Every band needs a name"
 msgstr "Every band needs a name"
 
+#: src/ee/crm/utilites/labels.ts:182
+msgid "Every campaign gets a quick automatic check before it goes out."
+msgstr "Every campaign gets a quick automatic check before it goes out."
+
 #: src/components/common/EmailTemplateEditor/CTAConfiguration.tsx:23
 msgid "Every email template must include a call-to-action button that links to the appropriate page"
 msgstr "Every email template must include a call-to-action button that links to the appropriate page"
@@ -10019,7 +10112,7 @@ msgstr "Every event has a box office"
 msgid "Every event has a check-in list"
 msgstr "Every event has a check-in list"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:201
+#: src/ee/crm/components/AudienceShell/index.tsx:206
 msgid "Every order, ticket, check-in and waitlist join, across all your events."
 msgstr "Every order, ticket, check-in and waitlist join, across all your events."
 
@@ -10104,7 +10197,7 @@ msgstr "Everyone who opted in"
 msgid "Everyone who opted in to texts"
 msgstr "Everyone who opted in to texts"
 
-#: src/components/forms/ProductForm/index.tsx:401
+#: src/components/forms/ProductForm/index.tsx:402
 msgid "Everything else — tap to edit"
 msgstr "Everything else — tap to edit"
 
@@ -10228,7 +10321,7 @@ msgstr "Export CSV"
 msgid "Export failed. Please try again."
 msgstr "Export failed. Please try again."
 
-#: src/components/routes/event/products.tsx:91
+#: src/components/routes/event/products.tsx:96
 msgid "Export purchases"
 msgstr "Export purchases"
 
@@ -10436,7 +10529,7 @@ msgid "Failed to export orders"
 msgstr "Failed to export orders"
 
 #: src/components/modals/ProductPurchasesModal/index.tsx:169
-#: src/components/routes/event/products.tsx:58
+#: src/components/routes/event/products.tsx:63
 msgid "Failed to export purchases. Please try again."
 msgstr "Failed to export purchases. Please try again."
 
@@ -10645,6 +10738,10 @@ msgstr "FAQ"
 msgid "Fast payouts to your bank"
 msgstr "Fast payouts to your bank"
 
+#: src/components/modals/CreateEventModal/index.tsx:476
+msgid "Faster with an AI assistant"
+msgstr "Faster with an AI assistant"
+
 #: src/components/routes/admin/Accounts/AccountDetail/AccountFeatureFlags.tsx:39
 msgid "Feature flag updated"
 msgstr "Feature flag updated"
@@ -10657,6 +10754,10 @@ msgstr "Feature flags"
 #: src/components/routes/admin/FeatureFlags/index.tsx:127
 msgid "Feature Flags"
 msgstr "Feature Flags"
+
+#: src/components/routes/settings/Profile/index.tsx:267
+msgid "Feature tips"
+msgstr "Feature tips"
 
 #: src/components/routes/event/Lineup/LineupPreview.tsx:20
 #: src/utilites/lineup.ts:47
@@ -10705,7 +10806,7 @@ msgstr "Feed"
 
 #: src/components/common/InlineOrderSummary/index.tsx:164
 #: src/components/common/OrdersTable/index.tsx:235
-#: src/components/forms/ProductForm/index.tsx:502
+#: src/components/forms/ProductForm/index.tsx:503
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:88
 #: src/components/routes/settings/TaxesAndFees/index.tsx:126
 msgid "Fees"
@@ -10903,8 +11004,8 @@ msgstr "First Invoice Number"
 #: src/components/routes/event/Questions/CheckoutPreview.tsx:35
 #: src/components/routes/product-widget/CollectInformation/index.tsx:547
 #: src/components/routes/product-widget/CollectInformation/index.tsx:787
-#: src/components/routes/settings/Profile/index.tsx:199
-#: src/components/routes/settings/Profile/index.tsx:200
+#: src/components/routes/settings/Profile/index.tsx:203
+#: src/components/routes/settings/Profile/index.tsx:204
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:182
 #: src/components/routes/ticket-transfer/Claim/index.tsx:161
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:85
@@ -11138,7 +11239,7 @@ msgstr "Foyer"
 #: src/components/common/OrderSummary/index.tsx:111
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:160
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:170
-#: src/components/forms/ProductForm/index.tsx:301
+#: src/components/forms/ProductForm/index.tsx:302
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:157
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:229
 #: src/ee/box-office/components/layouts/BoxOffice/AmountSheet.tsx:37
@@ -11385,6 +11486,10 @@ msgstr "GitHub"
 msgid "Give an existing member access"
 msgstr "Give an existing member access"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:99
+msgid "Give each promoter, partner or channel its own tracking link and see exactly what each one brings in."
+msgstr "Give each promoter, partner or channel its own tracking link and see exactly what each one brings in."
+
 #: src/components/routes/event/Lineup/index.tsx:349
 msgid "Give everyone a time"
 msgstr "Give everyone a time"
@@ -11429,7 +11534,7 @@ msgstr "Give this text message a name so you can find it later"
 msgid "Give this ticket to someone else. They get their own ticket and this one stops working."
 msgstr "Give this ticket to someone else. They get their own ticket and this one stops working."
 
-#: src/components/modals/CreateEventModal/index.tsx:114
+#: src/components/modals/CreateEventModal/index.tsx:115
 msgid "Give your event a name"
 msgstr "Give your event a name"
 
@@ -11483,7 +11588,7 @@ msgstr "Go to Schedule"
 msgid "Go to seating settings"
 msgstr "Go to seating settings"
 
-#: src/components/layouts/Event/index.tsx:234
+#: src/components/layouts/Event/index.tsx:235
 #: src/components/layouts/OrganizerLayout/index.tsx:273
 #: src/ee/crm/components/routes/AudienceOverview/index.tsx:272
 #: src/ee/crm/components/routes/AudienceOverview/index.tsx:298
@@ -11514,6 +11619,10 @@ msgstr "Google Calendar"
 #: src/components/common/CheckIn/CheckInDescriptionModal.tsx:40
 msgid "Got it"
 msgstr "Got it"
+
+#: src/components/common/FeatureTip/index.tsx:92
+msgid "Got it. We'll save the next tip for another day."
+msgstr "Got it. We'll save the next tip for another day."
 
 #: src/ee/licensing/components/routes/admin/Licence/index.tsx:33
 #: src/ee/licensing/licenceNotice.ts:80
@@ -11577,7 +11686,7 @@ msgstr "Gross sales per day"
 msgid "Group by stage or room"
 msgstr "Group by stage or room"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:215
+#: src/ee/crm/components/AudienceShell/index.tsx:220
 msgid "Group people by what they did, then email the ones who opted in."
 msgstr "Group people by what they did, then email the ones who opted in."
 
@@ -11593,7 +11702,7 @@ msgstr "Grow your list beyond ticket buyers. Everyone confirms by email before t
 msgid "Guest"
 msgstr "Guest"
 
-#: src/components/layouts/Event/index.tsx:150
+#: src/components/layouts/Event/index.tsx:151
 msgid "Guest Management"
 msgstr "Guest Management"
 
@@ -11743,7 +11852,7 @@ msgstr "Hi.Events fee"
 msgid "Hi.Events hasn't verified this app. Only continue if you started connecting it yourself and you trust it."
 msgstr "Hi.Events hasn't verified this app. Only continue if you started connecting it yourself and you trust it."
 
-#: src/components/routes/organizer/Reports/index.tsx:54
+#: src/components/routes/organizer/Reports/index.tsx:73
 msgid "Hi.Events platform fees and the VAT charged on them, payment by payment."
 msgstr "Hi.Events platform fees and the VAT charged on them, payment by payment."
 
@@ -11827,6 +11936,10 @@ msgstr "Hide \"Have a promo code?\""
 msgid "Hide {label}"
 msgstr "Hide {label}"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:107
+msgid "Hide a ticket until someone enters a promo code. Handy for VIPs, crew or early access."
+msgstr "Hide a ticket until someone enters a promo code. Handy for VIPs, crew or early access."
+
 #: src/components/common/AdvancedOptions/index.tsx:28
 msgid "Hide advanced options"
 msgstr "Hide advanced options"
@@ -11869,19 +11982,19 @@ msgstr "Hide Hi.Events branding"
 msgid "Hide Preview"
 msgstr "Hide Preview"
 
-#: src/components/forms/ProductForm/index.tsx:445
+#: src/components/forms/ProductForm/index.tsx:446
 msgid "Hide product after sale end date"
 msgstr "Hide product after sale end date"
 
-#: src/components/forms/ProductForm/index.tsx:442
+#: src/components/forms/ProductForm/index.tsx:443
 msgid "Hide product before sale start date"
 msgstr "Hide product before sale start date"
 
-#: src/components/forms/ProductForm/index.tsx:622
+#: src/components/forms/ProductForm/index.tsx:623
 msgid "Hide product unless user has applicable promo code"
 msgstr "Hide product unless user has applicable promo code"
 
-#: src/components/forms/ProductForm/index.tsx:461
+#: src/components/forms/ProductForm/index.tsx:462
 msgid "Hide product when sold out"
 msgstr "Hide product when sold out"
 
@@ -11901,7 +12014,7 @@ msgstr "Hide the date"
 msgid "Hide this category?"
 msgstr "Hide this category?"
 
-#: src/components/forms/ProductForm/index.tsx:627
+#: src/components/forms/ProductForm/index.tsx:628
 msgid "Hide this product from customers"
 msgstr "Hide this product from customers"
 
@@ -11917,15 +12030,15 @@ msgstr "Hides sold out"
 msgid "Hiding a product will prevent users from seeing it on the event page."
 msgstr "Hiding a product will prevent users from seeing it on the event page."
 
-#: src/components/forms/ProductForm/index.tsx:585
+#: src/components/forms/ProductForm/index.tsx:586
 msgid "Highlight"
 msgstr "Highlight"
 
-#: src/components/forms/ProductForm/index.tsx:599
+#: src/components/forms/ProductForm/index.tsx:600
 msgid "Highlight Message"
 msgstr "Highlight Message"
 
-#: src/components/forms/ProductForm/index.tsx:592
+#: src/components/forms/ProductForm/index.tsx:593
 msgid "Highlight this product"
 msgstr "Highlight this product"
 
@@ -11934,7 +12047,7 @@ msgstr "Highlight this product"
 msgid "Highlighted"
 msgstr "Highlighted"
 
-#: src/components/forms/ProductForm/index.tsx:593
+#: src/components/forms/ProductForm/index.tsx:594
 msgid "Highlighted products will have a different background color to make them stand out on the event page."
 msgstr "Highlighted products will have a different background color to make them stand out on the event page."
 
@@ -11960,7 +12073,7 @@ msgstr "Hold back {0} seats on {dateCount} dates"
 msgid "Hold places for"
 msgstr "Hold places for"
 
-#: src/components/forms/ProductForm/index.tsx:645
+#: src/components/forms/ProductForm/index.tsx:646
 msgid "Holders can transfer this ticket"
 msgstr "Holders can transfer this ticket"
 
@@ -11969,7 +12082,7 @@ msgstr "Holders can transfer this ticket"
 msgid "Homepage Design"
 msgstr "Homepage Design"
 
-#: src/components/layouts/Event/index.tsx:137
+#: src/components/layouts/Event/index.tsx:138
 #: src/components/layouts/OrganizerLayout/index.tsx:173
 msgid "Homepage Designer"
 msgstr "Homepage Designer"
@@ -12191,7 +12304,7 @@ msgstr "If the widget doesn't appear, a security plugin may be removing scripts.
 msgid "If you cancel within 30 days, access comes back, but your events stay unpublished until you publish them again."
 msgstr "If you cancel within 30 days, access comes back, but your events stay unpublished until you publish them again."
 
-#: src/components/routes/settings/Profile/index.tsx:179
+#: src/components/routes/settings/Profile/index.tsx:183
 msgid "If you did not request this change, please immediately change your password."
 msgstr "If you did not request this change, please immediately change your password."
 
@@ -12525,7 +12638,7 @@ msgstr "Instant Stripe payouts"
 msgid "Instructions"
 msgstr "Instructions"
 
-#: src/components/layouts/Event/index.tsx:165
+#: src/components/layouts/Event/index.tsx:166
 #: src/components/layouts/OrganizerLayout/index.tsx:181
 #: src/components/modals/DuplicateEventModal/index.tsx:165
 msgid "Integrations"
@@ -12849,7 +12962,7 @@ msgstr "Just wrapped"
 msgid "Keep connection"
 msgstr "Keep connection"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:60
+#: src/components/forms/ProductForm/ProductDrawer.tsx:62
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:46
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:751
 msgid "Keep editing"
@@ -12916,7 +13029,7 @@ msgstr "Keys can't sign in or manage your team, payouts, profile or security set
 msgid "Keys that never expire stay valid until you revoke them. Only use this for servers you control."
 msgstr "Keys that never expire stay valid until you revoke them. Only use this for servers you control."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:207
+#: src/ee/crm/components/AudienceShell/index.tsx:212
 msgid "Know who comes back"
 msgstr "Know who comes back"
 
@@ -12953,7 +13066,7 @@ msgstr "Landscape"
 #: src/components/common/WidgetEditor/BehaviourPanel.tsx:41
 #: src/components/modals/CreateAttendeeModal/index.tsx:240
 #: src/components/modals/ManageAttendeeModal/index.tsx:197
-#: src/components/routes/settings/Profile/index.tsx:227
+#: src/components/routes/settings/Profile/index.tsx:231
 msgid "Language"
 msgstr "Language"
 
@@ -13013,7 +13126,7 @@ msgstr "Last 7 days"
 msgid "Last 90 days"
 msgstr "Last 90 days"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:92
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:107
 #: src/components/routes/settings/Team/index.tsx:220
 #: src/components/routes/settings/Team/MemberRow.tsx:165
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:59
@@ -13038,8 +13151,8 @@ msgstr "Last confirmed"
 #: src/components/modals/ManageAttendeeModal/index.tsx:245
 #: src/components/modals/ManageOrderModal/index.tsx:299
 #: src/components/routes/event/Questions/CheckoutPreview.tsx:36
-#: src/components/routes/settings/Profile/index.tsx:206
-#: src/components/routes/settings/Profile/index.tsx:207
+#: src/components/routes/settings/Profile/index.tsx:210
+#: src/components/routes/settings/Profile/index.tsx:211
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:189
 #: src/components/routes/ticket-transfer/Claim/index.tsx:162
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:86
@@ -13202,6 +13315,10 @@ msgstr "Left wing"
 msgid "Length"
 msgstr "Length"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:72
+msgid "Let attendees pass a ticket to a friend, or resell it through your event page. The seller is refunded automatically."
+msgstr "Let attendees pass a ticket to a friend, or resell it through your event page. The seller is refunded automatically."
+
 #: src/ee/seating/components/routes/event/Seating/SeatingRulesCard.tsx:46
 msgid "Let buyers change their seat after booking"
 msgstr "Let buyers change their seat after booking"
@@ -13254,6 +13371,10 @@ msgstr "Let your team sign in with Okta, Microsoft Entra ID or Google Workspace"
 #: src/ee/sso/components/SingleSignOn/SsoSetupDrawer.tsx:69
 msgid "Let your team sign in with your identity provider"
 msgstr "Let your team sign in with your identity provider"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:117
+msgid "Let your tiers release themselves"
+msgstr "Let your tiers release themselves"
 
 #: src/components/routes/admin/FeatureFlags/featureFlagLabels.ts:19
 msgid "Lets accounts connect their identity provider, verify email domains and require single sign-on."
@@ -13352,7 +13473,7 @@ msgstr "Lineup"
 msgid "Lineup & schedule"
 msgstr "Lineup & schedule"
 
-#: src/components/layouts/Event/index.tsx:136
+#: src/components/layouts/Event/index.tsx:137
 #: src/components/routes/event/Lineup/index.tsx:58
 msgid "Lineup & Schedule"
 msgstr "Lineup & Schedule"
@@ -13472,7 +13593,7 @@ msgstr "Listing closed. The seller has been emailed."
 msgid "Listing withdrawn. Your ticket works again."
 msgstr "Listing withdrawn. Your ticket works again."
 
-#: src/components/layouts/Event/index.tsx:263
+#: src/components/layouts/Event/index.tsx:264
 #: src/components/layouts/OrganizerLayout/index.tsx:300
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:122
 #: src/components/routes/event/Lineup/EventStatusBadge.tsx:8
@@ -13638,6 +13759,10 @@ msgstr "Lost access?"
 #: src/components/routes/settings/Security/index.tsx:200
 msgid "Lost your phone or switching apps? Turn it off, then on again to connect a new authenticator."
 msgstr "Lost your phone or switching apps? Turn it off, then on again to connect a new authenticator."
+
+#: src/components/modals/CreateProductModal/index.tsx:101
+msgid "Lots of tickets to add?"
+msgstr "Lots of tickets to add?"
 
 #: src/ee/seating/components/routes/organizer/SeatMaps/index.tsx:66
 msgid "Main auditorium"
@@ -13881,7 +14006,7 @@ msgstr "Max Recipients / Message"
 msgid "Maximum {cap} per order"
 msgstr "Maximum {cap} per order"
 
-#: src/components/forms/ProductForm/index.tsx:539
+#: src/components/forms/ProductForm/index.tsx:540
 msgid "Maximum Per Order"
 msgstr "Maximum Per Order"
 
@@ -14012,7 +14137,7 @@ msgid "Message Sent"
 msgstr "Message Sent"
 
 #: src/components/layouts/Admin/index.tsx:30
-#: src/components/layouts/Event/index.tsx:154
+#: src/components/layouts/Event/index.tsx:155
 #: src/components/routes/event/messages.tsx:235
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:146
 msgid "Messages"
@@ -14052,11 +14177,11 @@ msgstr "Mezzanine standing"
 msgid "Min {min} per order"
 msgstr "Min {min} per order"
 
-#: src/components/forms/ProductForm/index.tsx:537
+#: src/components/forms/ProductForm/index.tsx:538
 msgid "Minimum Per Order"
 msgstr "Minimum Per Order"
 
-#: src/components/forms/ProductForm/index.tsx:324
+#: src/components/forms/ProductForm/index.tsx:325
 msgid "Minimum Price"
 msgstr "Minimum Price"
 
@@ -14368,7 +14493,7 @@ msgstr "My Tickets"
 #: src/components/forms/CheckInListForm/index.tsx:100
 #: src/components/forms/ProductCategoryForm/index.tsx:15
 #: src/components/forms/ProductCategoryForm/index.tsx:16
-#: src/components/forms/ProductForm/index.tsx:208
+#: src/components/forms/ProductForm/index.tsx:209
 #: src/components/forms/TaxAndFeeForm/index.tsx:62
 #: src/components/modals/DuplicateEventModal/index.tsx:223
 #: src/components/routes/admin/Configurations/index.tsx:224
@@ -14378,7 +14503,7 @@ msgstr "My Tickets"
 #: src/components/routes/organizer/People/index.tsx:119
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:368
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:226
-#: src/components/routes/settings/Profile/index.tsx:195
+#: src/components/routes/settings/Profile/index.tsx:199
 #: src/ee/box-office/components/forms/BoxOfficeForm/index.tsx:91
 #: src/ee/crm/components/routes/AudienceAutomations/AutomationModal.tsx:156
 #: src/ee/crm/components/routes/AudienceCampaign/index.tsx:571
@@ -14476,7 +14601,7 @@ msgstr "never"
 #: src/components/common/PromoCodeTable/index.tsx:119
 #: src/components/common/WebhookTable/index.tsx:160
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:22
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:93
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:108
 #: src/components/routes/settings/Team/MemberRow.tsx:166
 msgid "Never"
 msgstr "Never"
@@ -14533,7 +14658,7 @@ msgstr "New contacts added as suppressed"
 msgid "New email campaign"
 msgstr "New email campaign"
 
-#: src/components/modals/CreateEventModal/index.tsx:281
+#: src/components/modals/CreateEventModal/index.tsx:282
 msgid "New event"
 msgstr "New event"
 
@@ -14572,7 +14697,7 @@ msgstr "New label"
 msgid "New location"
 msgstr "New location"
 
-#: src/components/routes/settings/Profile/index.tsx:263
+#: src/components/routes/settings/Profile/index.tsx:281
 msgid "New order emails"
 msgstr "New order emails"
 
@@ -14584,8 +14709,8 @@ msgstr "New orders already reach your audience on their own. Use this if somethi
 msgid "New orders won't overwrite a name you set here."
 msgstr "New orders won't overwrite a name you set here."
 
-#: src/components/modals/CreateEventModal/index.tsx:254
-#: src/components/modals/CreateEventModal/index.tsx:274
+#: src/components/modals/CreateEventModal/index.tsx:255
+#: src/components/modals/CreateEventModal/index.tsx:275
 msgid "New organizer"
 msgstr "New organizer"
 
@@ -14716,7 +14841,7 @@ msgstr "Next send: {at}, after {title} on {date} ends."
 msgid "Next send: {at}, before {title} on {date}."
 msgstr "Next send: {at}, before {title} on {date}."
 
-#: src/components/modals/CreateEventModal/index.tsx:475
+#: src/components/modals/CreateEventModal/index.tsx:483
 msgid "Next, you'll add tickets and set up your event page."
 msgstr "Next, you'll add tickets and set up your event page."
 
@@ -14736,6 +14861,10 @@ msgstr "Next: payment"
 #: src/components/routes/product-widget/Payment/index.tsx:121
 msgid "Next: review your order"
 msgstr "Next: review your order"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:45
+msgid "Nice problem to have. Turn on the waitlist so people can queue for a spot instead of leaving empty-handed."
+msgstr "Nice problem to have. Turn on the waitlist so people can queue for a spot instead of leaving empty-handed."
 
 #: src/constants/eventCategories.ts:4
 msgid "Nightlife"
@@ -14913,7 +15042,7 @@ msgstr "No completed orders in this period"
 msgid "No configurations found"
 msgstr "No configurations found"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:61
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:76
 msgid "No connected apps"
 msgstr "No connected apps"
 
@@ -15102,11 +15231,11 @@ msgstr "No live events starting in the next 7 days"
 msgid "No logs found"
 msgstr "No logs found"
 
-#: src/ee/crm/utilites/labels.ts:233
+#: src/ee/crm/utilites/labels.ts:235
 msgid "No longer opted in to marketing emails"
 msgstr "No longer opted in to marketing emails"
 
-#: src/ee/crm/utilites/labels.ts:233
+#: src/ee/crm/utilites/labels.ts:235
 msgid "No longer opted in to text messages, or their number changed"
 msgstr "No longer opted in to text messages, or their number changed"
 
@@ -15286,7 +15415,7 @@ msgstr "No reader (cash only)"
 msgid "No reader is online. Check the reader's power and Wi-Fi, then reload this page."
 msgstr "No reader is online. Check the reader's power and Wi-Fi, then reload this page."
 
-#: src/ee/crm/utilites/labels.ts:265
+#: src/ee/crm/utilites/labels.ts:267
 msgid "No reason was recorded"
 msgstr "No reason was recorded"
 
@@ -15562,7 +15691,7 @@ msgstr "Nobody on your team uses a verified domain yet. People who join from one
 msgid "Nobody selected has the {tag} tag"
 msgstr "Nobody selected has the {tag} tag"
 
-#: src/ee/crm/utilites/labels.ts:201
+#: src/ee/crm/utilites/labels.ts:203
 msgid "Nobody this automation was meant for had opted in to marketing emails, so nothing was sent."
 msgstr "Nobody this automation was meant for had opted in to marketing emails, so nothing was sent."
 
@@ -15575,7 +15704,7 @@ msgstr "Nobody yet"
 msgid "Nobody yet. Search your saved profiles or type a new name above."
 msgstr "Nobody yet. Search your saved profiles or type a new name above."
 
-#: src/ee/crm/utilites/labels.ts:218
+#: src/ee/crm/utilites/labels.ts:220
 msgid "Nobody you chose could receive this campaign at its scheduled time, so it's back in your drafts. Choose who to send it to and try again."
 msgstr "Nobody you chose could receive this campaign at its scheduled time, so it's back in your drafts. Choose who to send it to and try again."
 
@@ -15957,7 +16086,7 @@ msgstr "Occurrence"
 msgid "Occurrence Cancelled"
 msgstr "Occurrence Cancelled"
 
-#: src/components/layouts/Event/index.tsx:131
+#: src/components/layouts/Event/index.tsx:132
 #: src/components/routes/event/OccurrencesTab/index.tsx:498
 msgid "Occurrence Schedule"
 msgstr "Occurrence Schedule"
@@ -16001,6 +16130,10 @@ msgstr "Off"
 #: src/components/modals/OfferWaitlistModal/index.tsx:229
 msgid "Offer"
 msgstr "Offer"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:127
+msgid "Offer merch, parking or drink tokens as add-ons, right in checkout."
+msgstr "Offer merch, parking or drink tokens as add-ons, right in checkout."
 
 #: src/components/common/WaitlistTable/index.tsx:80
 msgid "Offer Spot"
@@ -16113,7 +16246,7 @@ msgstr "on the {position} {day}"
 msgid "On the day"
 msgstr "On the day"
 
-#: src/components/forms/ProductForm/index.tsx:452
+#: src/components/forms/ProductForm/index.tsx:453
 msgid "On the event page"
 msgstr "On the event page"
 
@@ -16145,15 +16278,15 @@ msgstr "On your organizer page"
 msgid "On your phone? Open in authenticator app"
 msgstr "On your phone? Open in authenticator app"
 
-#: src/ee/crm/utilites/labels.ts:324
+#: src/ee/crm/utilites/labels.ts:326
 msgid "Once a day · {audience}"
 msgstr "Once a day · {audience}"
 
-#: src/ee/crm/utilites/labels.ts:285
+#: src/ee/crm/utilites/labels.ts:287
 msgid "Once a day, email regulars who haven't booked in six months. Nobody gets it more than twice a year."
 msgstr "Once a day, email regulars who haven't booked in six months. Nobody gets it more than twice a year."
 
-#: src/ee/crm/utilites/labels.ts:286
+#: src/ee/crm/utilites/labels.ts:288
 msgid "Once a day, welcome people who booked with you for the first time. Each person gets it once."
 msgstr "Once a day, welcome people who booked with you for the first time. Each person gets it once."
 
@@ -16187,7 +16320,7 @@ msgstr "One column, top to bottom"
 
 #: src/components/common/WidgetEditor/CustomiseGroups.tsx:97
 #: src/components/common/WidgetEditor/CustomiseGroups.tsx:118
-#: src/components/modals/CreateEventModal/index.tsx:225
+#: src/components/modals/CreateEventModal/index.tsx:226
 msgid "One date"
 msgstr "One date"
 
@@ -16199,12 +16332,16 @@ msgstr "One last step"
 msgid "One of these addresses marked a campaign as spam, so the merged contact won't receive campaigns."
 msgstr "One of these addresses marked a campaign as spam, so the merged contact won't receive campaigns."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:27
+msgid "One of your dates is filling up"
+msgstr "One of your dates is filling up"
+
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:57
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:69
 msgid "One pool shared by every date."
 msgstr "One pool shared by every date."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:200
+#: src/ee/crm/components/AudienceShell/index.tsx:205
 msgid "One profile per person"
 msgstr "One profile per person"
 
@@ -16274,7 +16411,7 @@ msgstr "Only {capacity} left"
 msgid "Only {keptEmail} decides marketing consent, and it isn't subscribed, so the merged contact won't receive campaigns. Keep the other contact to keep them subscribed."
 msgstr "Only {keptEmail} decides marketing consent, and it isn't subscribed, so the merged contact won't receive campaigns. Keep the other contact to keep them subscribed."
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:130
+#: src/components/forms/ProductForm/ProductDrawer.tsx:134
 msgid "Only a name is required — everything else has sensible defaults"
 msgstr "Only a name is required — everything else has sensible defaults"
 
@@ -16298,7 +16435,7 @@ msgstr "Only account admins can change these settings."
 msgid "Only admins can manage team access."
 msgstr "Only admins can manage team access."
 
-#: src/components/forms/ProductForm/index.tsx:560
+#: src/components/forms/ProductForm/index.tsx:561
 msgid "Only available as an add-on"
 msgstr "Only available as an add-on"
 
@@ -16452,6 +16589,7 @@ msgstr "Open"
 msgid "Open and click rates are a share of delivered emails and only cover streams with tracking turned on. Hard bounces are highlighted at 2% or more."
 msgstr "Open and click rates are a share of delivered emails and only cover streams with tracking turned on. Hard bounces are highlighted at 2% or more."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:83
 #: src/ee/crm/components/EventDashboardAudience/index.tsx:163
 msgid "Open Audience"
 msgstr "Open Audience"
@@ -16471,6 +16609,10 @@ msgstr "Open check-in"
 #: src/components/routes/event/CheckInLists/index.tsx:58
 msgid "Open Check-In"
 msgstr "Open Check-In"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:54
+msgid "Open check-in lists"
+msgstr "Open check-in lists"
 
 #: src/components/common/CheckInListList/index.tsx:167
 #: src/components/common/CheckInListTable/index.tsx:165
@@ -16534,6 +16676,10 @@ msgstr "Open timetable"
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:173
 msgid "Open your authenticator app, tap the + button and scan the code."
 msgstr "Open your authenticator app, tap the + button and scan the code."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:119
+msgid "Open your tickets"
+msgstr "Open your tickets"
 
 #: src/components/routes/admin/EmailDelivery/index.tsx:97
 #: src/ee/crm/components/routes/AudienceCampaign/Recipients.tsx:37
@@ -16607,7 +16753,7 @@ msgstr "Opted out"
 msgid "Opted out of text messages"
 msgstr "Opted out of text messages"
 
-#: src/ee/crm/utilites/labels.ts:231
+#: src/ee/crm/utilites/labels.ts:233
 msgid "Opted out of text messages before it reached them"
 msgstr "Opted out of text messages before it reached them"
 
@@ -16820,7 +16966,7 @@ msgstr "Order Holders"
 msgid "Order ID"
 msgstr "Order ID"
 
-#: src/components/forms/ProductForm/index.tsx:531
+#: src/components/forms/ProductForm/index.tsx:532
 msgid "Order limits"
 msgstr "Order limits"
 
@@ -16929,7 +17075,7 @@ msgstr "orders"
 #: src/components/common/OccurrenceAttendeesAndOrders/index.tsx:65
 #: src/components/common/WidgetEditor/WidgetStats.tsx:16
 #: src/components/layouts/Admin/index.tsx:29
-#: src/components/layouts/Event/index.tsx:145
+#: src/components/layouts/Event/index.tsx:146
 #: src/components/modals/ManageOccurrenceModal/index.tsx:183
 #: src/components/routes/admin/Attribution/index.tsx:140
 #: src/components/routes/admin/Dashboard/index.tsx:224
@@ -16998,7 +17144,7 @@ msgstr "Organization Name"
 #: src/components/common/TeamAccessFields/index.tsx:96
 #: src/components/common/WidgetEditor/SectionsPicker.tsx:36
 #: src/components/layouts/EventHomepage/index.tsx:219
-#: src/components/modals/CreateEventModal/index.tsx:270
+#: src/components/modals/CreateEventModal/index.tsx:271
 #: src/components/routes/admin/SpamEvents/index.tsx:147
 #: src/components/routes/admin/SpamEvents/index.tsx:331
 #: src/components/routes/events/Dashboard/index.tsx:116
@@ -17014,7 +17160,7 @@ msgstr "Organizer"
 msgid "Organizer archived successfully"
 msgstr "Organizer archived successfully"
 
-#: src/components/layouts/Event/index.tsx:111
+#: src/components/layouts/Event/index.tsx:112
 #: src/components/layouts/OrganizerLayout/index.tsx:113
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:158
 msgid "Organizer Dashboard"
@@ -17152,7 +17298,7 @@ msgstr "Override removed"
 msgid "Override the global default for this account."
 msgstr "Override the global default for this account."
 
-#: src/components/layouts/Event/index.tsx:117
+#: src/components/layouts/Event/index.tsx:118
 #: src/components/layouts/OrganizerLayout/index.tsx:131
 msgid "Overview"
 msgstr "Overview"
@@ -17204,7 +17350,7 @@ msgstr "Pages: {pageCount}"
 msgid "paid"
 msgstr "paid"
 
-#: src/components/forms/ProductForm/index.tsx:300
+#: src/components/forms/ProductForm/index.tsx:301
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:439
 msgid "Paid"
 msgstr "Paid"
@@ -17575,7 +17721,7 @@ msgstr "Pending invites"
 msgid "Pending review"
 msgstr "Pending review"
 
-#: src/components/layouts/Event/index.tsx:259
+#: src/components/layouts/Event/index.tsx:260
 #: src/components/routes/admin/Messages/index.tsx:270
 #: src/utilites/eventSummary.ts:28
 msgid "Pending Review"
@@ -17904,6 +18050,10 @@ msgstr "Plan"
 msgid "Planning an event?"
 msgstr "Planning an event?"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:71
+msgid "Plans change. Tickets can too."
+msgstr "Plans change. Tickets can too."
+
 #: src/ee/licensing/components/routes/admin/Licence/index.tsx:50
 msgid "Platform"
 msgstr "Platform"
@@ -17921,7 +18071,7 @@ msgstr "Platform fee"
 msgid "Platform fee of {0} deducted from your payout"
 msgstr "Platform fee of {0} deducted from your payout"
 
-#: src/components/routes/organizer/Reports/index.tsx:53
+#: src/components/routes/organizer/Reports/index.tsx:72
 msgid "Platform fees"
 msgstr "Platform fees"
 
@@ -17953,7 +18103,7 @@ msgstr "Please check your email and password and try again"
 msgid "Please check your email is valid"
 msgstr "Please check your email is valid"
 
-#: src/components/routes/settings/Profile/index.tsx:149
+#: src/components/routes/settings/Profile/index.tsx:153
 msgid "Please check your email to confirm your email address"
 msgstr "Please check your email to confirm your email address"
 
@@ -18152,8 +18302,8 @@ msgstr "Preview a checkout for"
 msgid "Preview as"
 msgstr "Preview as"
 
-#: src/components/layouts/Event/index.tsx:322
-#: src/components/layouts/Event/index.tsx:326
+#: src/components/layouts/Event/index.tsx:323
+#: src/components/layouts/Event/index.tsx:327
 msgid "Preview Event page"
 msgstr "Preview Event page"
 
@@ -18191,7 +18341,7 @@ msgstr "Previous photo"
 
 #: src/components/common/AttendeeTicket/index.tsx:156
 #: src/components/common/ProductsTable/index.tsx:93
-#: src/components/forms/ProductForm/index.tsx:324
+#: src/components/forms/ProductForm/index.tsx:325
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:173
 msgid "Price"
 msgstr "Price"
@@ -18232,11 +18382,11 @@ msgstr "Price this date"
 msgid "Price Tier"
 msgstr "Price Tier"
 
-#: src/components/forms/ProductForm/index.tsx:357
+#: src/components/forms/ProductForm/index.tsx:358
 msgid "Price Tiers"
 msgstr "Price Tiers"
 
-#: src/components/forms/ProductForm/index.tsx:292
+#: src/components/forms/ProductForm/index.tsx:293
 msgid "Pricing"
 msgstr "Pricing"
 
@@ -18321,7 +18471,7 @@ msgstr "Processing order"
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:442
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:580
 #: src/components/common/WaitlistTable/index.tsx:167
-#: src/components/forms/ProductForm/index.tsx:239
+#: src/components/forms/ProductForm/index.tsx:240
 #: src/components/modals/ManageAttendeeModal/index.tsx:254
 #: src/components/modals/OfferWaitlistModal/index.tsx:169
 #: src/components/routes/event/orders.tsx:68
@@ -18333,7 +18483,7 @@ msgstr "Product"
 msgid "Product answers"
 msgstr "Product answers"
 
-#: src/components/forms/ProductForm/index.tsx:278
+#: src/components/forms/ProductForm/index.tsx:279
 msgid "Product Category"
 msgstr "Product Category"
 
@@ -18353,7 +18503,7 @@ msgstr "Product Deleted"
 msgid "Product deleted successfully"
 msgstr "Product deleted successfully"
 
-#: src/components/forms/ProductForm/index.tsx:309
+#: src/components/forms/ProductForm/index.tsx:310
 msgid "Product Price Type"
 msgstr "Product Price Type"
 
@@ -18377,8 +18527,8 @@ msgstr "Product settings saved successfully"
 msgid "Product Tier"
 msgstr "Product Tier"
 
-#: src/components/forms/ProductForm/index.tsx:224
-#: src/components/forms/ProductForm/index.tsx:267
+#: src/components/forms/ProductForm/index.tsx:225
+#: src/components/forms/ProductForm/index.tsx:268
 msgid "Product Type"
 msgstr "Product Type"
 
@@ -18386,7 +18536,7 @@ msgstr "Product Type"
 msgid "Product Updated"
 msgstr "Product Updated"
 
-#: src/components/routes/settings/Profile/index.tsx:251
+#: src/components/routes/settings/Profile/index.tsx:255
 msgid "Product updates"
 msgstr "Product updates"
 
@@ -18424,7 +18574,7 @@ msgstr "Professional"
 
 #: src/components/layouts/SettingsLayout/index.tsx:62
 #: src/components/routes/event/Lineup/ProfileDrawer.tsx:271
-#: src/components/routes/settings/Profile/index.tsx:170
+#: src/components/routes/settings/Profile/index.tsx:174
 msgid "Profile"
 msgstr "Profile"
 
@@ -18436,7 +18586,7 @@ msgstr "Profile created. You can add photos now."
 msgid "Profile deleted"
 msgstr "Profile deleted"
 
-#: src/components/routes/settings/Profile/index.tsx:95
+#: src/components/routes/settings/Profile/index.tsx:99
 msgid "Profile updated successfully"
 msgstr "Profile updated successfully"
 
@@ -18449,7 +18599,7 @@ msgid "Profiles belong to the organizer. You need access to the organizer to edi
 msgstr "Profiles belong to the organizer. You need access to the organizer to edit them."
 
 #: src/components/common/CheckIn/CheckInInfoModal.tsx:47
-#: src/ee/crm/components/AudienceShell/index.tsx:162
+#: src/ee/crm/components/AudienceShell/index.tsx:167
 #: src/ee/crm/components/ImportProgress/index.tsx:45
 msgid "Progress"
 msgstr "Progress"
@@ -18475,7 +18625,7 @@ msgstr "Promo code {0}"
 msgid "Promo code only"
 msgstr "Promo code only"
 
-#: src/components/forms/ProductForm/index.tsx:620
+#: src/components/forms/ProductForm/index.tsx:621
 msgid "Promo Code page"
 msgstr "Promo Code page"
 
@@ -18489,7 +18639,7 @@ msgstr "Promo code required"
 msgid "Promo codes"
 msgstr "Promo codes"
 
-#: src/components/layouts/Event/index.tsx:146
+#: src/components/layouts/Event/index.tsx:147
 #: src/components/routes/event/promo-codes.tsx:34
 msgid "Promo Codes"
 msgstr "Promo Codes"
@@ -18517,6 +18667,10 @@ msgstr "Provide at least one address field (venue, street, city, or country)."
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:440
 msgid "Provide the following before Stripe's next review to keep payouts flowing."
 msgstr "Provide the following before Stripe's next review to keep payouts flowing."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:106
+msgid "Psst. Secret tickets."
+msgstr "Psst. Secret tickets."
 
 #: src/components/forms/ProductForm/ledgerSummaries.ts:184
 msgid "Public"
@@ -18663,6 +18817,10 @@ msgstr "Questions"
 msgid "Questions & Answers"
 msgstr "Questions & Answers"
 
+#: src/components/common/ReportWorkspace/index.tsx:110
+msgid "Questions about your numbers?"
+msgstr "Questions about your numbers?"
+
 #: src/utilites/homepageSections.ts:58
 msgid "Questions and answers people can expand."
 msgstr "Questions and answers people can expand."
@@ -18711,11 +18869,11 @@ msgstr "Rates you can add to products. They're shared by every organizer and eve
 msgid "Re-offer Spot"
 msgstr "Re-offer Spot"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:214
+#: src/ee/crm/components/AudienceShell/index.tsx:219
 msgid "Reach the right people"
 msgstr "Reach the right people"
 
-#: src/ee/crm/utilites/labels.ts:335
+#: src/ee/crm/utilites/labels.ts:337
 msgid "Reaches contacts from a recent import"
 msgstr "Reaches contacts from a recent import"
 
@@ -18763,7 +18921,7 @@ msgstr "Read aloud to people who can't see images, and shown when images are blo
 
 #: src/components/routes/oauth/Connect/index.tsx:123
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:52
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:73
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:250
 msgid "Read and write"
 msgstr "Read and write"
@@ -18778,7 +18936,7 @@ msgid "Read only"
 msgstr "Read only"
 
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:52
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:73
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:261
 msgid "Read-only"
 msgstr "Read-only"
@@ -18854,7 +19012,7 @@ msgstr "Reasons"
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:282
 #: src/components/routes/auth/Register/index.tsx:183
-#: src/components/routes/settings/Profile/index.tsx:252
+#: src/components/routes/settings/Profile/index.tsx:256
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:197
 msgid "Receive product updates from {0}."
 msgstr "Receive product updates from {0}."
@@ -18921,7 +19079,7 @@ msgstr "Recommended"
 msgid "Record Refund"
 msgstr "Record Refund"
 
-#: src/ee/crm/utilites/labels.ts:273
+#: src/ee/crm/utilites/labels.ts:275
 msgid "Recover abandoned checkouts"
 msgstr "Recover abandoned checkouts"
 
@@ -19014,7 +19172,7 @@ msgstr "Refresh your audience from all orders and check-ins?"
 msgid "Refreshing your audience in the background"
 msgstr "Refreshing your audience in the background"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:133
+#: src/ee/crm/components/AudienceShell/index.tsx:138
 msgid "Refreshing… {refreshPercent}%"
 msgstr "Refreshing… {refreshPercent}%"
 
@@ -19122,7 +19280,7 @@ msgstr "Register your sender name with ComReg, or texts show as \"Likely Scam\".
 msgid "Register your sender name with the ACMA (needs an ABN), or texts show as \"Unverified\". Texts end with an opt-out link."
 msgstr "Register your sender name with the ACMA (needs an ABN), or texts show as \"Unverified\". Texts end with an opt-out link."
 
-#: src/components/layouts/Event/index.tsx:140
+#: src/components/layouts/Event/index.tsx:141
 #: src/components/routes/event/Questions/QuestionsBuilder.tsx:194
 msgid "Registration Questions"
 msgstr "Registration Questions"
@@ -19147,7 +19305,7 @@ msgstr "Release {0} seats"
 msgid "Release {0} seats on {dateCount} dates"
 msgstr "Release {0} seats on {dateCount} dates"
 
-#: src/components/forms/ProductForm/index.tsx:391
+#: src/components/forms/ProductForm/index.tsx:392
 msgid "Release tiers in order"
 msgstr "Release tiers in order"
 
@@ -19157,7 +19315,7 @@ msgstr "Release tiers in order"
 msgid "Remaining"
 msgstr "Remaining"
 
-#: src/ee/crm/utilites/labels.ts:272
+#: src/ee/crm/utilites/labels.ts:274
 msgid "Remind people before an event"
 msgstr "Remind people before an event"
 
@@ -19224,7 +19382,7 @@ msgstr "Remove all"
 msgid "Remove card reader"
 msgstr "Remove card reader"
 
-#: src/components/modals/CreateEventModal/index.tsx:365
+#: src/components/modals/CreateEventModal/index.tsx:366
 msgid "Remove description"
 msgstr "Remove description"
 
@@ -19401,7 +19559,7 @@ msgstr "Reorder {label}"
 msgid "Reorder option {position}"
 msgstr "Reorder option {position}"
 
-#: src/components/modals/CreateEventModal/index.tsx:419
+#: src/components/modals/CreateEventModal/index.tsx:420
 msgid "Repeat"
 msgstr "Repeat"
 
@@ -19409,7 +19567,7 @@ msgstr "Repeat"
 msgid "Repeat buyers"
 msgstr "Repeat buyers"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:208
+#: src/ee/crm/components/AudienceShell/index.tsx:213
 msgid "Repeat rate, regulars who have drifted away, and who never turns up."
 msgstr "Repeat rate, regulars who have drifted away, and who never turns up."
 
@@ -19417,7 +19575,7 @@ msgstr "Repeat rate, regulars who have drifted away, and who never turns up."
 msgid "Repeated"
 msgstr "Repeated"
 
-#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:227
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:905
 msgid "Repeats"
 msgstr "Repeats"
@@ -19460,11 +19618,12 @@ msgstr "Reported one of your emails as spam. Campaigns skip them permanently."
 msgid "Reporting period: {currentLabel}"
 msgstr "Reporting period: {currentLabel}"
 
-#: src/components/common/ReportWorkspace/index.tsx:73
-#: src/components/common/ReportWorkspace/index.tsx:79
-#: src/components/layouts/Event/index.tsx:121
+#: src/components/common/ReportWorkspace/index.tsx:74
+#: src/components/common/ReportWorkspace/index.tsx:80
+#: src/components/layouts/Event/index.tsx:122
 #: src/components/layouts/OrganizerLayout/index.tsx:119
 #: src/components/routes/event/Reports/index.tsx:25
+#: src/components/routes/organizer/Reports/index.tsx:33
 msgid "Reports"
 msgstr "Reports"
 
@@ -19580,13 +19739,13 @@ msgstr "Resend Confirmation"
 msgid "Resend Confirmation Email"
 msgstr "Resend Confirmation Email"
 
-#: src/components/layouts/Event/index.tsx:342
+#: src/components/layouts/Event/index.tsx:343
 #: src/components/modals/PublishEventModal/index.tsx:94
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:169
 msgid "Resend email"
 msgstr "Resend email"
 
-#: src/components/routes/settings/Profile/index.tsx:162
+#: src/components/routes/settings/Profile/index.tsx:166
 msgid "Resend email confirmation"
 msgstr "Resend email confirmation"
 
@@ -19826,7 +19985,7 @@ msgstr "Reuse a Stripe connection from another organizer in this account."
 #: src/components/common/StatsCharts/index.tsx:70
 #: src/components/common/WidgetEditor/WidgetStats.tsx:18
 #: src/components/routes/admin/Attribution/index.tsx:134
-#: src/components/routes/organizer/Reports/index.tsx:24
+#: src/components/routes/organizer/Reports/index.tsx:43
 #: src/ee/crm/components/routes/AudienceCampaigns/index.tsx:193
 msgid "Revenue"
 msgstr "Revenue"
@@ -19928,6 +20087,10 @@ msgstr "Round"
 msgid "Round tables for dinners."
 msgstr "Round tables for dinners."
 
+#: src/ee/crm/utilites/labels.ts:339
+msgid "Routine check"
+msgstr "Routine check"
+
 #: src/ee/seating/components/SeatMapDesigner/Inspector.tsx:285
 msgid "Row label"
 msgstr "Row label"
@@ -19990,7 +20153,7 @@ msgstr "Sale"
 msgid "Sale complete"
 msgstr "Sale complete"
 
-#: src/components/forms/ProductForm/index.tsx:438
+#: src/components/forms/ProductForm/index.tsx:439
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:196
 msgid "Sale End Date"
 msgstr "Sale End Date"
@@ -20016,11 +20179,11 @@ msgstr "Sale expired"
 msgid "Sale Period"
 msgstr "Sale Period"
 
-#: src/components/forms/ProductForm/index.tsx:429
+#: src/components/forms/ProductForm/index.tsx:430
 msgid "Sale period dates apply across all dates in your schedule. To adjust prices, per-date quantities or availability for individual dates, use the overrides on the <0>Occurrence Schedule page</0>."
 msgstr "Sale period dates apply across all dates in your schedule. To adjust prices, per-date quantities or availability for individual dates, use the overrides on the <0>Occurrence Schedule page</0>."
 
-#: src/components/forms/ProductForm/index.tsx:436
+#: src/components/forms/ProductForm/index.tsx:437
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:192
 msgid "Sale Start Date"
 msgstr "Sale Start Date"
@@ -20029,7 +20192,7 @@ msgstr "Sale Start Date"
 msgid "Sale starts {0}"
 msgstr "Sale starts {0}"
 
-#: src/components/forms/ProductForm/index.tsx:422
+#: src/components/forms/ProductForm/index.tsx:423
 msgid "Sale window"
 msgstr "Sale window"
 
@@ -20107,11 +20270,11 @@ msgstr "Sales, attendance and check-ins for every occurrence of this event."
 msgid "Sales, availability and check-in switch to the date you pick."
 msgstr "Sales, availability and check-in switch to the date you pick."
 
-#: src/components/routes/organizer/Reports/index.tsx:32
+#: src/components/routes/organizer/Reports/index.tsx:51
 msgid "Sales, orders and page views for every event, across all time."
 msgstr "Sales, orders and page views for every event, across all time."
 
-#: src/components/routes/organizer/Reports/index.tsx:25
+#: src/components/routes/organizer/Reports/index.tsx:44
 msgid "Sales, refunds, tax and fees from completed orders across all your events, day by day. Days are counted in UTC."
 msgstr "Sales, refunds, tax and fees from completed orders across all your events, day by day. Days are counted in UTC."
 
@@ -20353,7 +20516,7 @@ msgstr "Saving an override creates a dedicated configuration for this organizer 
 msgid "Saving changes this Messaging Service at Twilio"
 msgstr "Saving changes this Messaging Service at Twilio"
 
-#: src/ee/crm/utilites/labels.ts:271
+#: src/ee/crm/utilites/labels.ts:273
 msgid "Say thanks after an event"
 msgstr "Say thanks after an event"
 
@@ -20403,6 +20566,10 @@ msgstr "Schedule \"{campaignTitle}\""
 msgid "Schedule ({slotRowCount})"
 msgstr "Schedule ({slotRowCount})"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:64
+msgid "Schedule a reminder"
+msgstr "Schedule a reminder"
+
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:112
 msgid "Schedule added"
 msgstr "Schedule added"
@@ -20437,7 +20604,7 @@ msgstr "Schedule Message"
 msgid "Schedule preview"
 msgstr "Schedule preview"
 
-#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:227
 msgid "Schedule set up next"
 msgstr "Schedule set up next"
 
@@ -20642,7 +20809,7 @@ msgstr "Search organizers"
 msgid "Search organizers and events"
 msgstr "Search organizers and events"
 
-#: src/components/routes/event/products.tsx:74
+#: src/components/routes/event/products.tsx:79
 msgid "Search products"
 msgstr "Search products"
 
@@ -20772,7 +20939,7 @@ msgstr "Seat sales and held seats"
 msgid "Seat spacing"
 msgstr "Seat spacing"
 
-#: src/components/layouts/Event/index.tsx:139
+#: src/components/layouts/Event/index.tsx:140
 #: src/components/routes/event/Reports/index.tsx:62
 #: src/ee/seating/components/routes/event/Seating/AttachSeatMap.tsx:40
 #: src/ee/seating/components/routes/event/Seating/index.tsx:62
@@ -20885,7 +21052,7 @@ msgstr "See what Stripe still needs"
 msgid "See whether campaigns can reach these addresses, including people you deleted. Paste up to 50, one per line or separated by commas."
 msgstr "See whether campaigns can reach these addresses, including people you deleted. Paste up to 50, one per line or separated by commas."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:170
+#: src/ee/crm/components/AudienceShell/index.tsx:175
 msgid "See who your audience really is"
 msgstr "See who your audience really is"
 
@@ -20982,7 +21149,7 @@ msgstr "Select attendee group"
 msgid "Select camera"
 msgstr "Select camera"
 
-#: src/components/forms/ProductForm/index.tsx:281
+#: src/components/forms/ProductForm/index.tsx:282
 msgid "Select category..."
 msgstr "Select category..."
 
@@ -21019,7 +21186,7 @@ msgstr "Select Product Tier"
 msgid "Select products"
 msgstr "Select products"
 
-#: src/components/forms/ProductForm/index.tsx:567
+#: src/components/forms/ProductForm/index.tsx:568
 msgid "Select products..."
 msgstr "Select products..."
 
@@ -21050,7 +21217,7 @@ msgstr "Select which attendees should receive this message"
 msgid "Select which events will trigger this webhook"
 msgstr "Select which events will trigger this webhook"
 
-#: src/components/forms/ProductForm/index.tsx:497
+#: src/components/forms/ProductForm/index.tsx:498
 msgid "Select..."
 msgstr "Select..."
 
@@ -21099,6 +21266,10 @@ msgstr "Sell at the door"
 msgid "Sell cash only"
 msgstr "Sell cash only"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:126
+msgid "Sell more than the ticket"
+msgstr "Sell more than the ticket"
+
 #: src/components/layouts/AuthLayout/AuthShell.tsx:55
 #: src/components/routes/auth/Register/index.tsx:103
 msgid "Sell out your event."
@@ -21113,6 +21284,10 @@ msgstr "Sell this ticket"
 #: src/ee/box-office/components/routes/event/BoxOffices/index.tsx:48
 msgid "Sell tickets at the door with cash, comps, or a card reader."
 msgstr "Sell tickets at the door with cash, comps, or a card reader."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:90
+msgid "Sell tickets on your own website"
+msgstr "Sell tickets on your own website"
 
 #: src/components/common/WidgetEditor/index.tsx:232
 msgid "Sell tickets on your own website. Pick a widget, then paste its code into your site."
@@ -21138,7 +21313,7 @@ msgstr "Selling as"
 msgid "Selling as {signedInName}"
 msgstr "Selling as {signedInName}"
 
-#: src/components/forms/ProductForm/index.tsx:601
+#: src/components/forms/ProductForm/index.tsx:602
 msgid "Selling fast 🔥"
 msgstr "Selling fast 🔥"
 
@@ -21512,6 +21687,10 @@ msgstr "Set to unlimited (remove limit)"
 msgid "Set up"
 msgstr "Set up"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:108
+msgid "Set up a hidden ticket"
+msgstr "Set up a hidden ticket"
+
 #: src/components/routes/event/OccurrencesTab/index.tsx:608
 msgid "Set up a recurring schedule to automatically create dates, or add them one at a time."
 msgstr "Set up a recurring schedule to automatically create dates, or add them one at a time."
@@ -21546,6 +21725,10 @@ msgstr "Set up text messages"
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:99
 msgid "Set up the tickets you'll sell and their prices"
 msgstr "Set up the tickets you'll sell and their prices"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:73
+msgid "Set up transfers"
+msgstr "Set up transfers"
 
 #: src/components/routes/settings/Security/EnableTwoFactorModal.tsx:15
 msgid "Set up two-factor authentication"
@@ -21585,7 +21768,7 @@ msgstr "Settings"
 msgid "Settings section"
 msgstr "Settings section"
 
-#: src/components/layouts/Event/index.tsx:128
+#: src/components/layouts/Event/index.tsx:129
 msgid "Setup & Design"
 msgstr "Setup & Design"
 
@@ -21630,13 +21813,17 @@ msgstr "Share"
 msgid "Share \"{name}\""
 msgstr "Share \"{name}\""
 
+#: src/components/common/FeatureTip/featureTipContent.ts:53
+msgid "Share a check-in list with your door team. They scan tickets with their phone camera, no account needed."
+msgstr "Share a check-in list with your door team. They scan tickets with their phone camera, no account needed."
+
 #: src/components/common/AffiliateTable/index.tsx:161
 #: src/components/common/AffiliateTable/index.tsx:227
 msgid "Share Affiliate Link"
 msgstr "Share Affiliate Link"
 
-#: src/components/layouts/Event/index.tsx:279
-#: src/components/layouts/Event/index.tsx:285
+#: src/components/layouts/Event/index.tsx:280
+#: src/components/layouts/Event/index.tsx:286
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:101
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:130
 msgid "Share Event"
@@ -21728,7 +21915,7 @@ msgstr "Show at checkout"
 msgid "Show attendee notes to non-logged-in staff"
 msgstr "Show attendee notes to non-logged-in staff"
 
-#: src/components/forms/ProductForm/index.tsx:459
+#: src/components/forms/ProductForm/index.tsx:460
 msgid "Show available product quantity"
 msgstr "Show available product quantity"
 
@@ -21842,6 +22029,10 @@ msgstr "Show text message opt-in checkbox"
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:136
 msgid "Show text message opt-in checkbox by default"
 msgstr "Show text message opt-in checkbox by default"
+
+#: src/components/routes/settings/Profile/index.tsx:268
+msgid "Show the occasional tip about features and AI assistants that fit what you're working on"
+msgstr "Show the occasional tip about features and AI assistants that fit what you're working on"
 
 #: src/components/forms/QuestionForm/index.tsx:254
 msgid "Show this question"
@@ -22427,11 +22618,11 @@ msgstr "Someone else paying? Share the payment details"
 msgid "Someone just took {0}. Pick another seat, or let us find similar seats for you."
 msgstr "Someone just took {0}. Pick another seat, or let us find similar seats for you."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:189
+#: src/ee/crm/components/AudienceShell/index.tsx:194
 msgid "Someone with edit access needs to try again."
 msgstr "Someone with edit access needs to try again."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:190
+#: src/ee/crm/components/AudienceShell/index.tsx:195
 msgid "Someone with edit access needs to turn this on."
 msgstr "Someone with edit access needs to turn this on."
 
@@ -22451,7 +22642,7 @@ msgstr "Something went wrong"
 msgid "Something went wrong and nothing from this file was imported. Please try again."
 msgstr "Something went wrong and nothing from this file was imported. Please try again."
 
-#: src/ee/crm/utilites/labels.ts:253
+#: src/ee/crm/utilites/labels.ts:255
 msgid "Something went wrong before this could be sent"
 msgstr "Something went wrong before this could be sent"
 
@@ -22475,7 +22666,7 @@ msgstr "Something went wrong on our side. Please try again."
 msgid "Something went wrong partway through, so only part of this file was imported. Import the same file again to finish: rows that are already in don't create duplicates."
 msgstr "Something went wrong partway through, so only part of this file was imported. Import the same file again to finish: rows that are already in don't create duplicates."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:173
+#: src/ee/crm/components/AudienceShell/index.tsx:178
 msgid "Something went wrong while building your audience. Nothing was lost."
 msgstr "Something went wrong while building your audience. Nothing was lost."
 
@@ -22502,7 +22693,7 @@ msgstr "Something went wrong. Please try again later."
 
 #: src/components/common/StatusToggle/index.tsx:75
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:30
-#: src/components/layouts/Event/index.tsx:103
+#: src/components/layouts/Event/index.tsx:104
 #: src/components/layouts/OrganizerLayout/index.tsx:197
 #: src/components/routes/admin/DeletionRequests/index.tsx:69
 #: src/components/routes/admin/Users/index.tsx:33
@@ -22516,11 +22707,11 @@ msgstr "Something went wrong. Please try again later."
 #: src/components/routes/oauth/Connect/index.tsx:72
 #: src/components/routes/product-widget/SelectProducts/index.tsx:383
 #: src/components/routes/settings/Account/DeleteAccountSection.tsx:79
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:30
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:33
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:123
 #: src/components/routes/settings/ApiKeys/index.tsx:81
-#: src/components/routes/settings/Profile/index.tsx:129
-#: src/components/routes/settings/Profile/index.tsx:139
+#: src/components/routes/settings/Profile/index.tsx:133
+#: src/components/routes/settings/Profile/index.tsx:143
 #: src/components/routes/settings/Security/DisableTwoFactorModal.tsx:46
 #: src/components/routes/settings/Security/index.tsx:52
 #: src/components/routes/settings/Security/index.tsx:100
@@ -22787,7 +22978,7 @@ msgstr "Start"
 msgid "Start check-in"
 msgstr "Start check-in"
 
-#: src/components/modals/CreateEventModal/index.tsx:387
+#: src/components/modals/CreateEventModal/index.tsx:388
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:35
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:55
 msgid "Start date"
@@ -22804,7 +22995,7 @@ msgstr "Start Date"
 msgid "Start date & time"
 msgstr "Start date & time"
 
-#: src/components/modals/CreateEventModal/index.tsx:392
+#: src/components/modals/CreateEventModal/index.tsx:393
 msgid "Start date and time"
 msgstr "Start date and time"
 
@@ -23239,7 +23430,7 @@ msgstr "Successfully confirmed email change"
 msgid "Successfully created attendee"
 msgstr "Successfully created attendee"
 
-#: src/components/modals/CreateProductModal/index.tsx:63
+#: src/components/modals/CreateProductModal/index.tsx:64
 msgid "Successfully Created Product"
 msgstr "Successfully Created Product"
 
@@ -23328,7 +23519,7 @@ msgstr "Successfully Updated Platform Fee Defaults"
 msgid "Successfully Updated Platform Fee Settings"
 msgstr "Successfully Updated Platform Fee Settings"
 
-#: src/components/modals/EditProductModal/index.tsx:106
+#: src/components/modals/EditProductModal/index.tsx:110
 msgid "Successfully updated product"
 msgstr "Successfully updated product"
 
@@ -23472,7 +23663,7 @@ msgid "System Default"
 msgstr "System Default"
 
 #: src/components/common/CapacityHelp/index.tsx:65
-#: src/components/forms/ProductForm/index.tsx:209
+#: src/components/forms/ProductForm/index.tsx:210
 msgid "T-shirt"
 msgstr "T-shirt"
 
@@ -23481,7 +23672,7 @@ msgstr "T-shirt"
 msgid "T-shirt size"
 msgstr "T-shirt size"
 
-#: src/components/forms/ProductForm/index.tsx:240
+#: src/components/forms/ProductForm/index.tsx:241
 msgid "T-shirts, mugs and more"
 msgstr "T-shirts, mugs and more"
 
@@ -23586,7 +23777,7 @@ msgstr "Targeting attendees across {0} selected sessions."
 #: src/components/routes/event/Reports/ProductSalesReport/index.tsx:28
 #: src/components/routes/event/Reports/ProductSalesReport/index.tsx:42
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:67
-#: src/components/routes/organizer/Reports/index.tsx:38
+#: src/components/routes/organizer/Reports/index.tsx:57
 #: src/components/routes/organizer/Reports/RevenueSummaryReport/index.tsx:31
 #: src/components/routes/organizer/Reports/TaxSummaryReport/index.tsx:31
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:91
@@ -23598,7 +23789,7 @@ msgstr "Tax"
 msgid "Tax collected"
 msgstr "Tax collected"
 
-#: src/components/routes/organizer/Reports/index.tsx:39
+#: src/components/routes/organizer/Reports/index.tsx:58
 msgid "Tax collected on completed orders, by tax and event."
 msgstr "Tax collected on completed orders, by tax and event."
 
@@ -23627,12 +23818,12 @@ msgid "Tax updated"
 msgstr "Tax updated"
 
 #: src/components/common/InlineOrderSummary/index.tsx:195
-#: src/components/forms/ProductForm/index.tsx:499
+#: src/components/forms/ProductForm/index.tsx:500
 #: src/components/routes/settings/TaxesAndFees/index.tsx:123
 msgid "Taxes"
 msgstr "Taxes"
 
-#: src/components/forms/ProductForm/index.tsx:489
+#: src/components/forms/ProductForm/index.tsx:490
 msgid "Taxes & fees"
 msgstr "Taxes & fees"
 
@@ -23645,11 +23836,11 @@ msgstr "Taxes & fees applied"
 msgid "Taxes and fees"
 msgstr "Taxes and fees"
 
-#: src/components/forms/ProductForm/index.tsx:496
+#: src/components/forms/ProductForm/index.tsx:497
 msgid "Taxes and Fees"
 msgstr "Taxes and Fees"
 
-#: src/components/layouts/Event/index.tsx:168
+#: src/components/layouts/Event/index.tsx:169
 #: src/components/layouts/OrganizerLayout/index.tsx:184
 #: src/components/layouts/SettingsLayout/index.tsx:67
 #: src/components/routes/event/Team/index.tsx:13
@@ -23658,7 +23849,7 @@ msgstr "Taxes and Fees"
 msgid "Team"
 msgstr "Team"
 
-#: src/components/layouts/Event/index.tsx:169
+#: src/components/layouts/Event/index.tsx:170
 #: src/components/layouts/OrganizerLayout/index.tsx:185
 msgid "Team Access"
 msgstr "Team Access"
@@ -23946,7 +24137,7 @@ msgstr "The automatic check didn't approve this campaign"
 msgid "The automatic check is still running"
 msgstr "The automatic check is still running"
 
-#: src/ee/crm/utilites/labels.ts:261
+#: src/ee/crm/utilites/labels.ts:263
 msgid "The campaign was stopped first"
 msgstr "The campaign was stopped first"
 
@@ -23971,7 +24162,7 @@ msgstr "The check-in list you are looking for does not exist."
 msgid "The code will expire in 10 minutes. Check your spam folder if you don't see the email."
 msgstr "The code will expire in 10 minutes. Check your spam folder if you don't see the email."
 
-#: src/ee/crm/utilites/labels.ts:263
+#: src/ee/crm/utilites/labels.ts:265
 msgid "The contact was deleted first"
 msgstr "The contact was deleted first"
 
@@ -24069,7 +24260,7 @@ msgstr "The key can do what you can do in {accountName}, so keep it secret."
 msgid "The language the attendee will receive emails in."
 msgstr "The language the attendee will receive emails in."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:223
+#: src/ee/crm/components/AudienceShell/index.tsx:228
 msgid "The last audience refresh didn't finish"
 msgstr "The last audience refresh didn't finish"
 
@@ -24113,19 +24304,19 @@ msgstr "The link you are trying to access has expired or is no longer valid. Ple
 msgid "The link you clicked is invalid."
 msgstr "The link you clicked is invalid."
 
-#: src/ee/crm/utilites/labels.ts:241
+#: src/ee/crm/utilites/labels.ts:243
 msgid "The mail service couldn't take the email"
 msgstr "The mail service couldn't take the email"
 
-#: src/ee/crm/utilites/labels.ts:245
+#: src/ee/crm/utilites/labels.ts:247
 msgid "The mail service didn't confirm it took the email. Not retried, in case the email did go out."
 msgstr "The mail service didn't confirm it took the email. Not retried, in case the email did go out."
 
-#: src/ee/crm/utilites/labels.ts:239
+#: src/ee/crm/utilites/labels.ts:241
 msgid "The mail service lists this address as inactive"
 msgstr "The mail service lists this address as inactive"
 
-#: src/ee/crm/utilites/labels.ts:251
+#: src/ee/crm/utilites/labels.ts:253
 msgid "The mail service refused this email"
 msgstr "The mail service refused this email"
 
@@ -24422,15 +24613,15 @@ msgstr "Their address rejected an email. Campaigns skip them."
 msgid "Their email address"
 msgstr "Their email address"
 
-#: src/ee/crm/utilites/labels.ts:235
+#: src/ee/crm/utilites/labels.ts:237
 msgid "Their email address changed first"
 msgstr "Their email address changed first"
 
-#: src/ee/crm/utilites/labels.ts:255
+#: src/ee/crm/utilites/labels.ts:257
 msgid "Their mobile number changed or was removed first"
 msgstr "Their mobile number changed or was removed first"
 
-#: src/ee/crm/utilites/labels.ts:257
+#: src/ee/crm/utilites/labels.ts:259
 msgid "Their number is in a country you no longer send to"
 msgstr "Their number is in a country you no longer send to"
 
@@ -24503,7 +24694,7 @@ msgstr "These figures are a guide. Your Stripe dashboard has the complete paymen
 msgid "These people opted in to marketing emails from us"
 msgstr "These people opted in to marketing emails from us"
 
-#: src/components/forms/ProductForm/index.tsx:360
+#: src/components/forms/ProductForm/index.tsx:361
 msgid "These prices apply across all dates in your schedule, and each tier's quantity can be per date or a total across all dates. Sale dates on tiers apply globally. You can override prices and per-date quantities for individual dates on the <0>Occurrence Schedule page</0>."
 msgstr "These prices apply across all dates in your schedule, and each tier's quantity can be per date or a total across all dates. Sale dates on tiers apply globally. You can override prices and per-date quantities for individual dates on the <0>Occurrence Schedule page</0>."
 
@@ -24607,7 +24798,7 @@ msgstr "This answer is too long. Shorten it before saving."
 msgid "This answer means you can't register for this event."
 msgstr "This answer means you can't register for this event."
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:24
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:27
 msgid "this app"
 msgstr "this app"
 
@@ -24623,19 +24814,19 @@ msgstr "This attendee has an unpaid order."
 msgid "This automated email is scheduled, so it can't be edited."
 msgstr "This automated email is scheduled, so it can't be edited."
 
-#: src/ee/crm/utilites/labels.ts:220
+#: src/ee/crm/utilites/labels.ts:222
 msgid "This automated email waited too long for review, so it was cancelled and nobody received it."
 msgstr "This automated email waited too long for review, so it was cancelled and nobody received it."
 
-#: src/ee/crm/utilites/labels.ts:222
+#: src/ee/crm/utilites/labels.ts:224
 msgid "This automated email was stopped because its automation was switched off or deleted. Nobody else will get it."
 msgstr "This automated email was stopped because its automation was switched off or deleted. Nobody else will get it."
 
-#: src/ee/crm/utilites/labels.ts:185
+#: src/ee/crm/utilites/labels.ts:187
 msgid "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us at {supportEmail} if you think that's a mistake."
 msgstr "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us at {supportEmail} if you think that's a mistake."
 
-#: src/ee/crm/utilites/labels.ts:189
+#: src/ee/crm/utilites/labels.ts:191
 msgid "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us if you think that's a mistake."
 msgstr "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us if you think that's a mistake."
 
@@ -24675,15 +24866,15 @@ msgstr "This box office no longer exists. Ask the organizer for a new link."
 msgid "This browser can't open .xlsx files. Save the file as CSV and try again."
 msgstr "This browser can't open .xlsx files. Save the file as CSV and try again."
 
-#: src/ee/crm/utilites/labels.ts:216
+#: src/ee/crm/utilites/labels.ts:218
 msgid "This campaign couldn't be sent at its scheduled time, so it's back in your drafts and nobody received it. Press Send to see what needs fixing."
 msgstr "This campaign couldn't be sent at its scheduled time, so it's back in your drafts and nobody received it. Press Send to see what needs fixing."
 
-#: src/ee/crm/utilites/labels.ts:213
+#: src/ee/crm/utilites/labels.ts:215
 msgid "This campaign couldn't be sent in time after its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it."
 msgstr "This campaign couldn't be sent in time after its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it."
 
-#: src/ee/crm/utilites/labels.ts:224
+#: src/ee/crm/utilites/labels.ts:226
 msgid "This campaign didn't go out as planned. If it's in your drafts, press Send to see what needs fixing."
 msgstr "This campaign didn't go out as planned. If it's in your drafts, press Send to see what needs fixing."
 
@@ -24695,7 +24886,7 @@ msgstr "This campaign doesn't exist any more."
 msgid "This campaign is scheduled, so it can't be edited. Move it back to draft to change it."
 msgstr "This campaign is scheduled, so it can't be edited. Move it back to draft to change it."
 
-#: src/ee/crm/utilites/labels.ts:203
+#: src/ee/crm/utilites/labels.ts:205
 msgid "This campaign stopped because its organizer was deleted."
 msgstr "This campaign stopped because its organizer was deleted."
 
@@ -24711,11 +24902,11 @@ msgstr "This campaign was sent to people filtered by spend, so only members who 
 msgid "This campaign was stopped before it finished. Anyone who hadn't received it yet was skipped."
 msgstr "This campaign was stopped before it finished. Anyone who hadn't received it yet was skipped."
 
-#: src/ee/crm/utilites/labels.ts:186
+#: src/ee/crm/utilites/labels.ts:188
 msgid "This campaign wasn't approved to send. Edit it and try again, or contact us at {supportEmail} if you think that's a mistake."
 msgstr "This campaign wasn't approved to send. Edit it and try again, or contact us at {supportEmail} if you think that's a mistake."
 
-#: src/ee/crm/utilites/labels.ts:190
+#: src/ee/crm/utilites/labels.ts:192
 msgid "This campaign wasn't approved to send. Edit it and try again, or contact us if you think that's a mistake."
 msgstr "This campaign wasn't approved to send. Edit it and try again, or contact us if you think that's a mistake."
 
@@ -24880,7 +25071,7 @@ msgstr "This event is not published. Sales are still recorded."
 msgid "This event is open to healthcare professionals only."
 msgstr "This event is open to healthcare professionals only."
 
-#: src/components/layouts/Event/index.tsx:203
+#: src/components/layouts/Event/index.tsx:204
 msgid "This event is pending manual review and cannot be published until the review is complete."
 msgstr "This event is pending manual review and cannot be published until the review is complete."
 
@@ -25108,7 +25299,7 @@ msgstr "This organizer"
 msgid "This organizer profile is not published yet"
 msgstr "This organizer profile is not published yet"
 
-#: src/components/forms/ProductForm/index.tsx:625
+#: src/components/forms/ProductForm/index.tsx:626
 msgid "This overrides all visibility settings and will hide the product from all customers."
 msgstr "This overrides all visibility settings and will hide the product from all customers."
 
@@ -25136,7 +25327,7 @@ msgstr "This product is highlighted on the event page"
 msgid "This product is sold out"
 msgstr "This product is sold out"
 
-#: src/components/forms/ProductForm/index.tsx:561
+#: src/components/forms/ProductForm/index.tsx:562
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 
@@ -25338,7 +25529,7 @@ msgstr "ticket"
 #: src/components/common/AttendeeTicket/index.tsx:149
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:442
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:580
-#: src/components/forms/ProductForm/index.tsx:232
+#: src/components/forms/ProductForm/index.tsx:233
 #: src/components/modals/CreateAttendeeModal/index.tsx:247
 #: src/components/modals/ManageAttendeeModal/index.tsx:150
 #: src/components/modals/ManageAttendeeModal/index.tsx:294
@@ -25379,7 +25570,7 @@ msgstr "Ticket Design"
 msgid "Ticket design saved successfully"
 msgstr "Ticket design saved successfully"
 
-#: src/components/layouts/Event/index.tsx:138
+#: src/components/layouts/Event/index.tsx:139
 msgid "Ticket Designer"
 msgstr "Ticket Designer"
 
@@ -25445,7 +25636,7 @@ msgstr "Ticket logo"
 msgid "Ticket Not Found"
 msgstr "Ticket Not Found"
 
-#: src/components/routes/event/products.tsx:136
+#: src/components/routes/event/products.tsx:141
 msgid "Ticket or Product"
 msgstr "Ticket or Product"
 
@@ -25457,7 +25648,7 @@ msgstr "Ticket Preview for"
 msgid "Ticket price"
 msgstr "Ticket price"
 
-#: src/components/layouts/Event/index.tsx:156
+#: src/components/layouts/Event/index.tsx:157
 #: src/components/routes/event/Resale/index.tsx:72
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:260
 msgid "Ticket resale"
@@ -25524,7 +25715,7 @@ msgstr "Ticket was cancelled"
 msgid "Ticket was used"
 msgstr "Ticket was used"
 
-#: src/components/layouts/Event/index.tsx:143
+#: src/components/layouts/Event/index.tsx:144
 msgid "Ticketing & Sales"
 msgstr "Ticketing & Sales"
 
@@ -25546,8 +25737,8 @@ msgstr "tickets"
 msgid "Tickets"
 msgstr "Tickets"
 
-#: src/components/layouts/Event/index.tsx:144
-#: src/components/routes/event/products.tsx:68
+#: src/components/layouts/Event/index.tsx:145
+#: src/components/routes/event/products.tsx:73
 msgid "Tickets & Products"
 msgstr "Tickets & Products"
 
@@ -25649,11 +25840,11 @@ msgstr "Tickets: {ticketsLabel}. Usual turnout: {usualRate}."
 msgid "Tier {0}"
 msgstr "Tier {0}"
 
-#: src/components/forms/ProductForm/index.tsx:351
+#: src/components/forms/ProductForm/index.tsx:352
 msgid "Tiered products allow you to offer multiple price options for the same product. This is perfect for early bird products, or offering different price options for different groups of people."
 msgstr "Tiered products allow you to offer multiple price options for the same product. This is perfect for early bird products, or offering different price options for different groups of people."
 
-#: src/components/forms/ProductForm/index.tsx:303
+#: src/components/forms/ProductForm/index.tsx:304
 msgid "Tiers"
 msgstr "Tiers"
 
@@ -25729,8 +25920,8 @@ msgid "Timetable"
 msgstr "Timetable"
 
 #: src/components/forms/OrganizerForm/index.tsx:60
-#: src/components/modals/CreateEventModal/index.tsx:427
 #: src/components/modals/CreateEventModal/index.tsx:428
+#: src/components/modals/CreateEventModal/index.tsx:429
 #: src/components/modals/CreateOrganizerModal/index.tsx:59
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:185
 #: src/components/routes/auth/AcceptInvitation/index.tsx:243
@@ -25738,7 +25929,7 @@ msgstr "Timetable"
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:171
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:491
 #: src/components/routes/settings/Account/index.tsx:96
-#: src/components/routes/settings/Profile/index.tsx:239
+#: src/components/routes/settings/Profile/index.tsx:243
 #: src/components/routes/welcome/FirstEventStep.tsx:276
 msgid "Timezone"
 msgstr "Timezone"
@@ -25750,6 +25941,14 @@ msgstr "Timezone is required"
 #: src/components/common/ThemeColorControls/index.tsx:111
 msgid "Tints the blurred cover image behind your page"
 msgstr "Tints the blurred cover image behind your page"
+
+#: src/components/common/FeatureTip/index.tsx:121
+msgid "Tip"
+msgstr "Tip"
+
+#: src/components/common/FeatureTip/index.tsx:108
+msgid "Tips are off. You can turn them back on in your <0>profile</0>."
+msgstr "Tips are off. You can turn them back on in your <0>profile</0>."
 
 #: src/components/routes/admin/Announcements/index.tsx:119
 #: src/components/routes/admin/Announcements/index.tsx:391
@@ -25775,7 +25974,7 @@ msgstr "to"
 msgid "To"
 msgstr "To"
 
-#: src/components/routes/settings/Profile/index.tsx:287
+#: src/components/routes/settings/Profile/index.tsx:305
 msgid "To change the email you sign in with, confirm it's you. We'll send a confirmation link to {0}."
 msgstr "To change the email you sign in with, confirm it's you. We'll send a confirmation link to {0}."
 
@@ -26043,7 +26242,7 @@ msgstr "Try adjusting your filters to see more dates."
 
 #: src/components/common/ReportView/index.tsx:248
 #: src/components/routes/product-widget/SelectProducts/index.tsx:1121
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:54
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:69
 #: src/components/routes/settings/ApiKeys/index.tsx:189
 #: src/components/routes/settings/ApiReference/index.tsx:83
 #: src/components/routes/settings/Organizers/index.tsx:41
@@ -26056,8 +26255,8 @@ msgstr "Try adjusting your filters to see more dates."
 #: src/ee/box-office/components/layouts/BoxOffice/index.tsx:88
 #: src/ee/box-office/components/layouts/BoxOffice/tabs/SellTab.tsx:451
 #: src/ee/box-office/components/layouts/BoxOffice/tabs/SellTab.tsx:462
-#: src/ee/crm/components/AudienceShell/index.tsx:183
-#: src/ee/crm/components/AudienceShell/index.tsx:234
+#: src/ee/crm/components/AudienceShell/index.tsx:188
+#: src/ee/crm/components/AudienceShell/index.tsx:239
 #: src/ee/crm/components/ImportProgress/index.tsx:77
 #: src/ee/crm/components/LoadError/index.tsx:10
 #: src/ee/crm/components/routes/CampaignUnsubscribe/index.tsx:47
@@ -26114,6 +26313,10 @@ msgstr "Turn off resale"
 msgid "Turn off ticket resale?"
 msgstr "Turn off ticket resale?"
 
+#: src/components/common/FeatureTip/index.tsx:98
+msgid "Turn off tips"
+msgstr "Turn off tips"
+
 #: src/components/common/WidgetEditor/BehaviourPanel.tsx:53
 msgid "Turn off to set the height yourself: give the widget element a height on your page and the widget fills it."
 msgstr "Turn off to set the height yourself: give the widget element a height on your page and the widget fills it."
@@ -26153,6 +26356,10 @@ msgstr "Turn on resale"
 msgid "Turn on sign-in with {providerName} and verify a domain first."
 msgstr "Turn on sign-in with {providerName} and verify a domain first."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:46
+msgid "Turn on the waitlist"
+msgstr "Turn on the waitlist"
+
 #: src/components/routes/event/Resale/ResaleSettings.tsx:47
 msgid "Turn on ticket resale?"
 msgstr "Turn on ticket resale?"
@@ -26173,7 +26380,7 @@ msgstr "Turn sound on"
 msgid "Turn this email on? Organizers who match the trigger from now on will start receiving it."
 msgstr "Turn this email on? Organizers who match the trigger from now on will start receiving it."
 
-#: src/ee/crm/utilites/labels.ts:247
+#: src/ee/crm/utilites/labels.ts:249
 msgid "Twilio accepted the text, but the mobile network couldn't deliver it. The number may be a landline, switched off or blocked by the network."
 msgstr "Twilio accepted the text, but the mobile network couldn't deliver it. The number may be a landline, switched off or blocked by the network."
 
@@ -26185,11 +26392,11 @@ msgstr "Twilio account"
 msgid "Twilio Account SID"
 msgstr "Twilio Account SID"
 
-#: src/ee/crm/utilites/labels.ts:241
+#: src/ee/crm/utilites/labels.ts:243
 msgid "Twilio couldn't take the text"
 msgstr "Twilio couldn't take the text"
 
-#: src/ee/crm/utilites/labels.ts:244
+#: src/ee/crm/utilites/labels.ts:246
 msgid "Twilio didn't answer in time. Not retried, in case the text did go out."
 msgstr "Twilio didn't answer in time. Not retried, in case the text did go out."
 
@@ -26197,11 +26404,11 @@ msgstr "Twilio didn't answer in time. Not retried, in case the text did go out."
 msgid "Twilio disconnected"
 msgstr "Twilio disconnected"
 
-#: src/ee/crm/utilites/labels.ts:239
+#: src/ee/crm/utilites/labels.ts:241
 msgid "Twilio lists this number as opted out"
 msgstr "Twilio lists this number as opted out"
 
-#: src/ee/crm/utilites/labels.ts:250
+#: src/ee/crm/utilites/labels.ts:252
 msgid "Twilio refused this number. It may not be a mobile, or your sender can't reach it."
 msgstr "Twilio refused this number. It may not be a mobile, or your sender can't reach it."
 
@@ -26344,7 +26551,7 @@ msgstr "Unable to check out attendee"
 msgid "Unable to complete sale"
 msgstr "Unable to complete sale"
 
-#: src/components/modals/CreateProductModal/index.tsx:72
+#: src/components/modals/CreateProductModal/index.tsx:73
 msgid "Unable to create product. Please check the your details"
 msgstr "Unable to create product. Please check the your details"
 
@@ -26531,7 +26738,7 @@ msgstr "Unlimited usages allowed"
 msgid "Unnamed"
 msgstr "Unnamed"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:71
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:86
 msgid "Unnamed app"
 msgstr "Unnamed app"
 
@@ -26614,7 +26821,7 @@ msgstr "Unsubscribe this contact from emails?"
 msgid "Unsubscribed"
 msgstr "Unsubscribed"
 
-#: src/ee/crm/utilites/labels.ts:231
+#: src/ee/crm/utilites/labels.ts:233
 msgid "Unsubscribed before it reached them"
 msgstr "Unsubscribed before it reached them"
 
@@ -26963,7 +27170,7 @@ msgstr "Used the early access link, or clicked and then ordered"
 msgid "Used to measure and personalise ads."
 msgstr "Used to measure and personalise ads."
 
-#: src/components/routes/settings/Profile/index.tsx:216
+#: src/components/routes/settings/Profile/index.tsx:220
 msgid "Used to sign in. Changing it sends a confirmation link to the new address."
 msgstr "Used to sign in. Changing it sends a confirmation link to the new address."
 
@@ -26995,6 +27202,10 @@ msgstr "Uses the colours and font from your homepage design, and updates when yo
 #: src/components/common/WidgetEditor/AppearancePanel.tsx:68
 msgid "Uses the colours and font from your homepage design. If you change the design, copy the code again to update the button."
 msgstr "Uses the colours and font from your homepage design. If you change the design, copy the code again to update the button."
+
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:52
+msgid "Using another assistant? Add this MCP server URL to it."
+msgstr "Using another assistant? Add this MCP server URL to it."
 
 #: src/ee/licensing/components/LicenceModal/index.tsx:157
 msgid "Using them for real events? Get an Enterprise licence and put its key in <0>APP_LICENCE_KEY</0>."
@@ -27185,7 +27396,7 @@ msgstr "Verify Email"
 msgid "Verify recovery code"
 msgstr "Verify recovery code"
 
-#: src/components/layouts/Event/index.tsx:339
+#: src/components/layouts/Event/index.tsx:340
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:163
 msgid "Verify your email"
 msgstr "Verify your email"
@@ -27326,7 +27537,7 @@ msgstr "View Message"
 msgid "View on event page"
 msgstr "View on event page"
 
-#: src/components/layouts/Event/index.tsx:249
+#: src/components/layouts/Event/index.tsx:250
 #: src/components/layouts/OrganizerLayout/index.tsx:288
 msgid "View only"
 msgstr "View only"
@@ -27409,7 +27620,7 @@ msgstr "Vimeo"
 msgid "VIP check-in list"
 msgstr "VIP check-in list"
 
-#: src/components/forms/ProductForm/index.tsx:209
+#: src/components/forms/ProductForm/index.tsx:210
 msgid "VIP Ticket"
 msgstr "VIP Ticket"
 
@@ -27482,9 +27693,9 @@ msgstr "Waiting to confirm"
 msgid "Waiting to send"
 msgstr "Waiting to send"
 
-#: src/components/forms/ProductForm/index.tsx:471
+#: src/components/forms/ProductForm/index.tsx:472
 #: src/components/layouts/AuthLayout/AuthShell.tsx:16
-#: src/components/layouts/Event/index.tsx:155
+#: src/components/layouts/Event/index.tsx:156
 #: src/components/routes/event/Settings/index.tsx:90
 #: src/components/routes/event/Settings/Sections/WaitlistSettings/index.tsx:56
 #: src/components/routes/event/SoldOutWaitlist/index.tsx:73
@@ -27796,7 +28007,7 @@ msgstr "We couldn't load this run sheet. Check you have access to this event and
 msgid "We couldn't load your audience overview."
 msgstr "We couldn't load your audience overview."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:150
+#: src/ee/crm/components/AudienceShell/index.tsx:155
 msgid "We couldn't load your audience."
 msgstr "We couldn't load your audience."
 
@@ -27872,7 +28083,7 @@ msgstr "We couldn't read that file. Check it's a valid .xlsx or .csv file."
 msgid "We couldn't read your clipboard. Press Ctrl+V or ⌘+V to paste instead."
 msgstr "We couldn't read your clipboard. Press Ctrl+V or ⌘+V to paste instead."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:113
+#: src/ee/crm/components/AudienceShell/index.tsx:118
 #: src/ee/crm/hooks/useResyncAudience.ts:17
 msgid "We couldn't refresh your audience. Please try again later."
 msgstr "We couldn't refresh your audience. Please try again later."
@@ -27935,7 +28146,7 @@ msgstr "We couldn't sign you in with {providerName}"
 msgid "We couldn't sign you up. Please try again."
 msgstr "We couldn't sign you up. Please try again."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:114
+#: src/ee/crm/components/AudienceShell/index.tsx:119
 msgid "We couldn't start building your audience. Please try again."
 msgstr "We couldn't start building your audience. Please try again."
 
@@ -27995,19 +28206,19 @@ msgstr "We lost track of this update. Refresh the page to see what changed."
 msgid "We partner with Stripe to send payouts straight to your bank account."
 msgstr "We partner with Stripe to send payouts straight to your bank account."
 
-#: src/ee/crm/utilites/labels.ts:195
+#: src/ee/crm/utilites/labels.ts:197
 msgid "We paused this campaign because too many addresses rejected it. It won't start again, and nobody else will get it."
 msgstr "We paused this campaign because too many addresses rejected it. It won't start again, and nobody else will get it."
 
-#: src/ee/crm/utilites/labels.ts:193
+#: src/ee/crm/utilites/labels.ts:195
 msgid "We paused this campaign because too many recipients marked it as spam. It won't start again, and nobody else will get it."
 msgstr "We paused this campaign because too many recipients marked it as spam. It won't start again, and nobody else will get it."
 
-#: src/ee/crm/utilites/labels.ts:197
+#: src/ee/crm/utilites/labels.ts:199
 msgid "We paused this campaign because Twilio stopped accepting your saved account details or Messaging Service. It won't start again, and nobody else will get it. Check your Twilio connection before sending another."
 msgstr "We paused this campaign because Twilio stopped accepting your saved account details or Messaging Service. It won't start again, and nobody else will get it. Check your Twilio connection before sending another."
 
-#: src/ee/crm/utilites/labels.ts:199
+#: src/ee/crm/utilites/labels.ts:201
 msgid "We paused this campaign because Twilio was disconnected while it was sending. It won't start again, and nobody else will get it."
 msgstr "We paused this campaign because Twilio was disconnected while it was sending. It won't start again, and nobody else will get it."
 
@@ -28032,7 +28243,7 @@ msgstr "We sent a link to {submittedTo}. Click it to confirm your subscription."
 msgid "We sent a verification link to {0}"
 msgstr "We sent a verification link to {0}"
 
-#: src/ee/crm/utilites/labels.ts:205
+#: src/ee/crm/utilites/labels.ts:207
 msgid "We stopped this campaign because the account was suspended. It won't start again, and nobody else will get it."
 msgstr "We stopped this campaign because the account was suspended. It won't start again, and nobody else will get it."
 
@@ -28048,7 +28259,7 @@ msgstr "We were unable to confirm your payment. Please try again or contact supp
 msgid "We were unable to validate your VAT number after multiple attempts. We'll continue trying in the background. Please check back later."
 msgstr "We were unable to validate your VAT number after multiple attempts. We'll continue trying in the background. Please check back later."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:174
+#: src/ee/crm/components/AudienceShell/index.tsx:179
 msgid "We'll build a profile for every person from the orders and check-ins you already have. Nothing changes for your attendees."
 msgstr "We'll build a profile for every person from the orders and check-ins you already have. Nothing changes for your attendees."
 
@@ -28093,7 +28304,7 @@ msgstr "We'll validate your VAT number in the background. If there are any issue
 msgid "We're processing your order. Please wait..."
 msgstr "We're processing your order. Please wait..."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:160
+#: src/ee/crm/components/AudienceShell/index.tsx:165
 msgid "We're reading your past orders, tickets and check-ins. You can leave this page; it carries on in the background."
 msgstr "We're reading your past orders, tickets and check-ins. You can leave this page; it carries on in the background."
 
@@ -28148,7 +28359,7 @@ msgstr "Webhook will not send notifications"
 msgid "Webhook will send notifications"
 msgstr "Webhook will send notifications"
 
-#: src/components/layouts/Event/index.tsx:167
+#: src/components/layouts/Event/index.tsx:168
 #: src/components/layouts/OrganizerLayout/index.tsx:182
 #: src/components/modals/DuplicateEventModal/index.tsx:167
 #: src/components/routes/event/Webhooks/index.tsx:74
@@ -28205,7 +28416,7 @@ msgstr "Welcome back"
 msgid "Welcome back{0} 👋"
 msgstr "Welcome back{0} 👋"
 
-#: src/ee/crm/utilites/labels.ts:276
+#: src/ee/crm/utilites/labels.ts:278
 msgid "Welcome first-timers"
 msgstr "Welcome first-timers"
 
@@ -28217,7 +28428,7 @@ msgstr "Wellness"
 msgid "What"
 msgstr "What"
 
-#: src/components/forms/ProductForm/index.tsx:350
+#: src/components/forms/ProductForm/index.tsx:351
 msgid "What are Tiered Products?"
 msgstr "What are Tiered Products?"
 
@@ -28241,7 +28452,7 @@ msgstr "What products does this code apply to? (Applies to all by default)"
 msgid "What products should this capacity apply to?"
 msgstr "What products should this capacity apply to?"
 
-#: src/components/modals/CreateEventModal/index.tsx:350
+#: src/components/modals/CreateEventModal/index.tsx:351
 msgid "What should people expect?"
 msgstr "What should people expect?"
 
@@ -28390,7 +28601,7 @@ msgstr "When check-in opens"
 msgid "When customers purchase tickets, their orders will appear here."
 msgstr "When customers purchase tickets, their orders will appear here."
 
-#: src/ee/crm/utilites/labels.ts:315
+#: src/ee/crm/utilites/labels.ts:317
 msgid "When each date ends · ticket holders"
 msgstr "When each date ends · ticket holders"
 
@@ -28430,11 +28641,11 @@ msgstr "When sales open"
 msgid "When someone joins"
 msgstr "When someone joins"
 
-#: src/ee/crm/utilites/labels.ts:284
+#: src/ee/crm/utilites/labels.ts:286
 msgid "When someone joins a segment, like your subscribers or your VIPs, send them an email."
 msgstr "When someone joins a segment, like your subscribers or your VIPs, send them an email."
 
-#: src/ee/crm/utilites/labels.ts:319
+#: src/ee/crm/utilites/labels.ts:321
 msgid "When someone joins the segment · {audience}"
 msgstr "When someone joins the segment · {audience}"
 
@@ -28442,7 +28653,7 @@ msgstr "When someone joins the segment · {audience}"
 msgid "When someone picks an event"
 msgstr "When someone picks an event"
 
-#: src/ee/crm/utilites/labels.ts:283
+#: src/ee/crm/utilites/labels.ts:285
 msgid "When someone starts booking but doesn't finish, send them back to the event."
 msgstr "When someone starts booking but doesn't finish, send them back to the event."
 
@@ -28454,11 +28665,11 @@ msgstr "When the answer to"
 msgid "When the event starts"
 msgstr "When the event starts"
 
-#: src/ee/crm/utilites/labels.ts:280
+#: src/ee/crm/utilites/labels.ts:282
 msgid "When you publish a new event, email your audience about it with a link to book."
 msgstr "When you publish a new event, email your audience about it with a link to book."
 
-#: src/ee/crm/utilites/labels.ts:321
+#: src/ee/crm/utilites/labels.ts:323
 msgid "When you publish an event · {audience}"
 msgstr "When you publish an event · {audience}"
 
@@ -28526,6 +28737,10 @@ msgstr "Who gets it"
 msgid "Who's on?"
 msgstr "Who's on?"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:98
+msgid "Who's selling your tickets?"
+msgstr "Who's selling your tickets?"
+
 #: src/components/common/TeamAccessFields/index.tsx:112
 #: src/components/common/TeamAccessPanel/index.tsx:90
 #: src/components/routes/settings/Team/MemberRow.tsx:45
@@ -28548,7 +28763,7 @@ msgstr "Widget created"
 msgid "Widget deleted"
 msgstr "Widget deleted"
 
-#: src/components/layouts/Event/index.tsx:166
+#: src/components/layouts/Event/index.tsx:167
 #: src/components/layouts/OrganizerLayout/index.tsx:174
 msgid "Widget Embed"
 msgstr "Widget Embed"
@@ -28575,7 +28790,7 @@ msgstr "Widget type"
 msgid "Width"
 msgstr "Width"
 
-#: src/ee/crm/utilites/labels.ts:275
+#: src/ee/crm/utilites/labels.ts:277
 msgid "Win back lapsed regulars"
 msgstr "Win back lapsed regulars"
 
@@ -28613,7 +28828,7 @@ msgstr "Work email"
 msgid "Working"
 msgstr "Working"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:142
+#: src/components/forms/ProductForm/ProductDrawer.tsx:146
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:84
 #: src/components/modals/CreateProductCategoryModal/index.tsx:58
 #: src/components/modals/CreatePromoCodeModal/index.tsx:59
@@ -28720,7 +28935,7 @@ msgstr "Yes - I have a valid EU VAT registration number"
 msgid "Yes, cancel my order"
 msgstr "Yes, cancel my order"
 
-#: src/components/forms/ProductForm/index.tsx:523
+#: src/components/forms/ProductForm/index.tsx:524
 msgid "Yes, remove them"
 msgstr "Yes, remove them"
 
@@ -28807,7 +29022,7 @@ msgstr "You can choose up to {max} seats per order"
 msgid "You can configure additional service fees and taxes in your account settings."
 msgstr "You can configure additional service fees and taxes in your account settings."
 
-#: src/components/forms/ProductForm/index.tsx:617
+#: src/components/forms/ProductForm/index.tsx:618
 msgid "You can create a promo code which targets this product on the"
 msgstr "You can create a promo code which targets this product on the"
 
@@ -28871,7 +29086,7 @@ msgstr "You can't use this ticket while it's listed."
 msgid "You cannot archive the last active organizer on your account."
 msgstr "You cannot archive the last active organizer on your account."
 
-#: src/components/forms/ProductForm/index.tsx:218
+#: src/components/forms/ProductForm/index.tsx:219
 msgid "You cannot change the product type as there are attendees associated with this product."
 msgstr "You cannot change the product type as there are attendees associated with this product."
 
@@ -28896,7 +29111,7 @@ msgstr "You changed the provider details, so enter the client secret again."
 msgid "You confirmed it's you. Continue within a few minutes."
 msgstr "You confirmed it's you. Continue within a few minutes."
 
-#: src/components/layouts/Event/index.tsx:232
+#: src/components/layouts/Event/index.tsx:233
 msgid "You don't have access to this event"
 msgstr "You don't have access to this event"
 
@@ -28928,11 +29143,11 @@ msgstr "You have reached your messaging limit."
 msgid "You have run out of time to complete your order."
 msgstr "You have run out of time to complete your order."
 
-#: src/components/forms/ProductForm/index.tsx:521
+#: src/components/forms/ProductForm/index.tsx:522
 msgid "You have taxes and fees added to a Free Product. Would you like to remove them?"
 msgstr "You have taxes and fees added to a Free Product. Would you like to remove them?"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:57
+#: src/components/forms/ProductForm/ProductDrawer.tsx:59
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:43
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:748
 msgid "You have unsaved changes. Are you sure you want to discard them?"
@@ -29066,7 +29281,7 @@ msgstr "You'll see how to pay and the amount due on the next screen, and we'll e
 msgid "You'll see how to pay and the amount due on the next screen."
 msgstr "You'll see how to pay and the amount due on the next screen."
 
-#: src/components/modals/CreateEventModal/index.tsx:374
+#: src/components/modals/CreateEventModal/index.tsx:375
 msgid "You'll set the dates and schedule after the event is created."
 msgstr "You'll set the dates and schedule after the event is created."
 
@@ -29227,7 +29442,7 @@ msgstr "Your attendees have been exported successfully."
 msgid "Your attendees will appear here once they have registered for your event. You can also manually add attendees."
 msgstr "Your attendees will appear here once they have registered for your event. You can also manually add attendees."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:224
+#: src/ee/crm/components/AudienceShell/index.tsx:229
 msgid "Your audience is still here and new orders keep being added. Some older details may be out of date until a refresh finishes."
 msgstr "Your audience is still here and new orders keep being added. Some older details may be out of date until a refresh finishes."
 
@@ -29267,7 +29482,7 @@ msgstr "Your Details"
 msgid "Your Email"
 msgstr "Your Email"
 
-#: src/components/routes/settings/Profile/index.tsx:176
+#: src/components/routes/settings/Profile/index.tsx:180
 msgid "Your email request change to <0>{0}</0> is pending. Please check your email to confirm"
 msgstr "Your email request change to <0>{0}</0> is pending. Please check your email to confirm"
 
@@ -29360,7 +29575,7 @@ msgstr "Your name"
 msgid "Your Name"
 msgstr "Your Name"
 
-#: src/components/routes/settings/Profile/index.tsx:171
+#: src/components/routes/settings/Profile/index.tsx:175
 msgid "Your name, sign-in email and preferences."
 msgstr "Your name, sign-in email and preferences."
 

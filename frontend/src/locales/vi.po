@@ -13,12 +13,12 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
-#: src/components/layouts/Event/index.tsx:262
+#: src/components/layouts/Event/index.tsx:263
 #: src/components/layouts/OrganizerLayout/index.tsx:299
 msgid "- Click to Publish"
 msgstr "- Nhấp để xuất bản"
 
-#: src/components/layouts/Event/index.tsx:264
+#: src/components/layouts/Event/index.tsx:265
 #: src/components/layouts/OrganizerLayout/index.tsx:301
 msgid "- Click to Unpublish"
 msgstr "- Nhấp để gỡ bỏ"
@@ -71,7 +71,7 @@ msgstr "{0, plural, one {# lượt check-in} other {# lượt check-in}}"
 msgid "{0, plural, one {# contact added} other {# contacts added}}"
 msgstr "{0, plural, one {Đã thêm # liên hệ} other {Đã thêm # liên hệ}}"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:164
+#: src/ee/crm/components/AudienceShell/index.tsx:169
 msgid "{0, plural, one {# contact found so far} other {# contacts found so far}}"
 msgstr "{0, plural, one {Đã tìm thấy # liên hệ cho đến lúc này} other {Đã tìm thấy # liên hệ cho đến lúc này}}"
 
@@ -629,21 +629,25 @@ msgstr "{count} sản phẩm bổ sung"
 msgid "{count} times"
 msgstr "{count} khung giờ"
 
-#: src/ee/crm/utilites/labels.ts:316
+#: src/ee/crm/utilites/labels.ts:318
 msgid "{days, plural, one {# day after each date ends · ticket holders} other {# days after each date ends · ticket holders}}"
 msgstr "{days, plural, one {# ngày sau khi mỗi buổi kết thúc · người sở hữu vé} other {# ngày sau khi mỗi buổi kết thúc · người sở hữu vé}}"
 
-#: src/ee/crm/utilites/labels.ts:310
+#: src/ee/crm/utilites/labels.ts:312
 msgid "{days, plural, one {# day before each date · subscribers without a ticket} other {# days before each date · subscribers without a ticket}}"
 msgstr "{days, plural, other {# ngày trước mỗi ngày diễn ra · người đăng ký chưa có vé}}"
 
-#: src/ee/crm/utilites/labels.ts:309
+#: src/ee/crm/utilites/labels.ts:311
 msgid "{days, plural, one {# day before each date · ticket holders} other {# days before each date · ticket holders}}"
 msgstr "{days, plural, one {# ngày trước mỗi buổi · người sở hữu vé} other {# ngày trước mỗi buổi · người sở hữu vé}}"
 
 #: src/ee/sso/components/SingleSignOn/AccessSettings.tsx:16
 msgid "{days, plural, one {# day} other {# days}}"
 msgstr "{days, plural, other {# ngày}}"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:22
+msgid "{days, plural, one {Doors open in # day} other {Doors open in # days}}"
+msgstr "{days, plural, other {Còn # ngày nữa là mở cửa}}"
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:25
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:47
@@ -657,6 +661,10 @@ msgstr "Trước {days} ngày"
 #: src/components/common/Countdown/index.tsx:68
 msgid "{days} days, {hours} hours, {minutes} minutes, and {seconds} seconds"
 msgstr "{days} ngày, {hours} giờ, {minutes} phút và {seconds} giây"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:62
+msgid "{daysToGo, plural, one {# day to go} other {# days to go}}"
+msgstr "{daysToGo, plural, other {Còn # ngày}}"
 
 #: src/components/layouts/CheckIn/tabs/ScanTab.tsx:29
 msgid "{diffHr}h ago"
@@ -673,6 +681,10 @@ msgstr "{diffSec} giây trước"
 #: src/ee/sso/components/SingleSignOn/EnforcementPanel.tsx:127
 msgid "{enforcedCount, plural, one {# member will need to sign in with {providerName}.} other {# members will need to sign in with {providerName}.}}"
 msgstr "{enforcedCount, plural, other {# thành viên sẽ cần đăng nhập bằng {providerName}.}}"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:81
+msgid "{eventCount, plural, one {# event in. Meet your regulars.} other {# events in. Meet your regulars.}}"
+msgstr "{eventCount, plural, other {Đã có # sự kiện. Gặp gỡ khách quen của bạn.}}"
 
 #: src/components/routes/settings/Team/MemberRow.tsx:52
 msgid "{eventCount, plural, one {# event} other {# events}}"
@@ -714,7 +726,7 @@ msgstr "{hours, plural, other {# giờ}}"
 msgid "{hours, plural, one {The last email wasn't sent: it waited more than # hour for review. The next one is sent for review again.} other {The last email wasn't sent: it waited more than # hours for review. The next one is sent for review again.}}"
 msgstr "{hours, plural, one {Email gần nhất chưa được gửi: đã chờ xét duyệt quá # giờ. Email tiếp theo sẽ lại được gửi đi xét duyệt.} other {Email gần nhất chưa được gửi: đã chờ xét duyệt quá # giờ. Email tiếp theo sẽ lại được gửi đi xét duyệt.}}"
 
-#: src/ee/crm/utilites/labels.ts:209
+#: src/ee/crm/utilites/labels.ts:211
 msgid "{hours, plural, one {This campaign couldn't be sent within # hour of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.} other {This campaign couldn't be sent within # hours of its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it.}}"
 msgstr "{hours, plural, one {Không thể gửi chiến dịch này trong vòng # giờ kể từ thời điểm đã lên lịch, nên chiến dịch đã quay về bản nháp và không ai nhận được. Hãy lên lịch lại nếu bạn vẫn muốn gửi.} other {Không thể gửi chiến dịch này trong vòng # giờ kể từ thời điểm đã lên lịch, nên chiến dịch đã quay về bản nháp và không ai nhận được. Hãy lên lịch lại nếu bạn vẫn muốn gửi.}}"
 
@@ -939,6 +951,18 @@ msgstr "{peopleAdded, plural, other {Đã thêm # người}}"
 msgid "{productCount} ticket types configured"
 msgstr "Đã thiết lập {productCount} loại vé"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:118
+msgid "{productName} has {tierCount} price tiers. Turn on sequential release and each one opens as the last sells out."
+msgstr "{productName} có {tierCount} cấp giá. Bật mở bán tuần tự để mỗi cấp tự mở khi cấp trước bán hết."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:34
+msgid "{productName} is {percentSold}% sold"
+msgstr "{productName} đã bán {percentSold}%"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:31
+msgid "{productName} is sold out"
+msgstr "{productName} đã bán hết"
+
 #: src/components/routes/event/HomepageDesigner/SectionsEditor/SectionContentEditor.tsx:224
 msgid "{provider} video found"
 msgstr "Đã tìm thấy video {provider}"
@@ -1128,7 +1152,7 @@ msgstr "{used} (không giới hạn)"
 msgid "{used} of {capacity}"
 msgstr "{used} / {capacity}"
 
-#: src/ee/crm/utilites/labels.ts:304
+#: src/ee/crm/utilites/labels.ts:306
 msgid "{wait} after a checkout is abandoned · {audience}"
 msgstr "{wait} sau khi bỏ dở thanh toán · {audience}"
 
@@ -1152,15 +1176,15 @@ msgstr "+ {formattedAmount} phí và thuế"
 msgid "+ {formattedAmount} tax"
 msgstr "+ {formattedAmount} thuế"
 
-#: src/components/modals/CreateEventModal/index.tsx:448
+#: src/components/modals/CreateEventModal/index.tsx:449
 msgid "+ Category"
 msgstr "+ Danh mục"
 
-#: src/components/modals/CreateEventModal/index.tsx:459
+#: src/components/modals/CreateEventModal/index.tsx:460
 msgid "+ Description"
 msgstr "+ Mô tả"
 
-#: src/components/modals/CreateEventModal/index.tsx:400
+#: src/components/modals/CreateEventModal/index.tsx:401
 msgid "+ End time"
 msgstr "+ Giờ kết thúc"
 
@@ -1252,7 +1276,7 @@ msgstr "<0>Sự kiện được liên kết:</0> {eventTitle}"
 msgid "<0>Opted in through an import only:</0> {importOnlyLabel}"
 msgstr "<0>Chỉ đồng ý qua nhập dữ liệu:</0> {importOnlyLabel}"
 
-#: src/components/forms/ProductForm/index.tsx:326
+#: src/components/forms/ProductForm/index.tsx:327
 msgid "<0>Please enter the price excluding taxes and fees.</0><1>Taxes and fees can be added below.</1>"
 msgstr "<0> Vui lòng nhập giá không bao gồm thuế và phí. </0> <1> Thuế và phí có thể được thêm vào bên dưới. </1>"
 
@@ -1316,7 +1340,7 @@ msgstr "Có 1 người tham dự đã đăng ký cho buổi này."
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:25
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:47
-#: src/ee/crm/utilites/labels.ts:294
+#: src/ee/crm/utilites/labels.ts:296
 msgid "1 day"
 msgstr "1 ngày"
 
@@ -1337,7 +1361,7 @@ msgid "1 day before event"
 msgstr "1 ngày trước sự kiện"
 
 #: src/components/routes/product-widget/Payment/PaymentLink/index.tsx:28
-#: src/ee/crm/utilites/labels.ts:296
+#: src/ee/crm/utilites/labels.ts:298
 msgid "1 hour"
 msgstr "1 giờ"
 
@@ -1468,7 +1492,7 @@ msgstr "3 ngày sau khi tạo sự kiện nháp, nếu tài khoản chưa có s�
 msgid "3 days after signup, if the account owner has confirmed their email but hasn't created an event."
 msgstr "3 ngày sau khi đăng ký, nếu chủ tài khoản đã xác nhận email nhưng chưa tạo sự kiện nào."
 
-#: src/ee/crm/utilites/labels.ts:292
+#: src/ee/crm/utilites/labels.ts:294
 msgid "3 hours"
 msgstr "3 giờ"
 
@@ -1524,7 +1548,7 @@ msgstr "Danh sách check-in cho phép nhân viên quét vé tại cửa bằng �
 msgid "A compact, centred card"
 msgstr "Thẻ gọn gàng, căn giữa"
 
-#: src/ee/crm/utilites/labels.ts:282
+#: src/ee/crm/utilites/labels.ts:284
 msgid "A few days before each date, remind ticket holders, or nudge subscribers who haven't booked yet."
 msgstr "Vài ngày trước mỗi ngày diễn ra, nhắc nhở người sở hữu vé hoặc khuyến khích những người đăng ký chưa đặt chỗ."
 
@@ -1579,6 +1603,10 @@ msgstr "Mỗi hồ sơ có tối đa {MAX_IMAGES} ảnh."
 #: src/components/forms/PromoCodeForm/index.tsx:148
 msgid "A promo code with no discount can be used to reveal hidden products."
 msgstr "Mã khuyến mãi không có giảm giá có thể được sử dụng để tiết lộ các sản phẩm ẩn."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:63
+msgid "A quick reminder the day before cuts no-shows. Write it now and schedule it to send itself."
+msgstr "Một lời nhắc ngắn vào hôm trước giúp giảm khách vắng mặt. Viết ngay và hẹn giờ để nó tự gửi."
 
 #: src/components/routes/event/Settings/Sections/EventTypeSettings/index.tsx:71
 msgid "A recurring event can become a single event when it has exactly one active date and no orders. The date's own prices, product visibility, capacity and label are removed; its time and location are kept."
@@ -1716,7 +1744,7 @@ msgstr "Khi chấp nhận, vé này sẽ thuộc về bạn. Vé của người 
 #: src/components/common/TeamAccessFields/index.tsx:205
 #: src/components/common/TeamAccessFields/index.tsx:207
 #: src/components/common/TeamAccessPanel/index.tsx:118
-#: src/components/forms/ProductForm/index.tsx:610
+#: src/components/forms/ProductForm/index.tsx:611
 #: src/components/routes/oauth/Connect/index.tsx:117
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:237
 #: src/components/routes/settings/Team/index.tsx:218
@@ -1803,7 +1831,7 @@ msgstr "Tên tài khoản"
 msgid "Account not found"
 msgstr "Không tìm thấy tài khoản"
 
-#: src/ee/crm/utilites/labels.ts:333
+#: src/ee/crm/utilites/labels.ts:335
 msgid "Account not trusted yet"
 msgstr "Tài khoản chưa được tin cậy"
 
@@ -1839,7 +1867,7 @@ msgstr "Tài khoản được cập nhật thành công"
 msgid "Account verification revoked"
 msgstr "Đã thu hồi xác minh tài khoản"
 
-#: src/ee/crm/utilites/labels.ts:331
+#: src/ee/crm/utilites/labels.ts:333
 msgid "Account's first campaign"
 msgstr "Chiến dịch đầu tiên của tài khoản"
 
@@ -1967,7 +1995,7 @@ msgstr "Thành viên đang hoạt động"
 msgid "Active payment methods"
 msgstr "Phương thức thanh toán đang bật"
 
-#: src/components/routes/event/products.tsx:99
+#: src/components/routes/event/products.tsx:104
 msgid "Active purchases"
 msgstr "Lượt mua đang hiệu lực"
 
@@ -2085,6 +2113,10 @@ msgstr "Thêm nhãn văn bản"
 #: src/components/routes/event/Lineup/ScheduleBuilder/ScheduleItemModal.tsx:85
 msgid "Add a title or pick someone from the lineup"
 msgstr "Thêm tiêu đề hoặc chọn người từ đội hình"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:100
+msgid "Add a tracking link"
+msgstr "Thêm liên kết theo dõi"
 
 #: src/components/common/WidgetEditor/InstallPanel.tsx:96
 msgid "Add after the embed code"
@@ -2204,6 +2236,14 @@ msgstr "Thêm chi tiết sự kiện"
 msgid "Add follow-up question"
 msgstr "Thêm câu hỏi tiếp theo"
 
+#: src/components/common/AgentHint/AgentPluginButtons.tsx:39
+msgid "Add Hi.Events to ChatGPT (opens in a new tab)"
+msgstr "Thêm Hi.Events vào ChatGPT (mở trong thẻ mới)"
+
+#: src/components/common/AgentHint/AgentPluginButtons.tsx:25
+msgid "Add Hi.Events to Claude (opens in a new tab)"
+msgstr "Thêm Hi.Events vào Claude (mở trong thẻ mới)"
+
 #: src/components/routes/event/Lineup/ProfileLinksField.tsx:63
 msgid "Add link"
 msgstr "Thêm liên kết"
@@ -2308,6 +2348,10 @@ msgstr "Thêm thẻ"
 msgid "Add tax or fee"
 msgstr "Thêm thuế hoặc phí"
 
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:48
+msgid "Add the Hi.Events app to Claude or ChatGPT and sign in. No key needed."
+msgstr "Thêm ứng dụng Hi.Events vào Claude hoặc ChatGPT rồi đăng nhập. Không cần khóa."
+
 #: src/ee/sso/components/SingleSignOn/providers.tsx:65
 msgid "Add the redirect URI below and allow the openid, email and profile scopes."
 msgstr "Thêm URI chuyển hướng bên dưới và cho phép các phạm vi openid, email và profile."
@@ -2342,7 +2386,7 @@ msgstr "Thêm vé"
 msgid "Add tickets or products to this event to see their sales here."
 msgstr "Thêm vé hoặc sản phẩm vào sự kiện này để xem doanh số tại đây."
 
-#: src/components/forms/ProductForm/index.tsx:385
+#: src/components/forms/ProductForm/index.tsx:386
 msgid "Add tier"
 msgstr "Thêm tầng"
 
@@ -2394,11 +2438,11 @@ msgstr "Thêm tài khoản mạng xã hội và URL trang web của bạn. Chún
 msgid "Add-on only"
 msgstr "Chỉ dưới dạng bổ sung"
 
-#: src/components/forms/ProductForm/index.tsx:566
+#: src/components/forms/ProductForm/index.tsx:567
 msgid "Add-on products"
 msgstr "Sản phẩm bổ sung"
 
-#: src/components/forms/ProductForm/index.tsx:547
+#: src/components/forms/ProductForm/index.tsx:548
 #: src/components/routes/product-widget/SelectProducts/index.tsx:520
 msgid "Add-ons"
 msgstr "Sản phẩm bổ sung"
@@ -2519,7 +2563,7 @@ msgstr "Bảng Điều Khiển Quản Trị"
 msgid "Admins"
 msgstr "Quản trị viên"
 
-#: src/components/forms/ProductForm/index.tsx:233
+#: src/components/forms/ProductForm/index.tsx:234
 msgid "Admits attendees to your event"
 msgstr "Cho phép người tham dự vào sự kiện của bạn"
 
@@ -2565,7 +2609,7 @@ msgstr "Doanh số đối tác liên kết sẽ không được theo dõi. Đi�
 msgid "Affiliate updated successfully"
 msgstr "Cập nhật đối tác liên kết thành công"
 
-#: src/components/layouts/Event/index.tsx:147
+#: src/components/layouts/Event/index.tsx:148
 #: src/components/modals/DuplicateEventModal/index.tsx:126
 #: src/components/routes/event/Affiliates/index.tsx:63
 msgid "Affiliates"
@@ -2583,11 +2627,11 @@ msgstr "Đối tác liên kết giúp bạn theo dõi doanh số từ các đố
 msgid "after"
 msgstr "sau"
 
-#: src/ee/crm/utilites/labels.ts:281
+#: src/ee/crm/utilites/labels.ts:283
 msgid "After an event ends, thank everyone who had a ticket."
 msgstr "Sau khi sự kiện kết thúc, gửi lời cảm ơn đến tất cả những ai đã có vé."
 
-#: src/components/forms/ProductForm/index.tsx:636
+#: src/components/forms/ProductForm/index.tsx:637
 msgid "After purchase"
 msgstr "Sau khi mua"
 
@@ -2609,7 +2653,11 @@ msgstr "Kiểm tra độ tuổi (18+)"
 msgid "Agenda"
 msgstr "Chương trình"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:43
+#: src/components/common/AgentHint/index.tsx:25
+msgid "AI assistant tip"
+msgstr "Mẹo về trợ lý AI"
+
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:57
 msgid "AI assistants such as Claude and ChatGPT connect by signing in, without a key. Add this MCP server URL to your assistant to connect it."
 msgstr "Các trợ lý AI như Claude và ChatGPT kết nối bằng cách đăng nhập, không cần khóa. Thêm URL máy chủ MCP này vào trợ lý của bạn để kết nối."
 
@@ -2758,7 +2806,7 @@ msgstr "Tất cả các ngày"
 msgid "All Products"
 msgstr "Tất cả các sản phẩm"
 
-#: src/components/routes/event/products.tsx:102
+#: src/components/routes/event/products.tsx:107
 msgid "All purchases, including cancelled"
 msgstr "Tất cả lượt mua, bao gồm đã hủy"
 
@@ -2829,11 +2877,11 @@ msgstr "Cho phép người tham dự cập nhật thông tin vé của họ (tê
 msgid "Allow buyers to copy their details to all attendees"
 msgstr "Cho phép người mua sao chép thông tin của họ cho tất cả người tham dự"
 
-#: src/components/forms/ProductForm/index.tsx:479
+#: src/components/forms/ProductForm/index.tsx:480
 msgid "Allow customers to join a waitlist when this product is sold out"
 msgstr "Cho phép khách hàng tham gia danh sách chờ khi sản phẩm này đã hết"
 
-#: src/components/forms/ProductForm/index.tsx:478
+#: src/components/forms/ProductForm/index.tsx:479
 msgid "Allow customers to join a waitlist when this product is sold out. Customers join the waitlist for a specific date."
 msgstr "Cho phép khách hàng tham gia danh sách chờ khi sản phẩm này đã hết. Khách hàng tham gia danh sách chờ cho một ngày cụ thể."
 
@@ -3027,7 +3075,7 @@ msgstr "Việc hủy đăng ký từ bất kỳ địa chỉ nào sẽ dừng c�
 msgid "An optional description of this category to display on the event page."
 msgstr "Mô tả tùy chọn của danh mục này để hiển thị trên trang sự kiện."
 
-#: src/components/forms/ProductForm/index.tsx:600
+#: src/components/forms/ProductForm/index.tsx:601
 msgid "An optional message to display on the highlighted product, e.g. \"Selling fast 🔥\" or \"Best value\""
 msgstr "Thông báo tùy chọn để hiển thị trên sản phẩm nổi bật, ví dụ: \"Bán nhanh 🔥\" hoặc \"Giá trị tốt nhất\""
 
@@ -3051,7 +3099,7 @@ msgstr "Phân tích"
 msgid "and"
 msgstr "và"
 
-#: src/ee/crm/utilites/labels.ts:270
+#: src/ee/crm/utilites/labels.ts:272
 msgid "Announce new events"
 msgstr "Thông báo sự kiện mới"
 
@@ -3192,11 +3240,11 @@ msgstr "Không thể tạo khóa API khi bạn đang đóng vai người khác."
 msgid "API reference"
 msgstr "Tài liệu tham khảo API"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:29
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:32
 msgid "App disconnected"
 msgstr "Đã ngắt kết nối ứng dụng"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:79
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:94
 msgid "App on your computer"
 msgstr "Ứng dụng trên máy tính của bạn"
 
@@ -3265,11 +3313,11 @@ msgstr "Áp dụng cho mọi bậc giá của vé này"
 msgid "Applies to sessions started through {providerName}. People then sign in again."
 msgstr "Áp dụng cho các phiên bắt đầu qua {providerName}. Sau đó mọi người sẽ đăng nhập lại."
 
-#: src/components/forms/ProductForm/index.tsx:653
+#: src/components/forms/ProductForm/index.tsx:654
 msgid "Applies when ticket resale is enabled in the event settings."
 msgstr "Áp dụng khi tính năng bán lại vé được bật trong cài đặt sự kiện."
 
-#: src/components/forms/ProductForm/index.tsx:646
+#: src/components/forms/ProductForm/index.tsx:647
 msgid "Applies when ticket transfers are enabled in the event settings. Turn this off for tickets that must stay with the person they were issued to."
 msgstr "Áp dụng khi tính năng chuyển nhượng vé được bật trong cài đặt sự kiện. Hãy tắt với những vé phải thuộc về người được cấp vé."
 
@@ -3461,7 +3509,7 @@ msgstr "Bạn có chắc là bạn muốn xóa webhook này không?"
 msgid "Are you sure you want to leave?"
 msgstr "Bạn có chắc chắn muốn rời đi?"
 
-#: src/components/layouts/Event/index.tsx:212
+#: src/components/layouts/Event/index.tsx:213
 msgid "Are you sure you want to make this event draft? This will make the event invisible to the public"
 msgstr "Bạn có chắc chắn muốn chuyển sự kiện này thành bản nháp không? Điều này sẽ làm cho sự kiện không hiển thị với công chúng."
 
@@ -3563,7 +3611,7 @@ msgstr "Xem như"
 msgid "As your business is based in Ireland, Irish VAT at 23% applies automatically to all platform fees."
 msgstr "Vì doanh nghiệp của bạn có trụ sở tại Ireland, VAT Ireland 23% sẽ được áp dụng tự động cho tất cả phí nền tảng."
 
-#: src/components/layouts/Event/index.tsx:233
+#: src/components/layouts/Event/index.tsx:234
 #: src/components/layouts/OrganizerLayout/index.tsx:272
 msgid "Ask an account admin to give you access, or open one of your own events."
 msgstr "Hãy nhờ quản trị viên tài khoản cấp quyền truy cập cho bạn, hoặc mở một sự kiện của riêng bạn."
@@ -3575,6 +3623,14 @@ msgstr "Hãy nhờ quản trị viên tài khoản cập nhật quyền của b�
 #: src/components/routes/event/Settings/Sections/PaymentSettings/index.tsx:215
 msgid "Ask buyers to use their order reference when paying"
 msgstr "Yêu cầu người mua dùng mã đơn hàng khi thanh toán"
+
+#: src/components/common/ReportWorkspace/index.tsx:111
+msgid "Ask Claude or ChatGPT things like \"Which tickets sold best last month?\""
+msgstr "Hỏi Claude hoặc ChatGPT những câu như “Vé nào bán chạy nhất tháng trước?”"
+
+#: src/components/modals/CreateProductModal/index.tsx:102
+msgid "Ask Claude or ChatGPT to create them all in one go, with prices, quantities and sale dates."
+msgstr "Nhờ Claude hoặc ChatGPT tạo tất cả cùng lúc, kèm giá, số lượng và ngày mở bán."
 
 #: src/components/forms/QuestionForm/index.tsx:224
 msgid "Ask for"
@@ -3782,7 +3838,7 @@ msgstr "người tham dự"
 #: src/components/common/ProductsTable/index.tsx:96
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:530
 #: src/components/common/StatBoxes/index.tsx:75
-#: src/components/layouts/Event/index.tsx:151
+#: src/components/layouts/Event/index.tsx:152
 #: src/components/modals/ManageOccurrenceModal/index.tsx:179
 #: src/components/modals/ManageOrderModal/index.tsx:356
 #: src/components/routes/admin/Dashboard/index.tsx:285
@@ -3800,7 +3856,7 @@ msgstr "người tham dự"
 msgid "Attendees"
 msgstr "Người tham dự"
 
-#: src/components/routes/organizer/Reports/index.tsx:47
+#: src/components/routes/organizer/Reports/index.tsx:66
 msgid "Attendees and check-ins for every event, across all time."
 msgstr "Người tham dự và lượt check-in của mọi sự kiện, từ trước đến nay."
 
@@ -3858,6 +3914,10 @@ msgstr "Chiến dịch khán giả"
 #: src/ee/licensing/components/LicenceModal/index.tsx:67
 msgid "Audience contacts can still be viewed and deleted. New orders stop being added, automations and scheduled campaigns stop sending, and segments and campaigns can't be created or sent."
 msgstr "Bạn vẫn có thể xem và xóa liên hệ trong khán giả. Đơn hàng mới sẽ không được thêm vào, tự động hóa và chiến dịch đã lên lịch sẽ ngừng gửi, và không thể tạo hoặc gửi phân khúc và chiến dịch."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:82
+msgid "Audience gathers every buyer from every event into one list, so you can email the people most likely to come back."
+msgstr "Khán giả gom mọi người mua từ mọi sự kiện vào một danh sách, để bạn gửi email cho những người dễ quay lại nhất."
 
 #: src/ee/crm/components/AudienceShell/index.tsx:75
 msgid "Audience hasn't been turned on for this account yet."
@@ -4046,7 +4106,7 @@ msgstr "Nhà tổ chức tuyệt vời Ltd."
 #: src/components/layouts/EventHomepage/Lineup/ProfileModal.tsx:52
 #: src/components/layouts/EventHomepage/Lineup/SessionModal.tsx:82
 #: src/components/layouts/SettingsLayout/index.tsx:60
-#: src/components/modals/CreateEventModal/index.tsx:251
+#: src/components/modals/CreateEventModal/index.tsx:252
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:151
 #: src/ee/box-office/components/layouts/BoxOffice/AttendeeQuestionsStage.tsx:118
 #: src/ee/box-office/components/layouts/BoxOffice/TenderStage.tsx:55
@@ -4192,8 +4252,8 @@ msgstr "Giá cơ bản"
 msgid "Based on {0}. This event keeps its own copy."
 msgstr "Dựa trên {0}. Sự kiện này giữ bản sao riêng."
 
-#: src/components/forms/ProductForm/index.tsx:443
-#: src/components/forms/ProductForm/index.tsx:446
+#: src/components/forms/ProductForm/index.tsx:444
+#: src/components/forms/ProductForm/index.tsx:447
 msgid "Based on the global sale period above, not per date"
 msgstr "Dựa trên khoảng thời gian bán chung ở trên, không theo từng ngày"
 
@@ -4357,7 +4417,7 @@ msgstr "Ghế lô"
 msgid "Borders"
 msgstr "Viền"
 
-#: src/ee/crm/utilites/labels.ts:259
+#: src/ee/crm/utilites/labels.ts:261
 msgid "Bought a ticket before it reached them"
 msgstr "Đã mua vé trước khi nhận được"
 
@@ -4373,7 +4433,7 @@ msgstr "Đã xóa trạng thái bị trả lại"
 msgid "Bounced"
 msgstr "Bị trả lại"
 
-#: src/ee/crm/utilites/labels.ts:237
+#: src/ee/crm/utilites/labels.ts:239
 msgid "Bounced or marked as spam before it reached them"
 msgstr "Bị trả lại hoặc bị đánh dấu là thư rác trước khi nhận được"
 
@@ -4399,7 +4459,7 @@ msgstr "quầy bán vé"
 msgid "Box office"
 msgstr "Quầy vé"
 
-#: src/components/layouts/Event/index.tsx:153
+#: src/components/layouts/Event/index.tsx:154
 #: src/components/routes/event/orders.tsx:86
 #: src/ee/box-office/components/common/BoxOfficeTable/index.tsx:65
 #: src/ee/box-office/components/routes/event/BoxOffices/index.tsx:50
@@ -4474,7 +4534,7 @@ msgstr "Đưa những người mà các công cụ khác không gửi email đư
 msgid "Browse every endpoint in the API reference"
 msgstr "Xem mọi endpoint trong tài liệu tham chiếu API"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:183
+#: src/ee/crm/components/AudienceShell/index.tsx:188
 msgid "Build my audience"
 msgstr "Xây dựng khán giả của tôi"
 
@@ -4486,7 +4546,7 @@ msgstr "Xây dựng lịch"
 msgid "Build your lineup"
 msgstr "Xây dựng đội hình"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:159
+#: src/ee/crm/components/AudienceShell/index.tsx:164
 msgid "Building your audience…"
 msgstr "Đang xây dựng khán giả của bạn…"
 
@@ -4576,7 +4636,7 @@ msgstr "Số di động của người mua"
 msgid "Buyers can add a mobile number if they want to."
 msgstr "Người mua có thể thêm số di động nếu muốn."
 
-#: src/components/forms/ProductForm/index.tsx:576
+#: src/components/forms/ProductForm/index.tsx:577
 msgid "Buyers can add these to their order when they select this product at checkout."
 msgstr "Người mua có thể thêm những mục này vào đơn hàng khi chọn sản phẩm này lúc thanh toán."
 
@@ -4584,7 +4644,7 @@ msgstr "Người mua có thể thêm những mục này vào đơn hàng khi ch�
 msgid "Buyers can move to a free seat in the same band from their ticket page until the event starts."
 msgstr "Người mua có thể đổi sang ghế trống cùng hạng giá từ trang vé của họ cho đến khi sự kiện bắt đầu."
 
-#: src/components/forms/ProductForm/index.tsx:652
+#: src/components/forms/ProductForm/index.tsx:653
 msgid "Buyers can resell this ticket"
 msgstr "Người mua có thể bán lại vé này"
 
@@ -4809,13 +4869,13 @@ msgstr "Không dùng được ứng dụng xác thực hoặc mã khôi phục?"
 #: src/components/common/WaitlistTable/index.tsx:124
 #: src/components/common/WaitlistTable/index.tsx:145
 #: src/components/common/WidgetEditor/NameModal.tsx:43
-#: src/components/forms/ProductForm/ProductDrawer.tsx:134
+#: src/components/forms/ProductForm/ProductDrawer.tsx:138
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:76
 #: src/components/modals/CreateAffiliateModal/index.tsx:88
 #: src/components/modals/CreateAttendeeModal/index.tsx:335
 #: src/components/modals/CreateCapacityAssignmentModal/index.tsx:75
 #: src/components/modals/CreateCheckInListModal/index.tsx:104
-#: src/components/modals/CreateEventModal/index.tsx:478
+#: src/components/modals/CreateEventModal/index.tsx:486
 #: src/components/modals/CreateOrganizerModal/index.tsx:66
 #: src/components/modals/CreateOrganizerWebhookModal/index.tsx:89
 #: src/components/modals/CreateProductCategoryModal/index.tsx:56
@@ -4936,7 +4996,7 @@ msgstr "Hủy xóa"
 msgid "Cancel deletion request"
 msgstr "Hủy yêu cầu xóa"
 
-#: src/components/routes/settings/Profile/index.tsx:187
+#: src/components/routes/settings/Profile/index.tsx:191
 msgid "Cancel email change"
 msgstr "Hủy thay đổi email"
 
@@ -5044,7 +5104,7 @@ msgstr "Phân bổ sức chứa"
 msgid "Capacity management"
 msgstr "Quản lý sức chứa"
 
-#: src/components/layouts/Event/index.tsx:159
+#: src/components/layouts/Event/index.tsx:160
 msgid "Capacity Management"
 msgstr "Quản lý sức chứa"
 
@@ -5122,7 +5182,7 @@ msgstr "Tiền mặt đã nhận"
 msgid "Categories allow you to group products together. For example, you might have a category for \"Tickets\" and another for \"Merchandise\"."
 msgstr "Danh mục giúp bạn nhóm các sản phẩm lại với nhau. Ví dụ, bạn có thể có một danh mục cho \"Vé\" và một danh mục khác cho \"Hàng hóa\"."
 
-#: src/components/forms/ProductForm/index.tsx:279
+#: src/components/forms/ProductForm/index.tsx:280
 msgid "Categories help you organize your products. This title will be displayed on the public event page."
 msgstr "Danh mục giúp bạn sắp xếp sản phẩm của mình. Tiêu đề này sẽ được hiển thị trên trang sự kiện công khai."
 
@@ -5131,8 +5191,8 @@ msgid "Categories reordered successfully."
 msgstr "Danh mục đã được sắp xếp lại thành công."
 
 #: src/components/common/WidgetEditor/ContentFields.tsx:178
-#: src/components/modals/CreateEventModal/index.tsx:449
-#: src/components/routes/event/products.tsx:146
+#: src/components/modals/CreateEventModal/index.tsx:450
+#: src/components/routes/event/products.tsx:151
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:90
 #: src/components/routes/welcome/FirstEventStep.tsx:245
 msgid "Category"
@@ -5178,7 +5238,7 @@ msgstr "Tiền thừa"
 msgid "Change duration"
 msgstr "Đổi thời lượng"
 
-#: src/components/routes/settings/Profile/index.tsx:288
+#: src/components/routes/settings/Profile/index.tsx:306
 msgid "Change email"
 msgstr "Đổi email"
 
@@ -5455,7 +5515,7 @@ msgstr "Danh sách Check-In không tồn tại"
 msgid "Check-in lists"
 msgstr "Danh sách check-in"
 
-#: src/components/layouts/Event/index.tsx:152
+#: src/components/layouts/Event/index.tsx:153
 #: src/components/routes/event/CheckInLists/index.tsx:38
 msgid "Check-In Lists"
 msgstr "Danh sách Check-In"
@@ -5488,7 +5548,7 @@ msgstr "Trạng thái đăng ký"
 msgid "Check-In URL copied to clipboard"
 msgstr "URL check-in đã được sao chép vào clipboard"
 
-#: src/components/routes/organizer/Reports/index.tsx:46
+#: src/components/routes/organizer/Reports/index.tsx:65
 #: src/ee/crm/components/ContactDrawer/index.tsx:177
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:63
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:143
@@ -5679,7 +5739,7 @@ msgstr "Chọn một tài khoản"
 msgid "Choose an area"
 msgstr "Chọn khu vực"
 
-#: src/components/modals/CreateEventModal/index.tsx:135
+#: src/components/modals/CreateEventModal/index.tsx:136
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:198
 msgid "Choose an organizer"
 msgstr "Chọn nhà tổ chức"
@@ -5729,7 +5789,7 @@ msgstr "Chọn \"Code\", dán mã bên dưới và nhấp \"Update\"."
 msgid "Choose dates"
 msgstr "Chọn ngày"
 
-#: src/components/modals/CreateEventModal/index.tsx:269
+#: src/components/modals/CreateEventModal/index.tsx:270
 msgid "Choose organizer"
 msgstr "Chọn nhà tổ chức"
 
@@ -5765,7 +5825,7 @@ msgstr "Chọn những gì người mua và người tham dự được hỏi kh
 msgid "Choose what to filter by"
 msgstr "Chọn tiêu chí lọc"
 
-#: src/components/modals/CreateEventModal/index.tsx:122
+#: src/components/modals/CreateEventModal/index.tsx:123
 msgid "Choose when your event starts"
 msgstr "Chọn thời điểm sự kiện bắt đầu"
 
@@ -5931,12 +5991,12 @@ msgstr "đóng"
 #: src/components/common/SideDrawer/index.tsx:117
 #: src/components/common/TicketResale/SellTicketModal.tsx:122
 #: src/components/common/WidgetEditor/WidgetPreview.tsx:128
-#: src/components/forms/ProductForm/ProductDrawer.tsx:100
+#: src/components/forms/ProductForm/ProductDrawer.tsx:102
 #: src/components/layouts/CheckIn/AttendeeDetailSheet.tsx:208
 #: src/components/layouts/EventHomepage/Lineup/ProfileModal.tsx:56
 #: src/components/layouts/EventHomepage/Lineup/SessionModal.tsx:86
 #: src/components/layouts/EventHomepage/Sections/GallerySection.tsx:122
-#: src/components/modals/CreateEventModal/index.tsx:288
+#: src/components/modals/CreateEventModal/index.tsx:289
 #: src/components/modals/JoinWaitlistModal/index.tsx:117
 #: src/components/modals/JoinWaitlistModal/index.tsx:144
 #: src/components/modals/RefundOrderModal/index.tsx:172
@@ -6035,7 +6095,7 @@ msgstr "Hợp tác với nhóm của bạn để tạo nên những sự kiện 
 msgid "Collapse {label}"
 msgstr "Thu gọn {label}"
 
-#: src/components/forms/ProductForm/index.tsx:463
+#: src/components/forms/ProductForm/index.tsx:464
 msgid "Collapse this product when the event page is initially loaded"
 msgstr "Thu gọn sản phẩm này khi trang sự kiện ban đầu được tải"
 
@@ -6268,7 +6328,7 @@ msgstr "Xác nhận thay đổi email"
 
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:124
 #: src/components/common/VerifyEmailModal/index.tsx:78
-#: src/components/routes/settings/Profile/index.tsx:286
+#: src/components/routes/settings/Profile/index.tsx:304
 msgid "Confirm it's you"
 msgstr "Xác nhận đó là bạn"
 
@@ -6319,7 +6379,7 @@ msgstr "Xác nhận địa chỉ email của bạn"
 msgid "Confirm your email address to take signups"
 msgstr "Xác nhận địa chỉ email của bạn để nhận đăng ký"
 
-#: src/components/layouts/Event/index.tsx:340
+#: src/components/layouts/Event/index.tsx:341
 msgid "Confirm your email to access all features."
 msgstr "Xác nhận email của bạn để sử dụng đầy đủ tính năng."
 
@@ -6433,11 +6493,11 @@ msgid "Connect your Twilio account before sending text messages."
 msgstr "Hãy kết nối tài khoản Twilio trước khi gửi tin nhắn."
 
 #: src/components/routes/admin/Dashboard/index.tsx:317
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:103
 msgid "Connected"
 msgstr "Đã kết nối"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:41
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:44
 msgid "Connected apps"
 msgstr "Ứng dụng đã kết nối"
 
@@ -6941,7 +7001,7 @@ msgstr "Không thể tải báo cáo này"
 msgid "Couldn't load your API keys"
 msgstr "Không thể tải khóa API của bạn"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:53
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:68
 msgid "Couldn't load your connected apps"
 msgstr "Không thể tải các ứng dụng đã kết nối"
 
@@ -7032,7 +7092,7 @@ msgid "Covers every ticket"
 msgstr "Bao gồm mọi vé"
 
 #: src/components/routes/event/attendees.tsx:252
-#: src/components/routes/event/products.tsx:124
+#: src/components/routes/event/products.tsx:129
 #: src/components/routes/event/promo-codes.tsx:58
 msgid "Create"
 msgstr "Tạo"
@@ -7116,9 +7176,17 @@ msgstr "Tạo tài khoản"
 msgid "Create Affiliate"
 msgstr "Tạo đối tác"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:128
+msgid "Create an add-on"
+msgstr "Tạo sản phẩm bổ sung"
+
 #: src/components/routes/admin/Announcements/index.tsx:245
 msgid "Create an announcement to show a message to your users."
 msgstr "Tạo thông báo để hiển thị tin nhắn cho người dùng của bạn."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:92
+msgid "Create an embed"
+msgstr "Tạo mã nhúng"
 
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:82
 msgid "Create an event to see how it performs here."
@@ -7136,7 +7204,7 @@ msgstr "Tạo và thay đổi sự kiện, đơn hàng, người tham dự và n
 msgid "Create and change events, tickets, questions and settings."
 msgstr "Tạo và thay đổi sự kiện, vé, câu hỏi và cài đặt."
 
-#: src/components/routes/event/products.tsx:67
+#: src/components/routes/event/products.tsx:72
 msgid "Create and configure tickets and merchandise for sale."
 msgstr "Tạo và cấu hình vé và hàng hóa để bán."
 
@@ -7213,7 +7281,7 @@ msgstr "Tạo ngày"
 msgid "Create discounts, access codes for hidden tickets, and special offers."
 msgstr "Tạo giảm giá, mã truy cập cho vé ẩn và ưu đãi đặc biệt."
 
-#: src/components/modals/CreateEventModal/index.tsx:492
+#: src/components/modals/CreateEventModal/index.tsx:500
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:412
 #: src/components/routes/welcome/FirstEventStep.tsx:300
 msgid "Create event"
@@ -7237,7 +7305,7 @@ msgstr "Tạo biểu mẫu"
 msgid "Create key"
 msgstr "Tạo khóa"
 
-#: src/components/forms/ProductForm/index.tsx:573
+#: src/components/forms/ProductForm/index.tsx:574
 msgid "Create more tickets or products to offer them as add-ons"
 msgstr "Tạo thêm vé hoặc sản phẩm để cung cấp chúng dưới dạng bổ sung"
 
@@ -7264,7 +7332,7 @@ msgstr "Tạo tổ chức"
 msgid "Create payment link"
 msgstr "Tạo liên kết thanh toán"
 
-#: src/components/modals/CreateProductModal/index.tsx:93
+#: src/components/modals/CreateProductModal/index.tsx:94
 msgid "Create Product"
 msgstr "Tạo sản phẩm"
 
@@ -7295,7 +7363,7 @@ msgstr "Tạo sơ đồ chỗ ngồi"
 msgid "Create tax"
 msgstr "Tạo thuế"
 
-#: src/components/forms/ProductForm/index.tsx:514
+#: src/components/forms/ProductForm/index.tsx:515
 msgid "Create Tax or Fee"
 msgstr "Tạo thuế hoặc phí"
 
@@ -7307,7 +7375,7 @@ msgstr "Tạo mẫu"
 msgid "Create the profile first, then add photos here."
 msgstr "Hãy tạo hồ sơ trước, sau đó thêm ảnh tại đây."
 
-#: src/components/modals/CreateProductModal/index.tsx:90
+#: src/components/modals/CreateProductModal/index.tsx:91
 msgid "Create Ticket or Product"
 msgstr "Tạo vé hoặc sản phẩm"
 
@@ -7397,8 +7465,8 @@ msgid "CTA label is required"
 msgstr "Nhãn CTA là bắt buộc"
 
 #: src/components/forms/OrganizerForm/index.tsx:51
-#: src/components/modals/CreateEventModal/index.tsx:437
 #: src/components/modals/CreateEventModal/index.tsx:438
+#: src/components/modals/CreateEventModal/index.tsx:439
 #: src/components/modals/CreateOrganizerModal/index.tsx:50
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:194
 #: src/components/routes/admin/Dashboard/index.tsx:200
@@ -7609,7 +7677,7 @@ msgid "Dark"
 msgstr "Tối"
 
 #: src/components/layouts/Admin/index.tsx:25
-#: src/components/layouts/Event/index.tsx:118
+#: src/components/layouts/Event/index.tsx:119
 #: src/components/routes/admin/Dashboard/index.tsx:332
 #: src/components/routes/event/OccurrencesTab/OccurrenceMenu.tsx:60
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:158
@@ -8208,13 +8276,17 @@ msgstr "Trạng thái gửi cho từng người"
 msgid "Depth"
 msgstr "Chiều sâu"
 
+#: src/components/modals/CreateEventModal/index.tsx:477
+msgid "Describe your event to Claude or ChatGPT and it sets it up for you, tickets and all."
+msgstr "Mô tả sự kiện của bạn cho Claude hoặc ChatGPT và nó sẽ thiết lập giúp bạn, kể cả vé."
+
 #: src/components/common/WidgetEditor/SectionsPicker.tsx:32
 #: src/components/forms/ProductCategoryForm/index.tsx:29
-#: src/components/forms/ProductForm/index.tsx:406
-#: src/components/forms/ProductForm/index.tsx:412
+#: src/components/forms/ProductForm/index.tsx:407
+#: src/components/forms/ProductForm/index.tsx:413
 #: src/components/forms/QuestionForm/index.tsx:123
 #: src/components/forms/TaxAndFeeForm/index.tsx:106
-#: src/components/modals/CreateEventModal/index.tsx:351
+#: src/components/modals/CreateEventModal/index.tsx:352
 #: src/components/modals/DuplicateEventModal/index.tsx:252
 #: src/components/routes/admin/SpamEvents/index.tsx:321
 #: src/components/routes/event/Lineup/ScheduleBuilder/ScheduleItemModal.tsx:200
@@ -8317,13 +8389,13 @@ msgstr "Vô hiệu hóa sức chứa này sẽ theo dõi doanh số nhưng khôn
 #: src/components/common/DesignerShell/index.tsx:160
 #: src/components/common/SettingsPage/index.tsx:161
 #: src/components/common/WidgetEditor/index.tsx:94
-#: src/components/forms/ProductForm/ProductDrawer.tsx:60
+#: src/components/forms/ProductForm/ProductDrawer.tsx:62
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:46
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:751
 msgid "Discard"
 msgstr "Bỏ"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:54
+#: src/components/forms/ProductForm/ProductDrawer.tsx:56
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:40
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:745
 msgid "Discard changes?"
@@ -8342,8 +8414,8 @@ msgid "Disclaimers, contact info or a thank-you note, on a single line"
 msgstr "Tuyên bố miễn trừ, thông tin liên hệ hoặc lời cảm ơn, trên một dòng"
 
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:118
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:32
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:99
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:35
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:114
 #: src/components/routes/settings/Security/SignInMethods.tsx:217
 #: src/components/routes/settings/Security/SignInMethods.tsx:251
 #: src/ee/crm/components/SmsSettings/index.tsx:216
@@ -8351,12 +8423,12 @@ msgstr "Tuyên bố miễn trừ, thông tin liên hệ hoặc lời cảm ơn, 
 msgid "Disconnect"
 msgstr "Ngắt kết nối"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:103
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:118
 #: src/components/routes/settings/Security/SignInMethods.tsx:247
 msgid "Disconnect {0}"
 msgstr "Ngắt kết nối {0}"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:27
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:30
 msgid "Disconnect {name}? It stops working with your account straight away."
 msgstr "Ngắt kết nối {name}? Ứng dụng sẽ ngừng hoạt động với tài khoản của bạn ngay lập tức."
 
@@ -8417,6 +8489,11 @@ msgstr "Ẩn danh sách thiết lập"
 msgid "Dismiss this message"
 msgstr "Bỏ qua thông báo này"
 
+#: src/components/common/AgentHint/index.tsx:39
+#: src/components/common/FeatureTip/index.tsx:127
+msgid "Dismiss tip"
+msgstr "Ẩn mẹo"
+
 #: src/components/routes/admin/Announcements/index.tsx:158
 msgid "Dismissed"
 msgstr "Đã bỏ qua"
@@ -8441,8 +8518,8 @@ msgstr "Bạn có nhu cầu hỗ trợ tiếp cận nào không?"
 msgid "Document Label"
 msgstr "Nhãn tài liệu"
 
-#: src/components/modals/CreateEventModal/index.tsx:225
-#: src/components/modals/CreateEventModal/index.tsx:418
+#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:419
 msgid "Doesn't repeat"
 msgstr "Không lặp lại"
 
@@ -8471,7 +8548,7 @@ msgid "Don't let buyers leave a single empty seat"
 msgstr "Không cho phép người mua để lại một ghế trống lẻ"
 
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:469
-#: src/components/forms/ProductForm/index.tsx:302
+#: src/components/forms/ProductForm/index.tsx:303
 #: src/utilites/eventListingLabels.ts:22
 msgid "Donation"
 msgstr "Quyên góp"
@@ -8505,6 +8582,14 @@ msgstr "Nhân viên tại cửa đăng nhập bằng liên kết quầy vé và 
 #: src/ee/seating/components/lib/templates.ts:176
 msgid "Doors"
 msgstr "Cửa ra vào"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:15
+msgid "Doors open today"
+msgstr "Hôm nay mở cửa"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:19
+msgid "Doors open tomorrow"
+msgstr "Ngày mai mở cửa"
 
 #: src/components/common/TwoFactor/RecoveryCodesDisplay.tsx:87
 msgid "Download"
@@ -8543,7 +8628,7 @@ msgstr "Tải xuống bảng tính (.xlsx)"
 msgid "Downloading Invoice"
 msgstr "Tải xuống hóa đơn"
 
-#: src/components/layouts/Event/index.tsx:261
+#: src/components/layouts/Event/index.tsx:262
 #: src/components/layouts/OrganizerLayout/index.tsx:298
 #: src/components/routes/admin/Announcements/index.tsx:134
 #: src/components/routes/admin/Announcements/index.tsx:482
@@ -8618,6 +8703,10 @@ msgstr "Vẽ các hàng ghế"
 #: src/components/routes/event/Lineup/ImportLineupModal.tsx:430
 msgid "Drop a spreadsheet here or click to choose"
 msgstr "Thả bảng tính vào đây hoặc nhấp để chọn"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:91
+msgid "Drop a ticket widget, a buy button or your lineup into any site. It takes about two minutes."
+msgstr "Đặt widget bán vé, nút mua hoặc đội hình vào bất kỳ trang web nào. Chỉ mất khoảng hai phút."
 
 #: src/components/common/CapacityHelp/index.tsx:31
 msgid "Drop-in"
@@ -8814,7 +8903,7 @@ msgstr "Mỗi vé được cấp cho đúng người tham dự, nên đến tay 
 msgid "Each ticket keeps the price set on the ticket itself — only change it here if a band should cost more or less."
 msgstr "Mỗi vé giữ nguyên mức giá đặt trên chính vé đó — chỉ thay đổi tại đây nếu một hạng giá cần đắt hơn hoặc rẻ hơn."
 
-#: src/components/forms/ProductForm/index.tsx:392
+#: src/components/forms/ProductForm/index.tsx:393
 msgid "Each tier goes on sale only after the tiers above it sell out or end. Every tier except the last needs a quantity."
 msgstr "Mỗi bậc chỉ được mở bán sau khi các bậc phía trên đã bán hết hoặc kết thúc. Mọi bậc trừ bậc cuối cùng đều cần có số lượng."
 
@@ -9005,8 +9094,8 @@ msgstr "Sửa tên"
 msgid "Edit Order Details"
 msgstr "Chỉnh sửa thông tin đơn hàng"
 
-#: src/components/modals/EditProductModal/index.tsx:117
 #: src/components/modals/EditProductModal/index.tsx:121
+#: src/components/modals/EditProductModal/index.tsx:125
 msgid "Edit Product"
 msgstr "Chỉnh sửa sản phẩm"
 
@@ -9125,7 +9214,7 @@ msgstr "Danh Sách Đăng Ký Đủ Điều Kiện"
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditAttendeeModal/index.tsx:70
 #: src/components/routes/product-widget/OrderSummaryAndProducts/EditOrderModal/index.tsx:82
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:390
-#: src/components/routes/settings/Profile/index.tsx:215
+#: src/components/routes/settings/Profile/index.tsx:219
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:89
 #: src/ee/crm/components/ImportSuppressionsModal/index.tsx:25
 #: src/ee/crm/components/NewCampaignModal/index.tsx:101
@@ -9181,17 +9270,17 @@ msgstr "Nội dung email"
 msgid "Email cancelled"
 msgstr "Đã hủy email"
 
-#: src/components/routes/settings/Profile/index.tsx:128
+#: src/components/routes/settings/Profile/index.tsx:132
 msgid "Email change cancelled successfully"
 msgstr "Hủy thay đổi email thành công"
 
-#: src/components/routes/settings/Profile/index.tsx:174
+#: src/components/routes/settings/Profile/index.tsx:178
 msgid "Email change pending"
 msgstr "Thay đổi email đang chờ xử lý"
 
-#: src/components/layouts/Event/index.tsx:99
+#: src/components/layouts/Event/index.tsx:100
 #: src/components/layouts/OrganizerLayout/index.tsx:193
-#: src/components/routes/settings/Profile/index.tsx:136
+#: src/components/routes/settings/Profile/index.tsx:140
 msgid "Email confirmation resent successfully"
 msgstr "Xác nhận email đã được gửi lại thành công"
 
@@ -9222,7 +9311,7 @@ msgstr "Gửi qua email"
 msgid "Email me a link to set a password"
 msgstr "Gửi cho tôi liên kết đặt mật khẩu qua email"
 
-#: src/components/routes/settings/Profile/index.tsx:264
+#: src/components/routes/settings/Profile/index.tsx:282
 msgid "Email me about new orders on the events I can access"
 msgstr "Gửi email cho tôi khi có đơn hàng mới ở các sự kiện tôi có quyền truy cập"
 
@@ -9234,7 +9323,7 @@ msgstr "Gửi email cho tôi tin tức và cập nhật từ {organizerName}"
 msgid "Email newsletter"
 msgstr "Bản tin email"
 
-#: src/components/routes/settings/Profile/index.tsx:154
+#: src/components/routes/settings/Profile/index.tsx:158
 msgid "Email not verified"
 msgstr "Email không được xác minh"
 
@@ -9242,7 +9331,7 @@ msgstr "Email không được xác minh"
 msgid "Email or text the people who opted in, and see how each campaign did."
 msgstr "Gửi email hoặc tin nhắn cho những người đã đồng ý nhận và xem kết quả của từng chiến dịch."
 
-#: src/ee/crm/utilites/labels.ts:274
+#: src/ee/crm/utilites/labels.ts:276
 msgid "Email people who join a segment"
 msgstr "Gửi email cho người tham gia phân khúc"
 
@@ -9388,7 +9477,7 @@ msgstr "Cho phép khả năng này dừng bán sản phẩm khi đạt đến gi
 msgid "Enable this template for sending emails"
 msgstr "Kích hoạt mẫu này để gửi email"
 
-#: src/components/forms/ProductForm/index.tsx:481
+#: src/components/forms/ProductForm/index.tsx:482
 msgid "Enable Waitlist"
 msgstr "Bật danh sách chờ"
 
@@ -9423,11 +9512,11 @@ msgstr "Giờ kết thúc có thể sau nửa đêm. Phân tách nhiều ngườ
 msgid "End Date"
 msgstr "Ngày kết thúc"
 
-#: src/components/modals/CreateEventModal/index.tsx:408
+#: src/components/modals/CreateEventModal/index.tsx:409
 msgid "End date and time"
 msgstr "Ngày và giờ kết thúc"
 
-#: src/components/modals/CreateEventModal/index.tsx:130
+#: src/components/modals/CreateEventModal/index.tsx:131
 #: src/components/modals/DuplicateEventModal/index.tsx:88
 #: src/components/routes/event/OccurrencesTab/OccurrenceEditModal/index.tsx:112
 msgid "End date must be after start date"
@@ -9452,7 +9541,7 @@ msgstr "Đã kết thúc {0}"
 msgid "Ends"
 msgstr "Kết thúc"
 
-#: src/components/modals/CreateEventModal/index.tsx:399
+#: src/components/modals/CreateEventModal/index.tsx:400
 #: src/components/routes/event/EventDashboard/NextOccurrenceHero/index.tsx:46
 msgid "Ends {0}"
 msgstr "Kết thúc {0}"
@@ -9698,7 +9787,7 @@ msgstr "Lỗi xác nhận thay đổi email"
 msgid "Error loading logs"
 msgstr "Lỗi khi tải nhật ký"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:98
+#: src/components/forms/ProductForm/ProductDrawer.tsx:100
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:890
 msgid "Esc to close"
 msgstr "Esc để đóng"
@@ -9843,8 +9932,8 @@ msgstr "Toàn bộ thời gian sự kiện"
 msgid "Event location & venue details"
 msgstr "Vị trí sự kiện & địa điểm tổ chức"
 
-#: src/components/modals/CreateEventModal/index.tsx:329
 #: src/components/modals/CreateEventModal/index.tsx:330
+#: src/components/modals/CreateEventModal/index.tsx:331
 #: src/components/routes/welcome/FirstEventStep.tsx:214
 msgid "Event name"
 msgstr "Tên sự kiện"
@@ -9853,7 +9942,7 @@ msgstr "Tên sự kiện"
 msgid "Event name is required"
 msgstr "Tên sự kiện là bắt buộc"
 
-#: src/components/modals/CreateEventModal/index.tsx:117
+#: src/components/modals/CreateEventModal/index.tsx:118
 msgid "Event name should be less than 150 characters"
 msgstr "Tên sự kiện nên ít hơn 150 ký tự"
 
@@ -9866,7 +9955,7 @@ msgstr "Sự kiện không có sẵn"
 msgid "Event not live"
 msgstr "Sự kiện chưa công khai"
 
-#: src/components/layouts/Event/index.tsx:329
+#: src/components/layouts/Event/index.tsx:330
 msgid "Event Page"
 msgstr "Trang sự kiện"
 
@@ -9878,7 +9967,7 @@ msgstr "Xem trước sự kiện"
 msgid "Event restored successfully"
 msgstr "Sự kiện đã được khôi phục thành công"
 
-#: src/components/layouts/Event/index.tsx:135
+#: src/components/layouts/Event/index.tsx:136
 #: src/components/routes/event/Settings/index.tsx:146
 msgid "Event Settings"
 msgstr "Cài đặt sự kiện"
@@ -9887,13 +9976,13 @@ msgstr "Cài đặt sự kiện"
 msgid "Event setup"
 msgstr "Thiết lập sự kiện"
 
-#: src/components/layouts/Event/index.tsx:223
+#: src/components/layouts/Event/index.tsx:224
 #: src/components/modals/PublishEventModal/index.tsx:153
 #: src/hooks/useEventActions.tsx:45
 msgid "Event status update failed. Please try again later"
 msgstr "Cập nhật trạng thái sự kiện thất bại. Vui lòng thử lại sau"
 
-#: src/components/layouts/Event/index.tsx:220
+#: src/components/layouts/Event/index.tsx:221
 #: src/hooks/useEventActions.tsx:42
 msgid "Event status updated"
 msgstr "Trạng thái sự kiện đã được cập nhật"
@@ -9941,7 +10030,7 @@ msgstr "Sự kiện đã cập nhật"
 #: src/components/routes/events/Dashboard/index.tsx:81
 #: src/components/routes/organizer/Events/index.tsx:34
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:84
-#: src/components/routes/organizer/Reports/index.tsx:31
+#: src/components/routes/organizer/Reports/index.tsx:50
 #: src/ee/crm/components/ContactDrawer/index.tsx:175
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:61
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:141
@@ -10007,6 +10096,10 @@ msgstr "Mỗi khu vực cần có tên riêng"
 msgid "Every band needs a name"
 msgstr "Mỗi hạng giá cần có tên"
 
+#: src/ee/crm/utilites/labels.ts:182
+msgid "Every campaign gets a quick automatic check before it goes out."
+msgstr "Mọi chiến dịch đều được kiểm tra tự động nhanh trước khi gửi."
+
 #: src/components/common/EmailTemplateEditor/CTAConfiguration.tsx:23
 msgid "Every email template must include a call-to-action button that links to the appropriate page"
 msgstr "Mọi mẫu email phải bao gồm nút hành động liên kết đến trang thích hợp"
@@ -10019,7 +10112,7 @@ msgstr "Mỗi sự kiện đều có quầy vé"
 msgid "Every event has a check-in list"
 msgstr "Mỗi sự kiện đều có danh sách check-in"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:201
+#: src/ee/crm/components/AudienceShell/index.tsx:206
 msgid "Every order, ticket, check-in and waitlist join, across all your events."
 msgstr "Mọi đơn hàng, vé, lượt check-in và lượt tham gia danh sách chờ, trên tất cả sự kiện của bạn."
 
@@ -10104,7 +10197,7 @@ msgstr "Tất cả những ai đã đồng ý nhận"
 msgid "Everyone who opted in to texts"
 msgstr "Tất cả người đã đồng ý nhận tin nhắn"
 
-#: src/components/forms/ProductForm/index.tsx:401
+#: src/components/forms/ProductForm/index.tsx:402
 msgid "Everything else — tap to edit"
 msgstr "Mọi thứ còn lại — chạm để sửa"
 
@@ -10228,7 +10321,7 @@ msgstr "Xuất CSV"
 msgid "Export failed. Please try again."
 msgstr "Xuất thất bại. Vui lòng thử lại."
 
-#: src/components/routes/event/products.tsx:91
+#: src/components/routes/event/products.tsx:96
 msgid "Export purchases"
 msgstr "Xuất lượt mua"
 
@@ -10436,7 +10529,7 @@ msgid "Failed to export orders"
 msgstr "Không thể xuất đơn hàng"
 
 #: src/components/modals/ProductPurchasesModal/index.tsx:169
-#: src/components/routes/event/products.tsx:58
+#: src/components/routes/event/products.tsx:63
 msgid "Failed to export purchases. Please try again."
 msgstr "Không thể xuất lượt mua. Vui lòng thử lại."
 
@@ -10645,6 +10738,10 @@ msgstr "Câu hỏi thường gặp"
 msgid "Fast payouts to your bank"
 msgstr "Chi trả nhanh về ngân hàng của bạn"
 
+#: src/components/modals/CreateEventModal/index.tsx:476
+msgid "Faster with an AI assistant"
+msgstr "Nhanh hơn với trợ lý AI"
+
 #: src/components/routes/admin/Accounts/AccountDetail/AccountFeatureFlags.tsx:39
 msgid "Feature flag updated"
 msgstr "Đã cập nhật cờ tính năng"
@@ -10657,6 +10754,10 @@ msgstr "Cờ tính năng"
 #: src/components/routes/admin/FeatureFlags/index.tsx:127
 msgid "Feature Flags"
 msgstr "Cờ tính năng"
+
+#: src/components/routes/settings/Profile/index.tsx:267
+msgid "Feature tips"
+msgstr "Mẹo tính năng"
 
 #: src/components/routes/event/Lineup/LineupPreview.tsx:20
 #: src/utilites/lineup.ts:47
@@ -10705,7 +10806,7 @@ msgstr "Bảng tin"
 
 #: src/components/common/InlineOrderSummary/index.tsx:164
 #: src/components/common/OrdersTable/index.tsx:235
-#: src/components/forms/ProductForm/index.tsx:502
+#: src/components/forms/ProductForm/index.tsx:503
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:88
 #: src/components/routes/settings/TaxesAndFees/index.tsx:126
 msgid "Fees"
@@ -10903,8 +11004,8 @@ msgstr "Số hóa đơn đầu tiên"
 #: src/components/routes/event/Questions/CheckoutPreview.tsx:35
 #: src/components/routes/product-widget/CollectInformation/index.tsx:547
 #: src/components/routes/product-widget/CollectInformation/index.tsx:787
-#: src/components/routes/settings/Profile/index.tsx:199
-#: src/components/routes/settings/Profile/index.tsx:200
+#: src/components/routes/settings/Profile/index.tsx:203
+#: src/components/routes/settings/Profile/index.tsx:204
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:182
 #: src/components/routes/ticket-transfer/Claim/index.tsx:161
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:85
@@ -11138,7 +11239,7 @@ msgstr "Tiền sảnh"
 #: src/components/common/OrderSummary/index.tsx:111
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:160
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:170
-#: src/components/forms/ProductForm/index.tsx:301
+#: src/components/forms/ProductForm/index.tsx:302
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:157
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:229
 #: src/ee/box-office/components/layouts/BoxOffice/AmountSheet.tsx:37
@@ -11385,6 +11486,10 @@ msgstr "GitHub"
 msgid "Give an existing member access"
 msgstr "Cấp quyền cho thành viên hiện có"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:99
+msgid "Give each promoter, partner or channel its own tracking link and see exactly what each one brings in."
+msgstr "Tạo cho mỗi nhà quảng bá, đối tác hoặc kênh một liên kết theo dõi riêng và xem chính xác mỗi bên mang lại bao nhiêu."
+
 #: src/components/routes/event/Lineup/index.tsx:349
 msgid "Give everyone a time"
 msgstr "Xếp giờ cho mọi người"
@@ -11429,7 +11534,7 @@ msgstr "Đặt tên cho tin nhắn này để tìm lại sau"
 msgid "Give this ticket to someone else. They get their own ticket and this one stops working."
 msgstr "Tặng vé này cho người khác. Họ sẽ nhận vé riêng và vé này ngừng hoạt động."
 
-#: src/components/modals/CreateEventModal/index.tsx:114
+#: src/components/modals/CreateEventModal/index.tsx:115
 msgid "Give your event a name"
 msgstr "Đặt tên cho sự kiện của bạn"
 
@@ -11483,7 +11588,7 @@ msgstr "Đến lịch"
 msgid "Go to seating settings"
 msgstr "Đến cài đặt chỗ ngồi"
 
-#: src/components/layouts/Event/index.tsx:234
+#: src/components/layouts/Event/index.tsx:235
 #: src/components/layouts/OrganizerLayout/index.tsx:273
 #: src/ee/crm/components/routes/AudienceOverview/index.tsx:272
 #: src/ee/crm/components/routes/AudienceOverview/index.tsx:298
@@ -11514,6 +11619,10 @@ msgstr "Lịch Google"
 #: src/components/common/CheckIn/CheckInDescriptionModal.tsx:40
 msgid "Got it"
 msgstr "Đã hiểu"
+
+#: src/components/common/FeatureTip/index.tsx:92
+msgid "Got it. We'll save the next tip for another day."
+msgstr "Đã rõ. Mẹo tiếp theo để dành hôm khác nhé."
 
 #: src/ee/licensing/components/routes/admin/Licence/index.tsx:33
 #: src/ee/licensing/licenceNotice.ts:80
@@ -11577,7 +11686,7 @@ msgstr "Tổng doanh số theo ngày"
 msgid "Group by stage or room"
 msgstr "Nhóm theo sân khấu hoặc phòng"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:215
+#: src/ee/crm/components/AudienceShell/index.tsx:220
 msgid "Group people by what they did, then email the ones who opted in."
 msgstr "Nhóm mọi người theo những gì họ đã làm, rồi gửi email cho những người đã đồng ý nhận."
 
@@ -11593,7 +11702,7 @@ msgstr "Mở rộng danh sách của bạn ngoài người mua vé. Mọi ngư�
 msgid "Guest"
 msgstr "Khách"
 
-#: src/components/layouts/Event/index.tsx:150
+#: src/components/layouts/Event/index.tsx:151
 msgid "Guest Management"
 msgstr "Quản lý khách"
 
@@ -11743,7 +11852,7 @@ msgstr "Phí Hi.Events"
 msgid "Hi.Events hasn't verified this app. Only continue if you started connecting it yourself and you trust it."
 msgstr "Hi.Events chưa xác minh ứng dụng này. Chỉ tiếp tục nếu bạn tự bắt đầu kết nối và tin tưởng ứng dụng."
 
-#: src/components/routes/organizer/Reports/index.tsx:54
+#: src/components/routes/organizer/Reports/index.tsx:73
 msgid "Hi.Events platform fees and the VAT charged on them, payment by payment."
 msgstr "Phí nền tảng Hi.Events và thuế VAT tính trên các khoản phí đó, theo từng khoản thanh toán."
 
@@ -11827,6 +11936,10 @@ msgstr "Ẩn \"Nhập mã khuyến mãi?\""
 msgid "Hide {label}"
 msgstr "Ẩn {label}"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:107
+msgid "Hide a ticket until someone enters a promo code. Handy for VIPs, crew or early access."
+msgstr "Ẩn vé cho đến khi có người nhập mã khuyến mãi. Tiện cho khách VIP, ê-kíp hoặc mở bán sớm."
+
 #: src/components/common/AdvancedOptions/index.tsx:28
 msgid "Hide advanced options"
 msgstr "Ẩn tùy chọn nâng cao"
@@ -11869,19 +11982,19 @@ msgstr "Ẩn thương hiệu Hi.Events"
 msgid "Hide Preview"
 msgstr "Ẩn bản xem trước"
 
-#: src/components/forms/ProductForm/index.tsx:445
+#: src/components/forms/ProductForm/index.tsx:446
 msgid "Hide product after sale end date"
 msgstr "ẩn sản phẩm sau ngày kết thúc bán"
 
-#: src/components/forms/ProductForm/index.tsx:442
+#: src/components/forms/ProductForm/index.tsx:443
 msgid "Hide product before sale start date"
 msgstr "ẩn sản phẩm trước ngày bắt đầu bán"
 
-#: src/components/forms/ProductForm/index.tsx:622
+#: src/components/forms/ProductForm/index.tsx:623
 msgid "Hide product unless user has applicable promo code"
 msgstr "ẩn sản phẩm trừ khi người dùng có mã khuyến mãi áp dụng"
 
-#: src/components/forms/ProductForm/index.tsx:461
+#: src/components/forms/ProductForm/index.tsx:462
 msgid "Hide product when sold out"
 msgstr "Ẩn sản phẩm khi bán hết"
 
@@ -11901,7 +12014,7 @@ msgstr "Ẩn ngày"
 msgid "Hide this category?"
 msgstr "Ẩn danh mục này?"
 
-#: src/components/forms/ProductForm/index.tsx:627
+#: src/components/forms/ProductForm/index.tsx:628
 msgid "Hide this product from customers"
 msgstr "Ẩn sản phẩm này khỏi khách hàng"
 
@@ -11917,15 +12030,15 @@ msgstr "Ẩn các mục đã bán hết"
 msgid "Hiding a product will prevent users from seeing it on the event page."
 msgstr "Việc ẩn một sản phẩm sẽ ngăn người dùng xem nó trên trang sự kiện."
 
-#: src/components/forms/ProductForm/index.tsx:585
+#: src/components/forms/ProductForm/index.tsx:586
 msgid "Highlight"
 msgstr "Nổi bật"
 
-#: src/components/forms/ProductForm/index.tsx:599
+#: src/components/forms/ProductForm/index.tsx:600
 msgid "Highlight Message"
 msgstr "Tin nhắn nổi bật"
 
-#: src/components/forms/ProductForm/index.tsx:592
+#: src/components/forms/ProductForm/index.tsx:593
 msgid "Highlight this product"
 msgstr "Làm nổi bật sản phẩm này"
 
@@ -11934,7 +12047,7 @@ msgstr "Làm nổi bật sản phẩm này"
 msgid "Highlighted"
 msgstr "Nổi bật"
 
-#: src/components/forms/ProductForm/index.tsx:593
+#: src/components/forms/ProductForm/index.tsx:594
 msgid "Highlighted products will have a different background color to make them stand out on the event page."
 msgstr "Sản phẩm nổi bật sẽ có màu nền khác để nổi bật trên trang sự kiện."
 
@@ -11960,7 +12073,7 @@ msgstr "Giữ lại {0} ghế trong {dateCount} ngày"
 msgid "Hold places for"
 msgstr "Giữ chỗ trong"
 
-#: src/components/forms/ProductForm/index.tsx:645
+#: src/components/forms/ProductForm/index.tsx:646
 msgid "Holders can transfer this ticket"
 msgstr "Người giữ vé có thể chuyển nhượng vé này"
 
@@ -11969,7 +12082,7 @@ msgstr "Người giữ vé có thể chuyển nhượng vé này"
 msgid "Homepage Design"
 msgstr "Thiết kế trang sự kiện"
 
-#: src/components/layouts/Event/index.tsx:137
+#: src/components/layouts/Event/index.tsx:138
 #: src/components/layouts/OrganizerLayout/index.tsx:173
 msgid "Homepage Designer"
 msgstr "Thiết kế trang chủ"
@@ -12191,7 +12304,7 @@ msgstr "Nếu widget không hiển thị, có thể một plugin bảo mật đa
 msgid "If you cancel within 30 days, access comes back, but your events stay unpublished until you publish them again."
 msgstr "Nếu bạn hủy trong vòng 30 ngày, quyền truy cập sẽ được khôi phục, nhưng các sự kiện của bạn vẫn ở trạng thái chưa xuất bản cho đến khi bạn xuất bản lại."
 
-#: src/components/routes/settings/Profile/index.tsx:179
+#: src/components/routes/settings/Profile/index.tsx:183
 msgid "If you did not request this change, please immediately change your password."
 msgstr "Nếu bạn không yêu cầu thay đổi này, vui lòng thay đổi ngay mật khẩu của bạn."
 
@@ -12525,7 +12638,7 @@ msgstr "Chi trả Stripe tức thì"
 msgid "Instructions"
 msgstr "Hướng dẫn"
 
-#: src/components/layouts/Event/index.tsx:165
+#: src/components/layouts/Event/index.tsx:166
 #: src/components/layouts/OrganizerLayout/index.tsx:181
 #: src/components/modals/DuplicateEventModal/index.tsx:165
 msgid "Integrations"
@@ -12849,7 +12962,7 @@ msgstr "Vừa kết thúc"
 msgid "Keep connection"
 msgstr "Giữ kết nối"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:60
+#: src/components/forms/ProductForm/ProductDrawer.tsx:62
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:46
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:751
 msgid "Keep editing"
@@ -12916,7 +13029,7 @@ msgstr "Khóa không thể đăng nhập hoặc quản lý nhóm, khoản chi tr
 msgid "Keys that never expire stay valid until you revoke them. Only use this for servers you control."
 msgstr "Khóa không bao giờ hết hạn sẽ còn hiệu lực cho đến khi bạn thu hồi. Chỉ dùng tùy chọn này cho máy chủ do bạn kiểm soát."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:207
+#: src/ee/crm/components/AudienceShell/index.tsx:212
 msgid "Know who comes back"
 msgstr "Biết ai quay lại"
 
@@ -12953,7 +13066,7 @@ msgstr "Ngang"
 #: src/components/common/WidgetEditor/BehaviourPanel.tsx:41
 #: src/components/modals/CreateAttendeeModal/index.tsx:240
 #: src/components/modals/ManageAttendeeModal/index.tsx:197
-#: src/components/routes/settings/Profile/index.tsx:227
+#: src/components/routes/settings/Profile/index.tsx:231
 msgid "Language"
 msgstr "Ngôn ngữ"
 
@@ -13013,7 +13126,7 @@ msgstr "7 ngày qua"
 msgid "Last 90 days"
 msgstr "90 ngày qua"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:92
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:107
 #: src/components/routes/settings/Team/index.tsx:220
 #: src/components/routes/settings/Team/MemberRow.tsx:165
 #: src/ee/crm/components/routes/AudienceContacts/ContactsTable.tsx:59
@@ -13038,8 +13151,8 @@ msgstr "Xác nhận gần nhất"
 #: src/components/modals/ManageAttendeeModal/index.tsx:245
 #: src/components/modals/ManageOrderModal/index.tsx:299
 #: src/components/routes/event/Questions/CheckoutPreview.tsx:36
-#: src/components/routes/settings/Profile/index.tsx:206
-#: src/components/routes/settings/Profile/index.tsx:207
+#: src/components/routes/settings/Profile/index.tsx:210
+#: src/components/routes/settings/Profile/index.tsx:211
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:189
 #: src/components/routes/ticket-transfer/Claim/index.tsx:162
 #: src/ee/box-office/components/layouts/BoxOffice/BuyerSheet.tsx:86
@@ -13202,6 +13315,10 @@ msgstr "Cánh trái"
 msgid "Length"
 msgstr "Độ dài"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:72
+msgid "Let attendees pass a ticket to a friend, or resell it through your event page. The seller is refunded automatically."
+msgstr "Cho phép người tham dự chuyển vé cho bạn bè hoặc bán lại qua trang sự kiện của bạn. Người bán được hoàn tiền tự động."
+
 #: src/ee/seating/components/routes/event/Seating/SeatingRulesCard.tsx:46
 msgid "Let buyers change their seat after booking"
 msgstr "Cho phép người mua đổi ghế sau khi đặt"
@@ -13254,6 +13371,10 @@ msgstr "Cho phép nhóm của bạn đăng nhập bằng Okta, Microsoft Entra I
 #: src/ee/sso/components/SingleSignOn/SsoSetupDrawer.tsx:69
 msgid "Let your team sign in with your identity provider"
 msgstr "Cho phép nhóm của bạn đăng nhập bằng nhà cung cấp danh tính"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:117
+msgid "Let your tiers release themselves"
+msgstr "Để các cấp giá tự mở bán"
 
 #: src/components/routes/admin/FeatureFlags/featureFlagLabels.ts:19
 msgid "Lets accounts connect their identity provider, verify email domains and require single sign-on."
@@ -13352,7 +13473,7 @@ msgstr "Đội hình"
 msgid "Lineup & schedule"
 msgstr "Dàn nghệ sĩ & lịch trình"
 
-#: src/components/layouts/Event/index.tsx:136
+#: src/components/layouts/Event/index.tsx:137
 #: src/components/routes/event/Lineup/index.tsx:58
 msgid "Lineup & Schedule"
 msgstr "Đội hình & Lịch trình"
@@ -13472,7 +13593,7 @@ msgstr "Đã đóng tin đăng. Người bán đã được thông báo qua emai
 msgid "Listing withdrawn. Your ticket works again."
 msgstr "Đã gỡ tin đăng. Vé của bạn dùng lại được."
 
-#: src/components/layouts/Event/index.tsx:263
+#: src/components/layouts/Event/index.tsx:264
 #: src/components/layouts/OrganizerLayout/index.tsx:300
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:122
 #: src/components/routes/event/Lineup/EventStatusBadge.tsx:8
@@ -13638,6 +13759,10 @@ msgstr "Mất quyền truy cập?"
 #: src/components/routes/settings/Security/index.tsx:200
 msgid "Lost your phone or switching apps? Turn it off, then on again to connect a new authenticator."
 msgstr "Mất điện thoại hoặc đổi ứng dụng? Hãy tắt rồi bật lại để kết nối ứng dụng xác thực mới."
+
+#: src/components/modals/CreateProductModal/index.tsx:101
+msgid "Lots of tickets to add?"
+msgstr "Có nhiều vé cần thêm?"
 
 #: src/ee/seating/components/routes/organizer/SeatMaps/index.tsx:66
 msgid "Main auditorium"
@@ -13881,7 +14006,7 @@ msgstr "Người nhận tối đa / tin nhắn"
 msgid "Maximum {cap} per order"
 msgstr "Tối đa {cap} mỗi đơn hàng"
 
-#: src/components/forms/ProductForm/index.tsx:539
+#: src/components/forms/ProductForm/index.tsx:540
 msgid "Maximum Per Order"
 msgstr "Tối đa mỗi đơn hàng"
 
@@ -14012,7 +14137,7 @@ msgid "Message Sent"
 msgstr "Tin nhắn được gửi"
 
 #: src/components/layouts/Admin/index.tsx:30
-#: src/components/layouts/Event/index.tsx:154
+#: src/components/layouts/Event/index.tsx:155
 #: src/components/routes/event/messages.tsx:235
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:146
 msgid "Messages"
@@ -14052,11 +14177,11 @@ msgstr "Khu đứng tầng lửng"
 msgid "Min {min} per order"
 msgstr "Tối thiểu {min} mỗi đơn"
 
-#: src/components/forms/ProductForm/index.tsx:537
+#: src/components/forms/ProductForm/index.tsx:538
 msgid "Minimum Per Order"
 msgstr "Tối thiểu cho mỗi đơn hàng"
 
-#: src/components/forms/ProductForm/index.tsx:324
+#: src/components/forms/ProductForm/index.tsx:325
 msgid "Minimum Price"
 msgstr "Giá tối thiểu"
 
@@ -14368,7 +14493,7 @@ msgstr "Vé Của Tôi"
 #: src/components/forms/CheckInListForm/index.tsx:100
 #: src/components/forms/ProductCategoryForm/index.tsx:15
 #: src/components/forms/ProductCategoryForm/index.tsx:16
-#: src/components/forms/ProductForm/index.tsx:208
+#: src/components/forms/ProductForm/index.tsx:209
 #: src/components/forms/TaxAndFeeForm/index.tsx:62
 #: src/components/modals/DuplicateEventModal/index.tsx:223
 #: src/components/routes/admin/Configurations/index.tsx:224
@@ -14378,7 +14503,7 @@ msgstr "Vé Của Tôi"
 #: src/components/routes/organizer/People/index.tsx:119
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:368
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:226
-#: src/components/routes/settings/Profile/index.tsx:195
+#: src/components/routes/settings/Profile/index.tsx:199
 #: src/ee/box-office/components/forms/BoxOfficeForm/index.tsx:91
 #: src/ee/crm/components/routes/AudienceAutomations/AutomationModal.tsx:156
 #: src/ee/crm/components/routes/AudienceCampaign/index.tsx:571
@@ -14476,7 +14601,7 @@ msgstr "chưa bao giờ"
 #: src/components/common/PromoCodeTable/index.tsx:119
 #: src/components/common/WebhookTable/index.tsx:160
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:22
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:93
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:108
 #: src/components/routes/settings/Team/MemberRow.tsx:166
 msgid "Never"
 msgstr "Không bao giờ"
@@ -14533,7 +14658,7 @@ msgstr "Liên hệ mới được thêm ở trạng thái bị chặn"
 msgid "New email campaign"
 msgstr "Chiến dịch email mới"
 
-#: src/components/modals/CreateEventModal/index.tsx:281
+#: src/components/modals/CreateEventModal/index.tsx:282
 msgid "New event"
 msgstr "Sự kiện mới"
 
@@ -14572,7 +14697,7 @@ msgstr "Nhãn mới"
 msgid "New location"
 msgstr "Địa điểm mới"
 
-#: src/components/routes/settings/Profile/index.tsx:263
+#: src/components/routes/settings/Profile/index.tsx:281
 msgid "New order emails"
 msgstr "Email đơn hàng mới"
 
@@ -14584,8 +14709,8 @@ msgstr "Đơn hàng mới tự động được thêm vào khán giả của b�
 msgid "New orders won't overwrite a name you set here."
 msgstr "Đơn hàng mới sẽ không ghi đè tên bạn đặt ở đây."
 
-#: src/components/modals/CreateEventModal/index.tsx:254
-#: src/components/modals/CreateEventModal/index.tsx:274
+#: src/components/modals/CreateEventModal/index.tsx:255
+#: src/components/modals/CreateEventModal/index.tsx:275
 msgid "New organizer"
 msgstr "Nhà tổ chức mới"
 
@@ -14716,7 +14841,7 @@ msgstr "Lần gửi tiếp theo: {at}, sau khi {title} ngày {date} kết thúc.
 msgid "Next send: {at}, before {title} on {date}."
 msgstr "Lần gửi tiếp theo: {at}, trước {title} ngày {date}."
 
-#: src/components/modals/CreateEventModal/index.tsx:475
+#: src/components/modals/CreateEventModal/index.tsx:483
 msgid "Next, you'll add tickets and set up your event page."
 msgstr "Tiếp theo, bạn sẽ thêm vé và thiết lập trang sự kiện."
 
@@ -14736,6 +14861,10 @@ msgstr "Tiếp theo: thanh toán"
 #: src/components/routes/product-widget/Payment/index.tsx:121
 msgid "Next: review your order"
 msgstr "Tiếp theo: xem lại đơn hàng"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:45
+msgid "Nice problem to have. Turn on the waitlist so people can queue for a spot instead of leaving empty-handed."
+msgstr "Một vấn đề dễ chịu. Bật danh sách chờ để mọi người có thể xếp hàng chờ chỗ thay vì ra về tay không."
 
 #: src/constants/eventCategories.ts:4
 msgid "Nightlife"
@@ -14913,7 +15042,7 @@ msgstr "Không có đơn hàng hoàn tất trong khoảng thời gian này"
 msgid "No configurations found"
 msgstr "Không tìm thấy cấu hình"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:61
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:76
 msgid "No connected apps"
 msgstr "Không có ứng dụng nào được kết nối"
 
@@ -15102,11 +15231,11 @@ msgstr "Không có sự kiện đang diễn ra bắt đầu trong 7 ngày tới"
 msgid "No logs found"
 msgstr "Không tìm thấy nhật ký"
 
-#: src/ee/crm/utilites/labels.ts:233
+#: src/ee/crm/utilites/labels.ts:235
 msgid "No longer opted in to marketing emails"
 msgstr "Không còn đồng ý nhận email tiếp thị"
 
-#: src/ee/crm/utilites/labels.ts:233
+#: src/ee/crm/utilites/labels.ts:235
 msgid "No longer opted in to text messages, or their number changed"
 msgstr "Không còn đồng ý nhận tin nhắn, hoặc số của họ đã thay đổi"
 
@@ -15286,7 +15415,7 @@ msgstr "Không dùng máy đọc (chỉ tiền mặt)"
 msgid "No reader is online. Check the reader's power and Wi-Fi, then reload this page."
 msgstr "Không có máy đọc nào trực tuyến. Kiểm tra nguồn và Wi-Fi của máy rồi tải lại trang."
 
-#: src/ee/crm/utilites/labels.ts:265
+#: src/ee/crm/utilites/labels.ts:267
 msgid "No reason was recorded"
 msgstr "Không có lý do nào được ghi nhận"
 
@@ -15562,7 +15691,7 @@ msgstr "Chưa có ai trong nhóm của bạn dùng miền đã xác minh. Nhữn
 msgid "Nobody selected has the {tag} tag"
 msgstr "Không ai được chọn có thẻ {tag}"
 
-#: src/ee/crm/utilites/labels.ts:201
+#: src/ee/crm/utilites/labels.ts:203
 msgid "Nobody this automation was meant for had opted in to marketing emails, so nothing was sent."
 msgstr "Không ai trong số những người mà tự động hóa này nhắm đến đã đồng ý nhận email tiếp thị, nên không có gì được gửi."
 
@@ -15575,7 +15704,7 @@ msgstr "Chưa có ai"
 msgid "Nobody yet. Search your saved profiles or type a new name above."
 msgstr "Chưa có ai. Tìm trong hồ sơ đã lưu hoặc nhập tên mới ở trên."
 
-#: src/ee/crm/utilites/labels.ts:218
+#: src/ee/crm/utilites/labels.ts:220
 msgid "Nobody you chose could receive this campaign at its scheduled time, so it's back in your drafts. Choose who to send it to and try again."
 msgstr "Không ai bạn đã chọn có thể nhận chiến dịch này vào thời điểm đã lên lịch, nên chiến dịch đã quay về bản nháp. Hãy chọn người nhận rồi thử lại."
 
@@ -15957,7 +16086,7 @@ msgstr "Ngày"
 msgid "Occurrence Cancelled"
 msgstr "Đã hủy ngày"
 
-#: src/components/layouts/Event/index.tsx:131
+#: src/components/layouts/Event/index.tsx:132
 #: src/components/routes/event/OccurrencesTab/index.tsx:498
 msgid "Occurrence Schedule"
 msgstr "Lịch các ngày"
@@ -16001,6 +16130,10 @@ msgstr "Tắt"
 #: src/components/modals/OfferWaitlistModal/index.tsx:229
 msgid "Offer"
 msgstr "Cung cấp"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:127
+msgid "Offer merch, parking or drink tokens as add-ons, right in checkout."
+msgstr "Bán đồ lưu niệm, vé gửi xe hoặc phiếu đồ uống dưới dạng sản phẩm bổ sung ngay khi thanh toán."
 
 #: src/components/common/WaitlistTable/index.tsx:80
 msgid "Offer Spot"
@@ -16113,7 +16246,7 @@ msgstr "vào {position} {day}"
 msgid "On the day"
 msgstr "Trong ngày diễn ra"
 
-#: src/components/forms/ProductForm/index.tsx:452
+#: src/components/forms/ProductForm/index.tsx:453
 msgid "On the event page"
 msgstr "Trên trang sự kiện"
 
@@ -16145,15 +16278,15 @@ msgstr "Trên trang nhà tổ chức của bạn"
 msgid "On your phone? Open in authenticator app"
 msgstr "Đang dùng điện thoại? Mở trong ứng dụng xác thực"
 
-#: src/ee/crm/utilites/labels.ts:324
+#: src/ee/crm/utilites/labels.ts:326
 msgid "Once a day · {audience}"
 msgstr "Mỗi ngày một lần · {audience}"
 
-#: src/ee/crm/utilites/labels.ts:285
+#: src/ee/crm/utilites/labels.ts:287
 msgid "Once a day, email regulars who haven't booked in six months. Nobody gets it more than twice a year."
 msgstr "Mỗi ngày một lần, gửi email cho khách quen chưa đặt vé trong sáu tháng. Không ai nhận quá hai lần mỗi năm."
 
-#: src/ee/crm/utilites/labels.ts:286
+#: src/ee/crm/utilites/labels.ts:288
 msgid "Once a day, welcome people who booked with you for the first time. Each person gets it once."
 msgstr "Mỗi ngày một lần, chào mừng những người lần đầu đặt vé với bạn. Mỗi người chỉ nhận một lần."
 
@@ -16187,7 +16320,7 @@ msgstr "Một cột, từ trên xuống dưới"
 
 #: src/components/common/WidgetEditor/CustomiseGroups.tsx:97
 #: src/components/common/WidgetEditor/CustomiseGroups.tsx:118
-#: src/components/modals/CreateEventModal/index.tsx:225
+#: src/components/modals/CreateEventModal/index.tsx:226
 msgid "One date"
 msgstr "Một ngày"
 
@@ -16199,12 +16332,16 @@ msgstr "Một bước cuối cùng"
 msgid "One of these addresses marked a campaign as spam, so the merged contact won't receive campaigns."
 msgstr "Một trong các địa chỉ này đã đánh dấu một chiến dịch là thư rác, vì vậy liên hệ đã gộp sẽ không nhận được chiến dịch."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:27
+msgid "One of your dates is filling up"
+msgstr "Một ngày của bạn sắp kín chỗ"
+
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:57
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:69
 msgid "One pool shared by every date."
 msgstr "Một nguồn chung cho mọi ngày."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:200
+#: src/ee/crm/components/AudienceShell/index.tsx:205
 msgid "One profile per person"
 msgstr "Mỗi người một hồ sơ"
 
@@ -16274,7 +16411,7 @@ msgstr "Chỉ còn {capacity}"
 msgid "Only {keptEmail} decides marketing consent, and it isn't subscribed, so the merged contact won't receive campaigns. Keep the other contact to keep them subscribed."
 msgstr "Chỉ {keptEmail} quyết định sự đồng ý tiếp thị và địa chỉ này chưa đăng ký, vì vậy liên hệ đã gộp sẽ không nhận được chiến dịch. Hãy giữ liên hệ còn lại để duy trì đăng ký."
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:130
+#: src/components/forms/ProductForm/ProductDrawer.tsx:134
 msgid "Only a name is required — everything else has sensible defaults"
 msgstr "Chỉ cần tên là bắt buộc — mọi thứ khác đều có giá trị mặc định hợp lý"
 
@@ -16298,7 +16435,7 @@ msgstr "Chỉ quản trị viên tài khoản mới có thể thay đổi các c
 msgid "Only admins can manage team access."
 msgstr "Chỉ quản trị viên mới có thể quản lý quyền truy cập của nhóm."
 
-#: src/components/forms/ProductForm/index.tsx:560
+#: src/components/forms/ProductForm/index.tsx:561
 msgid "Only available as an add-on"
 msgstr "Chỉ có sẵn dưới dạng bổ sung"
 
@@ -16452,6 +16589,7 @@ msgstr "Mở"
 msgid "Open and click rates are a share of delivered emails and only cover streams with tracking turned on. Hard bounces are highlighted at 2% or more."
 msgstr "Tỷ lệ mở và nhấp được tính trên số email đã gửi tới và chỉ áp dụng cho các luồng đã bật theo dõi. Thư bị trả lại vĩnh viễn được làm nổi bật khi từ 2% trở lên."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:83
 #: src/ee/crm/components/EventDashboardAudience/index.tsx:163
 msgid "Open Audience"
 msgstr "Mở Khán giả"
@@ -16471,6 +16609,10 @@ msgstr "Mở check-in"
 #: src/components/routes/event/CheckInLists/index.tsx:58
 msgid "Open Check-In"
 msgstr "Mở Check-In"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:54
+msgid "Open check-in lists"
+msgstr "Mở danh sách check-in"
 
 #: src/components/common/CheckInListList/index.tsx:167
 #: src/components/common/CheckInListTable/index.tsx:165
@@ -16534,6 +16676,10 @@ msgstr "Mở lịch biểu"
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:173
 msgid "Open your authenticator app, tap the + button and scan the code."
 msgstr "Mở ứng dụng xác thực, nhấn nút + và quét mã."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:119
+msgid "Open your tickets"
+msgstr "Xem vé"
 
 #: src/components/routes/admin/EmailDelivery/index.tsx:97
 #: src/ee/crm/components/routes/AudienceCampaign/Recipients.tsx:37
@@ -16607,7 +16753,7 @@ msgstr "Đã hủy đăng ký"
 msgid "Opted out of text messages"
 msgstr "Đã hủy đăng ký nhận tin nhắn"
 
-#: src/ee/crm/utilites/labels.ts:231
+#: src/ee/crm/utilites/labels.ts:233
 msgid "Opted out of text messages before it reached them"
 msgstr "Đã hủy đăng ký nhận tin nhắn trước khi nhận được"
 
@@ -16820,7 +16966,7 @@ msgstr "Người đặt hàng"
 msgid "Order ID"
 msgstr "Mã đơn hàng"
 
-#: src/components/forms/ProductForm/index.tsx:531
+#: src/components/forms/ProductForm/index.tsx:532
 msgid "Order limits"
 msgstr "Giới hạn đơn hàng"
 
@@ -16929,7 +17075,7 @@ msgstr "đơn hàng"
 #: src/components/common/OccurrenceAttendeesAndOrders/index.tsx:65
 #: src/components/common/WidgetEditor/WidgetStats.tsx:16
 #: src/components/layouts/Admin/index.tsx:29
-#: src/components/layouts/Event/index.tsx:145
+#: src/components/layouts/Event/index.tsx:146
 #: src/components/modals/ManageOccurrenceModal/index.tsx:183
 #: src/components/routes/admin/Attribution/index.tsx:140
 #: src/components/routes/admin/Dashboard/index.tsx:224
@@ -16998,7 +17144,7 @@ msgstr "Tên tổ chức"
 #: src/components/common/TeamAccessFields/index.tsx:96
 #: src/components/common/WidgetEditor/SectionsPicker.tsx:36
 #: src/components/layouts/EventHomepage/index.tsx:219
-#: src/components/modals/CreateEventModal/index.tsx:270
+#: src/components/modals/CreateEventModal/index.tsx:271
 #: src/components/routes/admin/SpamEvents/index.tsx:147
 #: src/components/routes/admin/SpamEvents/index.tsx:331
 #: src/components/routes/events/Dashboard/index.tsx:116
@@ -17014,7 +17160,7 @@ msgstr "Người tổ chức"
 msgid "Organizer archived successfully"
 msgstr "Ban tổ chức đã được lưu trữ thành công"
 
-#: src/components/layouts/Event/index.tsx:111
+#: src/components/layouts/Event/index.tsx:112
 #: src/components/layouts/OrganizerLayout/index.tsx:113
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:158
 msgid "Organizer Dashboard"
@@ -17152,7 +17298,7 @@ msgstr "Đã xóa tùy chỉnh"
 msgid "Override the global default for this account."
 msgstr "Ghi đè mặc định chung cho tài khoản này."
 
-#: src/components/layouts/Event/index.tsx:117
+#: src/components/layouts/Event/index.tsx:118
 #: src/components/layouts/OrganizerLayout/index.tsx:131
 msgid "Overview"
 msgstr "Tổng quan"
@@ -17204,7 +17350,7 @@ msgstr "Số trang: {pageCount}"
 msgid "paid"
 msgstr "đã trả tiền"
 
-#: src/components/forms/ProductForm/index.tsx:300
+#: src/components/forms/ProductForm/index.tsx:301
 #: src/components/routes/organizer/OrganizerDashboard/index.tsx:439
 msgid "Paid"
 msgstr "Đã thanh toán"
@@ -17575,7 +17721,7 @@ msgstr "Lời mời đang chờ"
 msgid "Pending review"
 msgstr "Đang chờ xem xét"
 
-#: src/components/layouts/Event/index.tsx:259
+#: src/components/layouts/Event/index.tsx:260
 #: src/components/routes/admin/Messages/index.tsx:270
 #: src/utilites/eventSummary.ts:28
 msgid "Pending Review"
@@ -17904,6 +18050,10 @@ msgstr "Gói"
 msgid "Planning an event?"
 msgstr "Đang lên kế hoạch cho một sự kiện?"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:71
+msgid "Plans change. Tickets can too."
+msgstr "Kế hoạch thay đổi. Vé cũng vậy."
+
 #: src/ee/licensing/components/routes/admin/Licence/index.tsx:50
 msgid "Platform"
 msgstr "Nền tảng"
@@ -17921,7 +18071,7 @@ msgstr "Phí nền tảng"
 msgid "Platform fee of {0} deducted from your payout"
 msgstr "Phí nền tảng {0} được khấu trừ từ khoản thanh toán của bạn"
 
-#: src/components/routes/organizer/Reports/index.tsx:53
+#: src/components/routes/organizer/Reports/index.tsx:72
 msgid "Platform fees"
 msgstr "Phí nền tảng"
 
@@ -17953,7 +18103,7 @@ msgstr "Vui lòng kiểm tra email và mật khẩu của bạn và thử lại"
 msgid "Please check your email is valid"
 msgstr "Vui lòng kiểm tra email của bạn là hợp lệ"
 
-#: src/components/routes/settings/Profile/index.tsx:149
+#: src/components/routes/settings/Profile/index.tsx:153
 msgid "Please check your email to confirm your email address"
 msgstr "Vui lòng kiểm tra email của bạn để xác nhận địa chỉ email của bạn"
 
@@ -18152,8 +18302,8 @@ msgstr "Xem trước thanh toán cho"
 msgid "Preview as"
 msgstr "Xem trước với tư cách"
 
-#: src/components/layouts/Event/index.tsx:322
-#: src/components/layouts/Event/index.tsx:326
+#: src/components/layouts/Event/index.tsx:323
+#: src/components/layouts/Event/index.tsx:327
 msgid "Preview Event page"
 msgstr "Xem trước trang sự kiện"
 
@@ -18191,7 +18341,7 @@ msgstr "Ảnh trước"
 
 #: src/components/common/AttendeeTicket/index.tsx:156
 #: src/components/common/ProductsTable/index.tsx:93
-#: src/components/forms/ProductForm/index.tsx:324
+#: src/components/forms/ProductForm/index.tsx:325
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:173
 msgid "Price"
 msgstr "Giá"
@@ -18232,11 +18382,11 @@ msgstr "Giá ngày này"
 msgid "Price Tier"
 msgstr "Bậc giá"
 
-#: src/components/forms/ProductForm/index.tsx:357
+#: src/components/forms/ProductForm/index.tsx:358
 msgid "Price Tiers"
 msgstr "Cấp giá"
 
-#: src/components/forms/ProductForm/index.tsx:292
+#: src/components/forms/ProductForm/index.tsx:293
 msgid "Pricing"
 msgstr "Định giá"
 
@@ -18321,7 +18471,7 @@ msgstr "Đang xử lý đơn hàng"
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:442
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:580
 #: src/components/common/WaitlistTable/index.tsx:167
-#: src/components/forms/ProductForm/index.tsx:239
+#: src/components/forms/ProductForm/index.tsx:240
 #: src/components/modals/ManageAttendeeModal/index.tsx:254
 #: src/components/modals/OfferWaitlistModal/index.tsx:169
 #: src/components/routes/event/orders.tsx:68
@@ -18333,7 +18483,7 @@ msgstr "Sản phẩm"
 msgid "Product answers"
 msgstr "Câu trả lời sản phẩm"
 
-#: src/components/forms/ProductForm/index.tsx:278
+#: src/components/forms/ProductForm/index.tsx:279
 msgid "Product Category"
 msgstr "Danh mục sản phẩm"
 
@@ -18353,7 +18503,7 @@ msgstr "Xóa sản phẩm"
 msgid "Product deleted successfully"
 msgstr "Sản phẩm đã xóa thành công"
 
-#: src/components/forms/ProductForm/index.tsx:309
+#: src/components/forms/ProductForm/index.tsx:310
 msgid "Product Price Type"
 msgstr "Loại giá sản phẩm"
 
@@ -18377,8 +18527,8 @@ msgstr "Đã lưu cài đặt sản phẩm thành công"
 msgid "Product Tier"
 msgstr "Cấp sản phẩm"
 
-#: src/components/forms/ProductForm/index.tsx:224
-#: src/components/forms/ProductForm/index.tsx:267
+#: src/components/forms/ProductForm/index.tsx:225
+#: src/components/forms/ProductForm/index.tsx:268
 msgid "Product Type"
 msgstr "Loại sản phẩm"
 
@@ -18386,7 +18536,7 @@ msgstr "Loại sản phẩm"
 msgid "Product Updated"
 msgstr "Cập nhật sản phẩm"
 
-#: src/components/routes/settings/Profile/index.tsx:251
+#: src/components/routes/settings/Profile/index.tsx:255
 msgid "Product updates"
 msgstr "Cập nhật sản phẩm"
 
@@ -18424,7 +18574,7 @@ msgstr "Chuyên nghiệp"
 
 #: src/components/layouts/SettingsLayout/index.tsx:62
 #: src/components/routes/event/Lineup/ProfileDrawer.tsx:271
-#: src/components/routes/settings/Profile/index.tsx:170
+#: src/components/routes/settings/Profile/index.tsx:174
 msgid "Profile"
 msgstr "Hồ sơ"
 
@@ -18436,7 +18586,7 @@ msgstr "Đã tạo hồ sơ. Bạn có thể thêm ảnh ngay."
 msgid "Profile deleted"
 msgstr "Đã xóa hồ sơ"
 
-#: src/components/routes/settings/Profile/index.tsx:95
+#: src/components/routes/settings/Profile/index.tsx:99
 msgid "Profile updated successfully"
 msgstr "Hồ sơ cập nhật thành công"
 
@@ -18449,7 +18599,7 @@ msgid "Profiles belong to the organizer. You need access to the organizer to edi
 msgstr "Hồ sơ thuộc về ban tổ chức. Bạn cần quyền truy cập ban tổ chức để chỉnh sửa."
 
 #: src/components/common/CheckIn/CheckInInfoModal.tsx:47
-#: src/ee/crm/components/AudienceShell/index.tsx:162
+#: src/ee/crm/components/AudienceShell/index.tsx:167
 #: src/ee/crm/components/ImportProgress/index.tsx:45
 msgid "Progress"
 msgstr "Tiến độ"
@@ -18475,7 +18625,7 @@ msgstr "Mã khuyến mãi {0}"
 msgid "Promo code only"
 msgstr "Chỉ với mã khuyến mãi"
 
-#: src/components/forms/ProductForm/index.tsx:620
+#: src/components/forms/ProductForm/index.tsx:621
 msgid "Promo Code page"
 msgstr "Trang mã khuyến mãi"
 
@@ -18489,7 +18639,7 @@ msgstr "Cần mã khuyến mãi"
 msgid "Promo codes"
 msgstr "Mã khuyến mãi"
 
-#: src/components/layouts/Event/index.tsx:146
+#: src/components/layouts/Event/index.tsx:147
 #: src/components/routes/event/promo-codes.tsx:34
 msgid "Promo Codes"
 msgstr "Mã khuyến mãi"
@@ -18517,6 +18667,10 @@ msgstr "Cung cấp ít nhất một trường địa chỉ (địa điểm, đư
 #: src/components/routes/organizer/Settings/Sections/PayoutsSettings/index.tsx:440
 msgid "Provide the following before Stripe's next review to keep payouts flowing."
 msgstr "Hãy cung cấp những mục sau trước lần rà soát tiếp theo của Stripe để việc chi trả không bị gián đoạn."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:106
+msgid "Psst. Secret tickets."
+msgstr "Suỵt. Vé bí mật."
 
 #: src/components/forms/ProductForm/ledgerSummaries.ts:184
 msgid "Public"
@@ -18663,6 +18817,10 @@ msgstr "Câu hỏi"
 msgid "Questions & Answers"
 msgstr "Câu hỏi"
 
+#: src/components/common/ReportWorkspace/index.tsx:110
+msgid "Questions about your numbers?"
+msgstr "Có câu hỏi về số liệu của bạn?"
+
 #: src/utilites/homepageSections.ts:58
 msgid "Questions and answers people can expand."
 msgstr "Câu hỏi và câu trả lời có thể mở rộng."
@@ -18711,11 +18869,11 @@ msgstr "Các mức thuế phí bạn có thể thêm vào sản phẩm. Chúng �
 msgid "Re-offer Spot"
 msgstr "Cung cấp lại suất"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:214
+#: src/ee/crm/components/AudienceShell/index.tsx:219
 msgid "Reach the right people"
 msgstr "Tiếp cận đúng người"
 
-#: src/ee/crm/utilites/labels.ts:335
+#: src/ee/crm/utilites/labels.ts:337
 msgid "Reaches contacts from a recent import"
 msgstr "Tiếp cận liên hệ từ một lần nhập gần đây"
 
@@ -18763,7 +18921,7 @@ msgstr "Được đọc to cho người không thể nhìn thấy hình ảnh v�
 
 #: src/components/routes/oauth/Connect/index.tsx:123
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:52
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:73
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:250
 msgid "Read and write"
 msgstr "Đọc và ghi"
@@ -18778,7 +18936,7 @@ msgid "Read only"
 msgstr "Chỉ đọc"
 
 #: src/components/routes/settings/ApiKeys/ApiKeyRow.tsx:52
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:73
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:88
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:261
 msgid "Read-only"
 msgstr "Chỉ đọc"
@@ -18854,7 +19012,7 @@ msgstr "Lý do"
 
 #: src/components/routes/auth/AcceptInvitation/index.tsx:282
 #: src/components/routes/auth/Register/index.tsx:183
-#: src/components/routes/settings/Profile/index.tsx:252
+#: src/components/routes/settings/Profile/index.tsx:256
 #: src/components/routes/sso/Callback/CompleteSignup.tsx:197
 msgid "Receive product updates from {0}."
 msgstr "Nhận cập nhật sản phẩm từ {0}."
@@ -18921,7 +19079,7 @@ msgstr "Được đề xuất"
 msgid "Record Refund"
 msgstr "Ghi nhận hoàn tiền"
 
-#: src/ee/crm/utilites/labels.ts:273
+#: src/ee/crm/utilites/labels.ts:275
 msgid "Recover abandoned checkouts"
 msgstr "Kéo lại các lượt thanh toán bỏ dở"
 
@@ -19014,7 +19172,7 @@ msgstr "Làm mới khán giả của bạn từ tất cả đơn hàng và lư�
 msgid "Refreshing your audience in the background"
 msgstr "Đang làm mới khán giả của bạn trong nền"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:133
+#: src/ee/crm/components/AudienceShell/index.tsx:138
 msgid "Refreshing… {refreshPercent}%"
 msgstr "Đang làm mới… {refreshPercent}%"
 
@@ -19122,7 +19280,7 @@ msgstr "Hãy đăng ký tên người gửi với ComReg, nếu không tin nhắ
 msgid "Register your sender name with the ACMA (needs an ABN), or texts show as \"Unverified\". Texts end with an opt-out link."
 msgstr "Hãy đăng ký tên người gửi với ACMA (cần ABN), nếu không tin nhắn sẽ hiện là \"Unverified\". Tin nhắn kết thúc bằng liên kết hủy đăng ký."
 
-#: src/components/layouts/Event/index.tsx:140
+#: src/components/layouts/Event/index.tsx:141
 #: src/components/routes/event/Questions/QuestionsBuilder.tsx:194
 msgid "Registration Questions"
 msgstr "Câu hỏi đăng ký"
@@ -19147,7 +19305,7 @@ msgstr "Mở bán lại {0} ghế"
 msgid "Release {0} seats on {dateCount} dates"
 msgstr "Mở bán lại {0} ghế trong {dateCount} ngày"
 
-#: src/components/forms/ProductForm/index.tsx:391
+#: src/components/forms/ProductForm/index.tsx:392
 msgid "Release tiers in order"
 msgstr "Mở bán các bậc theo thứ tự"
 
@@ -19157,7 +19315,7 @@ msgstr "Mở bán các bậc theo thứ tự"
 msgid "Remaining"
 msgstr "Còn lại"
 
-#: src/ee/crm/utilites/labels.ts:272
+#: src/ee/crm/utilites/labels.ts:274
 msgid "Remind people before an event"
 msgstr "Nhắc mọi người trước sự kiện"
 
@@ -19224,7 +19382,7 @@ msgstr "Xóa tất cả"
 msgid "Remove card reader"
 msgstr "Xóa máy đọc thẻ"
 
-#: src/components/modals/CreateEventModal/index.tsx:365
+#: src/components/modals/CreateEventModal/index.tsx:366
 msgid "Remove description"
 msgstr "Xóa mô tả"
 
@@ -19401,7 +19559,7 @@ msgstr "Sắp xếp lại {label}"
 msgid "Reorder option {position}"
 msgstr "Sắp xếp lại lựa chọn {position}"
 
-#: src/components/modals/CreateEventModal/index.tsx:419
+#: src/components/modals/CreateEventModal/index.tsx:420
 msgid "Repeat"
 msgstr "Lặp lại"
 
@@ -19409,7 +19567,7 @@ msgstr "Lặp lại"
 msgid "Repeat buyers"
 msgstr "Người mua lặp lại"
 
-#: src/ee/crm/components/AudienceShell/index.tsx:208
+#: src/ee/crm/components/AudienceShell/index.tsx:213
 msgid "Repeat rate, regulars who have drifted away, and who never turns up."
 msgstr "Tỷ lệ quay lại, khách quen đang dần rời xa và những ai không bao giờ đến."
 
@@ -19417,7 +19575,7 @@ msgstr "Tỷ lệ quay lại, khách quen đang dần rời xa và những ai kh
 msgid "Repeated"
 msgstr "Lặp lại"
 
-#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:227
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:905
 msgid "Repeats"
 msgstr "Lặp lại"
@@ -19460,11 +19618,12 @@ msgstr "Đã báo cáo một email của bạn là thư rác. Các chiến dịc
 msgid "Reporting period: {currentLabel}"
 msgstr "Kỳ báo cáo: {currentLabel}"
 
-#: src/components/common/ReportWorkspace/index.tsx:73
-#: src/components/common/ReportWorkspace/index.tsx:79
-#: src/components/layouts/Event/index.tsx:121
+#: src/components/common/ReportWorkspace/index.tsx:74
+#: src/components/common/ReportWorkspace/index.tsx:80
+#: src/components/layouts/Event/index.tsx:122
 #: src/components/layouts/OrganizerLayout/index.tsx:119
 #: src/components/routes/event/Reports/index.tsx:25
+#: src/components/routes/organizer/Reports/index.tsx:33
 msgid "Reports"
 msgstr "Báo cáo"
 
@@ -19580,13 +19739,13 @@ msgstr "Gửi lại xác nhận"
 msgid "Resend Confirmation Email"
 msgstr "Gửi lại email xác nhận"
 
-#: src/components/layouts/Event/index.tsx:342
+#: src/components/layouts/Event/index.tsx:343
 #: src/components/modals/PublishEventModal/index.tsx:94
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:169
 msgid "Resend email"
 msgstr "Gửi lại email"
 
-#: src/components/routes/settings/Profile/index.tsx:162
+#: src/components/routes/settings/Profile/index.tsx:166
 msgid "Resend email confirmation"
 msgstr "Gửi lại xác nhận email"
 
@@ -19826,7 +19985,7 @@ msgstr "Dùng lại kết nối Stripe từ một nhà tổ chức khác trong t
 #: src/components/common/StatsCharts/index.tsx:70
 #: src/components/common/WidgetEditor/WidgetStats.tsx:18
 #: src/components/routes/admin/Attribution/index.tsx:134
-#: src/components/routes/organizer/Reports/index.tsx:24
+#: src/components/routes/organizer/Reports/index.tsx:43
 #: src/ee/crm/components/routes/AudienceCampaigns/index.tsx:193
 msgid "Revenue"
 msgstr "Doanh thu"
@@ -19928,6 +20087,10 @@ msgstr "Hình tròn"
 msgid "Round tables for dinners."
 msgstr "Bàn tròn cho bữa tối."
 
+#: src/ee/crm/utilites/labels.ts:339
+msgid "Routine check"
+msgstr "Kiểm tra định kỳ"
+
 #: src/ee/seating/components/SeatMapDesigner/Inspector.tsx:285
 msgid "Row label"
 msgstr "Nhãn hàng"
@@ -19990,7 +20153,7 @@ msgstr "Giao dịch"
 msgid "Sale complete"
 msgstr "Giao dịch hoàn tất"
 
-#: src/components/forms/ProductForm/index.tsx:438
+#: src/components/forms/ProductForm/index.tsx:439
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:196
 msgid "Sale End Date"
 msgstr "Ngày bán kết thúc"
@@ -20016,11 +20179,11 @@ msgstr "Giao dịch đã hết hạn"
 msgid "Sale Period"
 msgstr "Thời gian giảm giá"
 
-#: src/components/forms/ProductForm/index.tsx:429
+#: src/components/forms/ProductForm/index.tsx:430
 msgid "Sale period dates apply across all dates in your schedule. To adjust prices, per-date quantities or availability for individual dates, use the overrides on the <0>Occurrence Schedule page</0>."
 msgstr "Ngày của thời gian bán áp dụng cho tất cả các ngày trong lịch của bạn. Để điều chỉnh giá, số lượng theo ngày hoặc tình trạng sẵn có cho từng ngày, hãy dùng ghi đè trên <0>trang Lịch trình ngày</0>."
 
-#: src/components/forms/ProductForm/index.tsx:436
+#: src/components/forms/ProductForm/index.tsx:437
 #: src/components/forms/ProductForm/ProductPriceTierForm.tsx:192
 msgid "Sale Start Date"
 msgstr "Ngày bắt đầu bán hàng"
@@ -20029,7 +20192,7 @@ msgstr "Ngày bắt đầu bán hàng"
 msgid "Sale starts {0}"
 msgstr "Đợt giảm giá bắt đầu {0}"
 
-#: src/components/forms/ProductForm/index.tsx:422
+#: src/components/forms/ProductForm/index.tsx:423
 msgid "Sale window"
 msgstr "Khoảng thời gian bán"
 
@@ -20107,11 +20270,11 @@ msgstr "Doanh số, lượng tham dự và check-in cho từng ngày diễn ra c
 msgid "Sales, availability and check-in switch to the date you pick."
 msgstr "Bán vé, số lượng còn và check-in sẽ chuyển sang ngày bạn chọn."
 
-#: src/components/routes/organizer/Reports/index.tsx:32
+#: src/components/routes/organizer/Reports/index.tsx:51
 msgid "Sales, orders and page views for every event, across all time."
 msgstr "Doanh số, đơn hàng và lượt xem trang của mọi sự kiện, từ trước đến nay."
 
-#: src/components/routes/organizer/Reports/index.tsx:25
+#: src/components/routes/organizer/Reports/index.tsx:44
 msgid "Sales, refunds, tax and fees from completed orders across all your events, day by day. Days are counted in UTC."
 msgstr "Doanh số, hoàn tiền, thuế và phí từ các đơn hàng đã hoàn tất trên tất cả sự kiện của bạn, theo từng ngày. Ngày được tính theo UTC."
 
@@ -20353,7 +20516,7 @@ msgstr "Khi lưu một tùy chỉnh, hệ thống sẽ tạo cấu hình riêng 
 msgid "Saving changes this Messaging Service at Twilio"
 msgstr "Việc lưu sẽ thay đổi Messaging Service này tại Twilio"
 
-#: src/ee/crm/utilites/labels.ts:271
+#: src/ee/crm/utilites/labels.ts:273
 msgid "Say thanks after an event"
 msgstr "Gửi lời cảm ơn sau sự kiện"
 
@@ -20403,6 +20566,10 @@ msgstr "Lên lịch \"{campaignTitle}\""
 msgid "Schedule ({slotRowCount})"
 msgstr "Lịch trình ({slotRowCount})"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:64
+msgid "Schedule a reminder"
+msgstr "Lên lịch nhắc nhở"
+
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:112
 msgid "Schedule added"
 msgstr "Đã thêm lịch"
@@ -20437,7 +20604,7 @@ msgstr "Lên lịch tin nhắn"
 msgid "Schedule preview"
 msgstr "Xem trước lịch trình"
 
-#: src/components/modals/CreateEventModal/index.tsx:226
+#: src/components/modals/CreateEventModal/index.tsx:227
 msgid "Schedule set up next"
 msgstr "Thiết lập lịch ở bước tiếp theo"
 
@@ -20642,7 +20809,7 @@ msgstr "Tìm nhà tổ chức"
 msgid "Search organizers and events"
 msgstr "Tìm nhà tổ chức và sự kiện"
 
-#: src/components/routes/event/products.tsx:74
+#: src/components/routes/event/products.tsx:79
 msgid "Search products"
 msgstr "Tìm kiếm sản phẩm"
 
@@ -20772,7 +20939,7 @@ msgstr "Bán ghế và ghế đang giữ lại"
 msgid "Seat spacing"
 msgstr "Khoảng cách ghế"
 
-#: src/components/layouts/Event/index.tsx:139
+#: src/components/layouts/Event/index.tsx:140
 #: src/components/routes/event/Reports/index.tsx:62
 #: src/ee/seating/components/routes/event/Seating/AttachSeatMap.tsx:40
 #: src/ee/seating/components/routes/event/Seating/index.tsx:62
@@ -20885,7 +21052,7 @@ msgstr "Xem Stripe còn cần gì"
 msgid "See whether campaigns can reach these addresses, including people you deleted. Paste up to 50, one per line or separated by commas."
 msgstr "Xem chiến dịch có thể gửi đến các địa chỉ này không, kể cả những người bạn đã xóa. Dán tối đa 50 địa chỉ, mỗi dòng một địa chỉ hoặc cách nhau bằng dấu phẩy."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:170
+#: src/ee/crm/components/AudienceShell/index.tsx:175
 msgid "See who your audience really is"
 msgstr "Xem khán giả của bạn thực sự là ai"
 
@@ -20982,7 +21149,7 @@ msgstr "Chọn nhóm người tham dự"
 msgid "Select camera"
 msgstr "Chọn máy ảnh"
 
-#: src/components/forms/ProductForm/index.tsx:281
+#: src/components/forms/ProductForm/index.tsx:282
 msgid "Select category..."
 msgstr "Chọn danh mục..."
 
@@ -21019,7 +21186,7 @@ msgstr "Chọn bậc sản phẩm"
 msgid "Select products"
 msgstr "Chọn sản phẩm"
 
-#: src/components/forms/ProductForm/index.tsx:567
+#: src/components/forms/ProductForm/index.tsx:568
 msgid "Select products..."
 msgstr "Chọn sản phẩm..."
 
@@ -21050,7 +21217,7 @@ msgstr "Chọn người tham dự nào sẽ nhận tin nhắn này"
 msgid "Select which events will trigger this webhook"
 msgstr "Chọn những sự kiện nào sẽ kích hoạt webhook này"
 
-#: src/components/forms/ProductForm/index.tsx:497
+#: src/components/forms/ProductForm/index.tsx:498
 msgid "Select..."
 msgstr "Chọn ..."
 
@@ -21099,6 +21266,10 @@ msgstr "Bán tại cửa"
 msgid "Sell cash only"
 msgstr "Chỉ bán tiền mặt"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:126
+msgid "Sell more than the ticket"
+msgstr "Bán nhiều hơn tấm vé"
+
 #: src/components/layouts/AuthLayout/AuthShell.tsx:55
 #: src/components/routes/auth/Register/index.tsx:103
 msgid "Sell out your event."
@@ -21113,6 +21284,10 @@ msgstr "Bán vé này"
 #: src/ee/box-office/components/routes/event/BoxOffices/index.tsx:48
 msgid "Sell tickets at the door with cash, comps, or a card reader."
 msgstr "Bán vé tại cửa bằng tiền mặt, vé mời hoặc máy đọc thẻ."
+
+#: src/components/common/FeatureTip/featureTipContent.ts:90
+msgid "Sell tickets on your own website"
+msgstr "Bán vé trên trang web của riêng bạn"
 
 #: src/components/common/WidgetEditor/index.tsx:232
 msgid "Sell tickets on your own website. Pick a widget, then paste its code into your site."
@@ -21138,7 +21313,7 @@ msgstr "Bán với tên"
 msgid "Selling as {signedInName}"
 msgstr "Bán với tên {signedInName}"
 
-#: src/components/forms/ProductForm/index.tsx:601
+#: src/components/forms/ProductForm/index.tsx:602
 msgid "Selling fast 🔥"
 msgstr "Bán chạy 🔥"
 
@@ -21512,6 +21687,10 @@ msgstr "Đặt thành không giới hạn (bỏ giới hạn)"
 msgid "Set up"
 msgstr "Thiết lập"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:108
+msgid "Set up a hidden ticket"
+msgstr "Thiết lập vé ẩn"
+
 #: src/components/routes/event/OccurrencesTab/index.tsx:608
 msgid "Set up a recurring schedule to automatically create dates, or add them one at a time."
 msgstr "Thiết lập lịch định kỳ để tự động tạo các ngày, hoặc thêm từng ngày một."
@@ -21546,6 +21725,10 @@ msgstr "Thiết lập tin nhắn"
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:99
 msgid "Set up the tickets you'll sell and their prices"
 msgstr "Thiết lập các loại vé bạn sẽ bán và giá của chúng"
+
+#: src/components/common/FeatureTip/featureTipContent.ts:73
+msgid "Set up transfers"
+msgstr "Thiết lập chuyển nhượng"
 
 #: src/components/routes/settings/Security/EnableTwoFactorModal.tsx:15
 msgid "Set up two-factor authentication"
@@ -21585,7 +21768,7 @@ msgstr "Cài đặt"
 msgid "Settings section"
 msgstr "Mục cài đặt"
 
-#: src/components/layouts/Event/index.tsx:128
+#: src/components/layouts/Event/index.tsx:129
 msgid "Setup & Design"
 msgstr "Thiết lập & thiết kế"
 
@@ -21630,13 +21813,17 @@ msgstr "Chia sẻ"
 msgid "Share \"{name}\""
 msgstr "Chia sẻ \"{name}\""
 
+#: src/components/common/FeatureTip/featureTipContent.ts:53
+msgid "Share a check-in list with your door team. They scan tickets with their phone camera, no account needed."
+msgstr "Chia sẻ danh sách check-in với đội soát vé. Họ quét vé bằng camera điện thoại, không cần tài khoản."
+
 #: src/components/common/AffiliateTable/index.tsx:161
 #: src/components/common/AffiliateTable/index.tsx:227
 msgid "Share Affiliate Link"
 msgstr "Chia sẻ liên kết đối tác"
 
-#: src/components/layouts/Event/index.tsx:279
-#: src/components/layouts/Event/index.tsx:285
+#: src/components/layouts/Event/index.tsx:280
+#: src/components/layouts/Event/index.tsx:286
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:101
 #: src/components/modals/EventLiveCelebrationModal/index.tsx:130
 msgid "Share Event"
@@ -21728,7 +21915,7 @@ msgstr "Hiện khi thanh toán"
 msgid "Show attendee notes to non-logged-in staff"
 msgstr "Hiển thị ghi chú về người tham dự cho nhân viên chưa đăng nhập"
 
-#: src/components/forms/ProductForm/index.tsx:459
+#: src/components/forms/ProductForm/index.tsx:460
 msgid "Show available product quantity"
 msgstr "Hiển thị số lượng sản phẩm có sẵn"
 
@@ -21842,6 +22029,10 @@ msgstr "Hiện ô đồng ý nhận tin nhắn"
 #: src/components/routes/organizer/Settings/Sections/EventDefaults/index.tsx:136
 msgid "Show text message opt-in checkbox by default"
 msgstr "Hiện ô đồng ý nhận tin nhắn theo mặc định"
+
+#: src/components/routes/settings/Profile/index.tsx:268
+msgid "Show the occasional tip about features and AI assistants that fit what you're working on"
+msgstr "Thỉnh thoảng hiển thị mẹo về các tính năng và trợ lý AI phù hợp với việc bạn đang làm"
 
 #: src/components/forms/QuestionForm/index.tsx:254
 msgid "Show this question"
@@ -22427,11 +22618,11 @@ msgstr "Người khác thanh toán? Chia sẻ thông tin thanh toán"
 msgid "Someone just took {0}. Pick another seat, or let us find similar seats for you."
 msgstr "Ai đó vừa chọn {0}. Hãy chọn ghế khác, hoặc để chúng tôi tìm ghế tương tự cho bạn."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:189
+#: src/ee/crm/components/AudienceShell/index.tsx:194
 msgid "Someone with edit access needs to try again."
 msgstr "Cần người có quyền chỉnh sửa thử lại."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:190
+#: src/ee/crm/components/AudienceShell/index.tsx:195
 msgid "Someone with edit access needs to turn this on."
 msgstr "Cần người có quyền chỉnh sửa bật tính năng này."
 
@@ -22451,7 +22642,7 @@ msgstr "Đã xảy ra lỗi"
 msgid "Something went wrong and nothing from this file was imported. Please try again."
 msgstr "Đã xảy ra lỗi và không có gì trong tệp này được nhập. Vui lòng thử lại."
 
-#: src/ee/crm/utilites/labels.ts:253
+#: src/ee/crm/utilites/labels.ts:255
 msgid "Something went wrong before this could be sent"
 msgstr "Đã xảy ra lỗi trước khi có thể gửi"
 
@@ -22475,7 +22666,7 @@ msgstr "Đã xảy ra lỗi từ phía chúng tôi. Vui lòng thử lại."
 msgid "Something went wrong partway through, so only part of this file was imported. Import the same file again to finish: rows that are already in don't create duplicates."
 msgstr "Đã xảy ra lỗi giữa chừng, nên chỉ một phần tệp này được nhập. Hãy nhập lại cùng tệp để hoàn tất: các dòng đã có sẽ không tạo bản trùng lặp."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:173
+#: src/ee/crm/components/AudienceShell/index.tsx:178
 msgid "Something went wrong while building your audience. Nothing was lost."
 msgstr "Đã xảy ra lỗi khi xây dựng khán giả của bạn. Không có gì bị mất."
 
@@ -22502,7 +22693,7 @@ msgstr "Đã xảy ra lỗi. Vui lòng thử lại sau."
 
 #: src/components/common/StatusToggle/index.tsx:75
 #: src/components/common/TwoFactor/TwoFactorSetupFlow.tsx:30
-#: src/components/layouts/Event/index.tsx:103
+#: src/components/layouts/Event/index.tsx:104
 #: src/components/layouts/OrganizerLayout/index.tsx:197
 #: src/components/routes/admin/DeletionRequests/index.tsx:69
 #: src/components/routes/admin/Users/index.tsx:33
@@ -22516,11 +22707,11 @@ msgstr "Đã xảy ra lỗi. Vui lòng thử lại sau."
 #: src/components/routes/oauth/Connect/index.tsx:72
 #: src/components/routes/product-widget/SelectProducts/index.tsx:383
 #: src/components/routes/settings/Account/DeleteAccountSection.tsx:79
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:30
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:33
 #: src/components/routes/settings/ApiKeys/CreateApiKeyModal.tsx:123
 #: src/components/routes/settings/ApiKeys/index.tsx:81
-#: src/components/routes/settings/Profile/index.tsx:129
-#: src/components/routes/settings/Profile/index.tsx:139
+#: src/components/routes/settings/Profile/index.tsx:133
+#: src/components/routes/settings/Profile/index.tsx:143
 #: src/components/routes/settings/Security/DisableTwoFactorModal.tsx:46
 #: src/components/routes/settings/Security/index.tsx:52
 #: src/components/routes/settings/Security/index.tsx:100
@@ -22787,7 +22978,7 @@ msgstr "Bắt đầu"
 msgid "Start check-in"
 msgstr "Bắt đầu check-in"
 
-#: src/components/modals/CreateEventModal/index.tsx:387
+#: src/components/modals/CreateEventModal/index.tsx:388
 #: src/components/routes/organizer/Reports/CheckInSummaryReport/index.tsx:35
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:55
 msgid "Start date"
@@ -22804,7 +22995,7 @@ msgstr "Ngày bắt đầu"
 msgid "Start date & time"
 msgstr "Ngày & giờ bắt đầu"
 
-#: src/components/modals/CreateEventModal/index.tsx:392
+#: src/components/modals/CreateEventModal/index.tsx:393
 msgid "Start date and time"
 msgstr "Ngày và giờ bắt đầu"
 
@@ -23239,7 +23430,7 @@ msgstr "Thay đổi email được xác nhận thành công"
 msgid "Successfully created attendee"
 msgstr "Người tham dự được tạo thành công"
 
-#: src/components/modals/CreateProductModal/index.tsx:63
+#: src/components/modals/CreateProductModal/index.tsx:64
 msgid "Successfully Created Product"
 msgstr "Sản phẩm được tạo thành công"
 
@@ -23328,7 +23519,7 @@ msgstr "Cài đặt phí nền tảng mặc định đã được cập nhật t
 msgid "Successfully Updated Platform Fee Settings"
 msgstr "Cài đặt phí nền tảng đã được cập nhật thành công"
 
-#: src/components/modals/EditProductModal/index.tsx:106
+#: src/components/modals/EditProductModal/index.tsx:110
 msgid "Successfully updated product"
 msgstr "Cập nhật sản phẩm thành công"
 
@@ -23472,7 +23663,7 @@ msgid "System Default"
 msgstr "Mặc định hệ thống"
 
 #: src/components/common/CapacityHelp/index.tsx:65
-#: src/components/forms/ProductForm/index.tsx:209
+#: src/components/forms/ProductForm/index.tsx:210
 msgid "T-shirt"
 msgstr "Áo thun"
 
@@ -23481,7 +23672,7 @@ msgstr "Áo thun"
 msgid "T-shirt size"
 msgstr "Cỡ áo thun"
 
-#: src/components/forms/ProductForm/index.tsx:240
+#: src/components/forms/ProductForm/index.tsx:241
 msgid "T-shirts, mugs and more"
 msgstr "Áo thun, cốc và nhiều thứ khác"
 
@@ -23586,7 +23777,7 @@ msgstr "Nhắm tới người tham dự thuộc {0} buổi đã chọn."
 #: src/components/routes/event/Reports/ProductSalesReport/index.tsx:28
 #: src/components/routes/event/Reports/ProductSalesReport/index.tsx:42
 #: src/components/routes/organizer/Reports/EventsPerformanceReport/index.tsx:67
-#: src/components/routes/organizer/Reports/index.tsx:38
+#: src/components/routes/organizer/Reports/index.tsx:57
 #: src/components/routes/organizer/Reports/RevenueSummaryReport/index.tsx:31
 #: src/components/routes/organizer/Reports/TaxSummaryReport/index.tsx:31
 #: src/components/routes/product-widget/SelectProducts/Prices/Tiered/index.tsx:91
@@ -23598,7 +23789,7 @@ msgstr "Thuế"
 msgid "Tax collected"
 msgstr "Thuế đã thu"
 
-#: src/components/routes/organizer/Reports/index.tsx:39
+#: src/components/routes/organizer/Reports/index.tsx:58
 msgid "Tax collected on completed orders, by tax and event."
 msgstr "Thuế thu từ các đơn hàng đã hoàn tất, theo loại thuế và sự kiện."
 
@@ -23627,12 +23818,12 @@ msgid "Tax updated"
 msgstr "Đã cập nhật thuế"
 
 #: src/components/common/InlineOrderSummary/index.tsx:195
-#: src/components/forms/ProductForm/index.tsx:499
+#: src/components/forms/ProductForm/index.tsx:500
 #: src/components/routes/settings/TaxesAndFees/index.tsx:123
 msgid "Taxes"
 msgstr "Thuế"
 
-#: src/components/forms/ProductForm/index.tsx:489
+#: src/components/forms/ProductForm/index.tsx:490
 msgid "Taxes & fees"
 msgstr "Thuế và phí"
 
@@ -23645,11 +23836,11 @@ msgstr "Đã áp dụng thuế & phí"
 msgid "Taxes and fees"
 msgstr "Thuế và phí"
 
-#: src/components/forms/ProductForm/index.tsx:496
+#: src/components/forms/ProductForm/index.tsx:497
 msgid "Taxes and Fees"
 msgstr "Thuế và phí"
 
-#: src/components/layouts/Event/index.tsx:168
+#: src/components/layouts/Event/index.tsx:169
 #: src/components/layouts/OrganizerLayout/index.tsx:184
 #: src/components/layouts/SettingsLayout/index.tsx:67
 #: src/components/routes/event/Team/index.tsx:13
@@ -23658,7 +23849,7 @@ msgstr "Thuế và phí"
 msgid "Team"
 msgstr "Nhóm"
 
-#: src/components/layouts/Event/index.tsx:169
+#: src/components/layouts/Event/index.tsx:170
 #: src/components/layouts/OrganizerLayout/index.tsx:185
 msgid "Team Access"
 msgstr "Quyền truy cập của nhóm"
@@ -23946,7 +24137,7 @@ msgstr "Kiểm tra tự động không duyệt chiến dịch này"
 msgid "The automatic check is still running"
 msgstr "Kiểm tra tự động vẫn đang chạy"
 
-#: src/ee/crm/utilites/labels.ts:261
+#: src/ee/crm/utilites/labels.ts:263
 msgid "The campaign was stopped first"
 msgstr "Chiến dịch đã bị dừng trước đó"
 
@@ -23971,7 +24162,7 @@ msgstr "Danh sách check-in bạn đang tìm kiếm không tồn tại."
 msgid "The code will expire in 10 minutes. Check your spam folder if you don't see the email."
 msgstr "Mã sẽ hết hạn sau 10 phút. Kiểm tra thư mục spam nếu bạn không thấy email."
 
-#: src/ee/crm/utilites/labels.ts:263
+#: src/ee/crm/utilites/labels.ts:265
 msgid "The contact was deleted first"
 msgstr "Liên hệ đã bị xóa trước đó"
 
@@ -24069,7 +24260,7 @@ msgstr "Khóa có thể làm mọi việc bạn làm được trong {accountName
 msgid "The language the attendee will receive emails in."
 msgstr "Ngôn ngữ mà người tham dự sẽ nhận email."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:223
+#: src/ee/crm/components/AudienceShell/index.tsx:228
 msgid "The last audience refresh didn't finish"
 msgstr "Lần làm mới khán giả gần nhất chưa hoàn tất"
 
@@ -24113,19 +24304,19 @@ msgstr "Liên kết bạn đang cố gắng truy cập đã hết hạn hoặc k
 msgid "The link you clicked is invalid."
 msgstr "Liên kết bạn đã nhấp vào không hợp lệ."
 
-#: src/ee/crm/utilites/labels.ts:241
+#: src/ee/crm/utilites/labels.ts:243
 msgid "The mail service couldn't take the email"
 msgstr "Dịch vụ thư không nhận email này"
 
-#: src/ee/crm/utilites/labels.ts:245
+#: src/ee/crm/utilites/labels.ts:247
 msgid "The mail service didn't confirm it took the email. Not retried, in case the email did go out."
 msgstr "Dịch vụ thư không xác nhận đã nhận email. Không thử lại, phòng khi email đã được gửi đi."
 
-#: src/ee/crm/utilites/labels.ts:239
+#: src/ee/crm/utilites/labels.ts:241
 msgid "The mail service lists this address as inactive"
 msgstr "Dịch vụ thư ghi nhận địa chỉ này là không hoạt động"
 
-#: src/ee/crm/utilites/labels.ts:251
+#: src/ee/crm/utilites/labels.ts:253
 msgid "The mail service refused this email"
 msgstr "Dịch vụ thư đã từ chối email này"
 
@@ -24422,15 +24613,15 @@ msgstr "Địa chỉ của họ đã từ chối một email. Các chiến dịc
 msgid "Their email address"
 msgstr "Địa chỉ email của họ"
 
-#: src/ee/crm/utilites/labels.ts:235
+#: src/ee/crm/utilites/labels.ts:237
 msgid "Their email address changed first"
 msgstr "Địa chỉ email của họ đã thay đổi trước"
 
-#: src/ee/crm/utilites/labels.ts:255
+#: src/ee/crm/utilites/labels.ts:257
 msgid "Their mobile number changed or was removed first"
 msgstr "Số di động của họ đã thay đổi hoặc bị xóa trước đó"
 
-#: src/ee/crm/utilites/labels.ts:257
+#: src/ee/crm/utilites/labels.ts:259
 msgid "Their number is in a country you no longer send to"
 msgstr "Số của họ thuộc quốc gia bạn không còn gửi tới"
 
@@ -24503,7 +24694,7 @@ msgstr "Các số liệu này chỉ mang tính tham khảo. Bảng điều khi�
 msgid "These people opted in to marketing emails from us"
 msgstr "Những người này đã đồng ý nhận email tiếp thị từ chúng tôi"
 
-#: src/components/forms/ProductForm/index.tsx:360
+#: src/components/forms/ProductForm/index.tsx:361
 msgid "These prices apply across all dates in your schedule, and each tier's quantity can be per date or a total across all dates. Sale dates on tiers apply globally. You can override prices and per-date quantities for individual dates on the <0>Occurrence Schedule page</0>."
 msgstr "Các mức giá này áp dụng cho tất cả các ngày trong lịch của bạn, và số lượng của mỗi bậc có thể theo ngày hoặc là tổng cho tất cả các ngày. Ngày bán của các bậc áp dụng toàn cục. Bạn có thể ghi đè giá và số lượng theo ngày cho từng ngày trên <0>trang Lịch trình ngày</0>."
 
@@ -24607,7 +24798,7 @@ msgstr "Câu trả lời này quá dài. Hãy rút gọn trước khi lưu."
 msgid "This answer means you can't register for this event."
 msgstr "Với câu trả lời này, bạn không thể đăng ký sự kiện này."
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:24
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:27
 msgid "this app"
 msgstr "ứng dụng này"
 
@@ -24623,19 +24814,19 @@ msgstr "Người tham dự này có đơn hàng chưa thanh toán."
 msgid "This automated email is scheduled, so it can't be edited."
 msgstr "Email tự động này đã được lên lịch nên không thể chỉnh sửa."
 
-#: src/ee/crm/utilites/labels.ts:220
+#: src/ee/crm/utilites/labels.ts:222
 msgid "This automated email waited too long for review, so it was cancelled and nobody received it."
 msgstr "Email tự động này đã chờ xét duyệt quá lâu, nên đã bị hủy và không ai nhận được."
 
-#: src/ee/crm/utilites/labels.ts:222
+#: src/ee/crm/utilites/labels.ts:224
 msgid "This automated email was stopped because its automation was switched off or deleted. Nobody else will get it."
 msgstr "Email tự động này đã bị dừng vì tự động hóa của nó đã bị tắt hoặc bị xóa. Sẽ không ai khác nhận được."
 
-#: src/ee/crm/utilites/labels.ts:185
+#: src/ee/crm/utilites/labels.ts:187
 msgid "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us at {supportEmail} if you think that's a mistake."
 msgstr "Email tự động này không được duyệt để gửi, nên không ai nhận được. Hãy kiểm tra email của tự động hóa, hoặc liên hệ chúng tôi qua {supportEmail} nếu bạn cho rằng đây là nhầm lẫn."
 
-#: src/ee/crm/utilites/labels.ts:189
+#: src/ee/crm/utilites/labels.ts:191
 msgid "This automated email wasn't approved to send, so nobody received it. Check the automation's email, or contact us if you think that's a mistake."
 msgstr "Email tự động này không được duyệt để gửi, nên không ai nhận được. Hãy kiểm tra email của tự động hóa, hoặc liên hệ chúng tôi nếu bạn cho rằng đây là nhầm lẫn."
 
@@ -24675,15 +24866,15 @@ msgstr "Quầy vé này không còn tồn tại. Hãy xin ban tổ chức liên 
 msgid "This browser can't open .xlsx files. Save the file as CSV and try again."
 msgstr "Trình duyệt này không thể mở tệp .xlsx. Hãy lưu tệp dưới dạng CSV rồi thử lại."
 
-#: src/ee/crm/utilites/labels.ts:216
+#: src/ee/crm/utilites/labels.ts:218
 msgid "This campaign couldn't be sent at its scheduled time, so it's back in your drafts and nobody received it. Press Send to see what needs fixing."
 msgstr "Không thể gửi chiến dịch này vào thời điểm đã lên lịch, nên chiến dịch đã quay về bản nháp và không ai nhận được. Nhấn Gửi để xem cần sửa gì."
 
-#: src/ee/crm/utilites/labels.ts:213
+#: src/ee/crm/utilites/labels.ts:215
 msgid "This campaign couldn't be sent in time after its scheduled time, so it's back in your drafts and nobody received it. Schedule it again if you still want to send it."
 msgstr "Không thể gửi chiến dịch này kịp sau thời điểm đã lên lịch, nên chiến dịch đã quay về bản nháp và không ai nhận được. Hãy lên lịch lại nếu bạn vẫn muốn gửi."
 
-#: src/ee/crm/utilites/labels.ts:224
+#: src/ee/crm/utilites/labels.ts:226
 msgid "This campaign didn't go out as planned. If it's in your drafts, press Send to see what needs fixing."
 msgstr "Chiến dịch này đã không được gửi như dự định. Nếu nó nằm trong bản nháp, hãy nhấn Gửi để xem cần sửa gì."
 
@@ -24695,7 +24886,7 @@ msgstr "Chiến dịch này không còn tồn tại."
 msgid "This campaign is scheduled, so it can't be edited. Move it back to draft to change it."
 msgstr "Chiến dịch này đã được lên lịch nên không thể chỉnh sửa. Hãy chuyển về bản nháp để thay đổi."
 
-#: src/ee/crm/utilites/labels.ts:203
+#: src/ee/crm/utilites/labels.ts:205
 msgid "This campaign stopped because its organizer was deleted."
 msgstr "Chiến dịch này đã dừng vì nhà tổ chức của nó đã bị xóa."
 
@@ -24711,11 +24902,11 @@ msgstr "Chiến dịch này được gửi đến những người được lọ
 msgid "This campaign was stopped before it finished. Anyone who hadn't received it yet was skipped."
 msgstr "Chiến dịch này đã bị dừng trước khi hoàn tất. Những ai chưa nhận được đã bị bỏ qua."
 
-#: src/ee/crm/utilites/labels.ts:186
+#: src/ee/crm/utilites/labels.ts:188
 msgid "This campaign wasn't approved to send. Edit it and try again, or contact us at {supportEmail} if you think that's a mistake."
 msgstr "Chiến dịch này không được duyệt để gửi. Hãy chỉnh sửa rồi thử lại, hoặc liên hệ với chúng tôi qua {supportEmail} nếu bạn cho rằng đây là nhầm lẫn."
 
-#: src/ee/crm/utilites/labels.ts:190
+#: src/ee/crm/utilites/labels.ts:192
 msgid "This campaign wasn't approved to send. Edit it and try again, or contact us if you think that's a mistake."
 msgstr "Chiến dịch này không được duyệt để gửi. Hãy chỉnh sửa rồi thử lại, hoặc liên hệ với chúng tôi nếu bạn cho rằng đây là nhầm lẫn."
 
@@ -24880,7 +25071,7 @@ msgstr "Sự kiện này chưa công khai. Giao dịch vẫn được ghi nhận
 msgid "This event is open to healthcare professionals only."
 msgstr "Sự kiện này chỉ dành cho nhân viên y tế."
 
-#: src/components/layouts/Event/index.tsx:203
+#: src/components/layouts/Event/index.tsx:204
 msgid "This event is pending manual review and cannot be published until the review is complete."
 msgstr "Sự kiện này đang chờ xem xét thủ công và không thể được xuất bản cho đến khi quá trình xem xét hoàn tất."
 
@@ -25108,7 +25299,7 @@ msgstr "Nhà tổ chức này"
 msgid "This organizer profile is not published yet"
 msgstr "Hồ sơ nhà tổ chức này chưa được xuất bản"
 
-#: src/components/forms/ProductForm/index.tsx:625
+#: src/components/forms/ProductForm/index.tsx:626
 msgid "This overrides all visibility settings and will hide the product from all customers."
 msgstr "Điều này ghi đè tất cả các cài đặt khả năng hiển thị và sẽ ẩn sản phẩm khỏi tất cả các khách hàng."
 
@@ -25136,7 +25327,7 @@ msgstr "Sản phẩm này được nổi bật trên trang sự kiện"
 msgid "This product is sold out"
 msgstr "Sản phẩm này đã bán hết"
 
-#: src/components/forms/ProductForm/index.tsx:561
+#: src/components/forms/ProductForm/index.tsx:562
 msgid "This product won't appear on the event page on its own — buyers only see it as an add-on to the products it's attached to."
 msgstr "Sản phẩm này sẽ không xuất hiện riêng trên trang sự kiện — người mua chỉ thấy nó như phần bổ sung của những sản phẩm mà nó được gắn vào."
 
@@ -25338,7 +25529,7 @@ msgstr "vé"
 #: src/components/common/AttendeeTicket/index.tsx:149
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:442
 #: src/components/common/ProductsTable/SortableProduct/index.tsx:580
-#: src/components/forms/ProductForm/index.tsx:232
+#: src/components/forms/ProductForm/index.tsx:233
 #: src/components/modals/CreateAttendeeModal/index.tsx:247
 #: src/components/modals/ManageAttendeeModal/index.tsx:150
 #: src/components/modals/ManageAttendeeModal/index.tsx:294
@@ -25379,7 +25570,7 @@ msgstr "Thiết kế vé"
 msgid "Ticket design saved successfully"
 msgstr "Thiết kế vé đã được lưu thành công"
 
-#: src/components/layouts/Event/index.tsx:138
+#: src/components/layouts/Event/index.tsx:139
 msgid "Ticket Designer"
 msgstr "Thiết kế vé"
 
@@ -25445,7 +25636,7 @@ msgstr "Logo vé"
 msgid "Ticket Not Found"
 msgstr "Không tìm thấy vé"
 
-#: src/components/routes/event/products.tsx:136
+#: src/components/routes/event/products.tsx:141
 msgid "Ticket or Product"
 msgstr "Vé hoặc sản phẩm"
 
@@ -25457,7 +25648,7 @@ msgstr "Xem trước vé cho"
 msgid "Ticket price"
 msgstr "Giá vé"
 
-#: src/components/layouts/Event/index.tsx:156
+#: src/components/layouts/Event/index.tsx:157
 #: src/components/routes/event/Resale/index.tsx:72
 #: src/components/routes/event/Settings/Sections/HomepageAndCheckoutSettings/index.tsx:260
 msgid "Ticket resale"
@@ -25524,7 +25715,7 @@ msgstr "Vé đã bị hủy"
 msgid "Ticket was used"
 msgstr "Vé đã được sử dụng"
 
-#: src/components/layouts/Event/index.tsx:143
+#: src/components/layouts/Event/index.tsx:144
 msgid "Ticketing & Sales"
 msgstr "Bán vé"
 
@@ -25546,8 +25737,8 @@ msgstr "vé"
 msgid "Tickets"
 msgstr "Vé"
 
-#: src/components/layouts/Event/index.tsx:144
-#: src/components/routes/event/products.tsx:68
+#: src/components/layouts/Event/index.tsx:145
+#: src/components/routes/event/products.tsx:73
 msgid "Tickets & Products"
 msgstr "Vé & Sản phẩm"
 
@@ -25649,11 +25840,11 @@ msgstr "Vé: {ticketsLabel}. Tỷ lệ tham dự thường thấy: {usualRate}."
 msgid "Tier {0}"
 msgstr "Cấp {0}"
 
-#: src/components/forms/ProductForm/index.tsx:351
+#: src/components/forms/ProductForm/index.tsx:352
 msgid "Tiered products allow you to offer multiple price options for the same product. This is perfect for early bird products, or offering different price options for different groups of people."
 msgstr "Sản phẩm theo bậc cho phép bạn cung cấp nhiều tùy chọn giá cho cùng một sản phẩm. Điều này hoàn hảo cho các sản phẩm ưu đãi sớm hoặc các nhóm giá khác nhau cho từng đối tượng."
 
-#: src/components/forms/ProductForm/index.tsx:303
+#: src/components/forms/ProductForm/index.tsx:304
 msgid "Tiers"
 msgstr "Các bậc"
 
@@ -25729,8 +25920,8 @@ msgid "Timetable"
 msgstr "Lịch biểu"
 
 #: src/components/forms/OrganizerForm/index.tsx:60
-#: src/components/modals/CreateEventModal/index.tsx:427
 #: src/components/modals/CreateEventModal/index.tsx:428
+#: src/components/modals/CreateEventModal/index.tsx:429
 #: src/components/modals/CreateOrganizerModal/index.tsx:59
 #: src/components/routes/admin/Accounts/AccountDetail/index.tsx:185
 #: src/components/routes/auth/AcceptInvitation/index.tsx:243
@@ -25738,7 +25929,7 @@ msgstr "Lịch biểu"
 #: src/components/routes/organizer/Settings/Sections/BasicSettings/index.tsx:171
 #: src/components/routes/product-widget/OrderSummaryAndProducts/index.tsx:491
 #: src/components/routes/settings/Account/index.tsx:96
-#: src/components/routes/settings/Profile/index.tsx:239
+#: src/components/routes/settings/Profile/index.tsx:243
 #: src/components/routes/welcome/FirstEventStep.tsx:276
 msgid "Timezone"
 msgstr "Múi giờ"
@@ -25750,6 +25941,14 @@ msgstr "Múi giờ là bắt buộc"
 #: src/components/common/ThemeColorControls/index.tsx:111
 msgid "Tints the blurred cover image behind your page"
 msgstr "Phủ màu lên ảnh bìa làm mờ phía sau trang của bạn"
+
+#: src/components/common/FeatureTip/index.tsx:121
+msgid "Tip"
+msgstr "Mẹo"
+
+#: src/components/common/FeatureTip/index.tsx:108
+msgid "Tips are off. You can turn them back on in your <0>profile</0>."
+msgstr "Mẹo đã tắt. Bạn có thể bật lại trong <0>hồ sơ</0> của mình."
 
 #: src/components/routes/admin/Announcements/index.tsx:119
 #: src/components/routes/admin/Announcements/index.tsx:391
@@ -25775,7 +25974,7 @@ msgstr "đến"
 msgid "To"
 msgstr "Đến"
 
-#: src/components/routes/settings/Profile/index.tsx:287
+#: src/components/routes/settings/Profile/index.tsx:305
 msgid "To change the email you sign in with, confirm it's you. We'll send a confirmation link to {0}."
 msgstr "Để đổi email đăng nhập, hãy xác nhận đó là bạn. Chúng tôi sẽ gửi liên kết xác nhận đến {0}."
 
@@ -26043,7 +26242,7 @@ msgstr "Hãy điều chỉnh bộ lọc để thấy thêm ngày."
 
 #: src/components/common/ReportView/index.tsx:248
 #: src/components/routes/product-widget/SelectProducts/index.tsx:1121
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:54
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:69
 #: src/components/routes/settings/ApiKeys/index.tsx:189
 #: src/components/routes/settings/ApiReference/index.tsx:83
 #: src/components/routes/settings/Organizers/index.tsx:41
@@ -26056,8 +26255,8 @@ msgstr "Hãy điều chỉnh bộ lọc để thấy thêm ngày."
 #: src/ee/box-office/components/layouts/BoxOffice/index.tsx:88
 #: src/ee/box-office/components/layouts/BoxOffice/tabs/SellTab.tsx:451
 #: src/ee/box-office/components/layouts/BoxOffice/tabs/SellTab.tsx:462
-#: src/ee/crm/components/AudienceShell/index.tsx:183
-#: src/ee/crm/components/AudienceShell/index.tsx:234
+#: src/ee/crm/components/AudienceShell/index.tsx:188
+#: src/ee/crm/components/AudienceShell/index.tsx:239
 #: src/ee/crm/components/ImportProgress/index.tsx:77
 #: src/ee/crm/components/LoadError/index.tsx:10
 #: src/ee/crm/components/routes/CampaignUnsubscribe/index.tsx:47
@@ -26114,6 +26313,10 @@ msgstr "Tắt bán lại"
 msgid "Turn off ticket resale?"
 msgstr "Tắt bán lại vé?"
 
+#: src/components/common/FeatureTip/index.tsx:98
+msgid "Turn off tips"
+msgstr "Tắt mẹo"
+
 #: src/components/common/WidgetEditor/BehaviourPanel.tsx:53
 msgid "Turn off to set the height yourself: give the widget element a height on your page and the widget fills it."
 msgstr "Tắt để tự đặt chiều cao: đặt chiều cao cho phần tử widget trên trang của bạn và widget sẽ lấp đầy phần đó."
@@ -26153,6 +26356,10 @@ msgstr "Bật bán lại"
 msgid "Turn on sign-in with {providerName} and verify a domain first."
 msgstr "Hãy bật đăng nhập bằng {providerName} và xác minh một miền trước."
 
+#: src/components/common/FeatureTip/featureTipContent.ts:46
+msgid "Turn on the waitlist"
+msgstr "Bật danh sách chờ"
+
 #: src/components/routes/event/Resale/ResaleSettings.tsx:47
 msgid "Turn on ticket resale?"
 msgstr "Bật bán lại vé?"
@@ -26173,7 +26380,7 @@ msgstr "Bật âm thanh"
 msgid "Turn this email on? Organizers who match the trigger from now on will start receiving it."
 msgstr "Bật email này? Các nhà tổ chức đáp ứng điều kiện kích hoạt từ bây giờ sẽ bắt đầu nhận được email này."
 
-#: src/ee/crm/utilites/labels.ts:247
+#: src/ee/crm/utilites/labels.ts:249
 msgid "Twilio accepted the text, but the mobile network couldn't deliver it. The number may be a landline, switched off or blocked by the network."
 msgstr "Twilio đã nhận tin nhắn, nhưng mạng di động không thể chuyển đến. Số này có thể là số cố định, đang tắt máy hoặc bị nhà mạng chặn."
 
@@ -26185,11 +26392,11 @@ msgstr "Tài khoản Twilio"
 msgid "Twilio Account SID"
 msgstr "Twilio Account SID"
 
-#: src/ee/crm/utilites/labels.ts:241
+#: src/ee/crm/utilites/labels.ts:243
 msgid "Twilio couldn't take the text"
 msgstr "Twilio không nhận tin nhắn này"
 
-#: src/ee/crm/utilites/labels.ts:244
+#: src/ee/crm/utilites/labels.ts:246
 msgid "Twilio didn't answer in time. Not retried, in case the text did go out."
 msgstr "Twilio không phản hồi kịp. Không thử lại, phòng khi tin nhắn đã được gửi đi."
 
@@ -26197,11 +26404,11 @@ msgstr "Twilio không phản hồi kịp. Không thử lại, phòng khi tin nh�
 msgid "Twilio disconnected"
 msgstr "Đã ngắt kết nối Twilio"
 
-#: src/ee/crm/utilites/labels.ts:239
+#: src/ee/crm/utilites/labels.ts:241
 msgid "Twilio lists this number as opted out"
 msgstr "Twilio ghi nhận số này đã hủy đăng ký"
 
-#: src/ee/crm/utilites/labels.ts:250
+#: src/ee/crm/utilites/labels.ts:252
 msgid "Twilio refused this number. It may not be a mobile, or your sender can't reach it."
 msgstr "Twilio đã từ chối số này. Có thể đây không phải số di động, hoặc người gửi của bạn không thể gửi tới số này."
 
@@ -26344,7 +26551,7 @@ msgstr "Không thể kiểm tra người tham dự"
 msgid "Unable to complete sale"
 msgstr "Không thể hoàn tất giao dịch"
 
-#: src/components/modals/CreateProductModal/index.tsx:72
+#: src/components/modals/CreateProductModal/index.tsx:73
 msgid "Unable to create product. Please check the your details"
 msgstr "Không thể tạo sản phẩm. Vui lòng kiểm tra thông tin của bạn"
 
@@ -26531,7 +26738,7 @@ msgstr "Sử dụng không giới hạn"
 msgid "Unnamed"
 msgstr "Chưa đặt tên"
 
-#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:71
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:86
 msgid "Unnamed app"
 msgstr "Ứng dụng không tên"
 
@@ -26614,7 +26821,7 @@ msgstr "Hủy đăng ký email cho liên hệ này?"
 msgid "Unsubscribed"
 msgstr "Đã hủy đăng ký"
 
-#: src/ee/crm/utilites/labels.ts:231
+#: src/ee/crm/utilites/labels.ts:233
 msgid "Unsubscribed before it reached them"
 msgstr "Đã hủy đăng ký trước khi nhận được"
 
@@ -26963,7 +27170,7 @@ msgstr "Đã dùng liên kết mua sớm, hoặc đã nhấp rồi đặt hàng"
 msgid "Used to measure and personalise ads."
 msgstr "Dùng để đo lường và cá nhân hóa quảng cáo."
 
-#: src/components/routes/settings/Profile/index.tsx:216
+#: src/components/routes/settings/Profile/index.tsx:220
 msgid "Used to sign in. Changing it sends a confirmation link to the new address."
 msgstr "Dùng để đăng nhập. Khi thay đổi, một liên kết xác nhận sẽ được gửi đến địa chỉ mới."
 
@@ -26995,6 +27202,10 @@ msgstr "Sử dụng màu sắc và phông chữ từ thiết kế trang chủ c�
 #: src/components/common/WidgetEditor/AppearancePanel.tsx:68
 msgid "Uses the colours and font from your homepage design. If you change the design, copy the code again to update the button."
 msgstr "Dùng màu và phông chữ từ thiết kế trang chủ của bạn. Nếu bạn đổi thiết kế, hãy sao chép lại mã để cập nhật nút."
+
+#: src/components/routes/settings/ApiKeys/ConnectedApps.tsx:52
+msgid "Using another assistant? Add this MCP server URL to it."
+msgstr "Dùng trợ lý khác? Thêm URL máy chủ MCP này vào trợ lý đó."
 
 #: src/ee/licensing/components/LicenceModal/index.tsx:157
 msgid "Using them for real events? Get an Enterprise licence and put its key in <0>APP_LICENCE_KEY</0>."
@@ -27185,7 +27396,7 @@ msgstr "Xác thực email"
 msgid "Verify recovery code"
 msgstr "Xác minh mã khôi phục"
 
-#: src/components/layouts/Event/index.tsx:339
+#: src/components/layouts/Event/index.tsx:340
 #: src/components/routes/event/EventDashboard/SetupChecklist.tsx:163
 msgid "Verify your email"
 msgstr "Xác minh email của bạn"
@@ -27326,7 +27537,7 @@ msgstr "Xem tin nhắn"
 msgid "View on event page"
 msgstr "Xem trên trang sự kiện"
 
-#: src/components/layouts/Event/index.tsx:249
+#: src/components/layouts/Event/index.tsx:250
 #: src/components/layouts/OrganizerLayout/index.tsx:288
 msgid "View only"
 msgstr "Chỉ xem"
@@ -27409,7 +27620,7 @@ msgstr "Vimeo"
 msgid "VIP check-in list"
 msgstr "Danh sách người tham dự VIP"
 
-#: src/components/forms/ProductForm/index.tsx:209
+#: src/components/forms/ProductForm/index.tsx:210
 msgid "VIP Ticket"
 msgstr "Vé VIP"
 
@@ -27482,9 +27693,9 @@ msgstr "Đang chờ xác nhận"
 msgid "Waiting to send"
 msgstr "Đang chờ gửi"
 
-#: src/components/forms/ProductForm/index.tsx:471
+#: src/components/forms/ProductForm/index.tsx:472
 #: src/components/layouts/AuthLayout/AuthShell.tsx:16
-#: src/components/layouts/Event/index.tsx:155
+#: src/components/layouts/Event/index.tsx:156
 #: src/components/routes/event/Settings/index.tsx:90
 #: src/components/routes/event/Settings/Sections/WaitlistSettings/index.tsx:56
 #: src/components/routes/event/SoldOutWaitlist/index.tsx:73
@@ -27796,7 +28007,7 @@ msgstr "Chúng tôi không thể tải lịch trình này. Hãy kiểm tra bạn
 msgid "We couldn't load your audience overview."
 msgstr "Chúng tôi không thể tải tổng quan khán giả."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:150
+#: src/ee/crm/components/AudienceShell/index.tsx:155
 msgid "We couldn't load your audience."
 msgstr "Chúng tôi không thể tải khán giả của bạn."
 
@@ -27872,7 +28083,7 @@ msgstr "Chúng tôi không đọc được tệp đó. Hãy kiểm tra xem đó 
 msgid "We couldn't read your clipboard. Press Ctrl+V or ⌘+V to paste instead."
 msgstr "Chúng tôi không thể đọc bộ nhớ tạm của bạn. Hãy nhấn Ctrl+V hoặc ⌘+V để dán."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:113
+#: src/ee/crm/components/AudienceShell/index.tsx:118
 #: src/ee/crm/hooks/useResyncAudience.ts:17
 msgid "We couldn't refresh your audience. Please try again later."
 msgstr "Không thể làm mới khán giả của bạn. Vui lòng thử lại sau."
@@ -27935,7 +28146,7 @@ msgstr "Chúng tôi không thể đăng nhập cho bạn bằng {providerName}"
 msgid "We couldn't sign you up. Please try again."
 msgstr "Chúng tôi không thể đăng ký cho bạn. Vui lòng thử lại."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:114
+#: src/ee/crm/components/AudienceShell/index.tsx:119
 msgid "We couldn't start building your audience. Please try again."
 msgstr "Chúng tôi không thể bắt đầu xây dựng khán giả của bạn. Vui lòng thử lại."
 
@@ -27995,19 +28206,19 @@ msgstr "Chúng tôi đã mất dấu lần cập nhật này. Hãy tải lại t
 msgid "We partner with Stripe to send payouts straight to your bank account."
 msgstr "Chúng tôi hợp tác với Stripe để chuyển tiền thẳng vào tài khoản ngân hàng của bạn."
 
-#: src/ee/crm/utilites/labels.ts:195
+#: src/ee/crm/utilites/labels.ts:197
 msgid "We paused this campaign because too many addresses rejected it. It won't start again, and nobody else will get it."
 msgstr "Chúng tôi đã tạm dừng chiến dịch này vì quá nhiều địa chỉ đã từ chối. Chiến dịch sẽ không chạy lại và sẽ không ai khác nhận được."
 
-#: src/ee/crm/utilites/labels.ts:193
+#: src/ee/crm/utilites/labels.ts:195
 msgid "We paused this campaign because too many recipients marked it as spam. It won't start again, and nobody else will get it."
 msgstr "Chúng tôi đã tạm dừng chiến dịch này vì quá nhiều người nhận đã đánh dấu là thư rác. Chiến dịch sẽ không chạy lại và sẽ không ai khác nhận được."
 
-#: src/ee/crm/utilites/labels.ts:197
+#: src/ee/crm/utilites/labels.ts:199
 msgid "We paused this campaign because Twilio stopped accepting your saved account details or Messaging Service. It won't start again, and nobody else will get it. Check your Twilio connection before sending another."
 msgstr "Chúng tôi đã tạm dừng chiến dịch này vì Twilio không còn chấp nhận thông tin tài khoản hoặc Messaging Service bạn đã lưu. Chiến dịch sẽ không chạy lại và sẽ không ai khác nhận được. Hãy kiểm tra kết nối Twilio trước khi gửi chiến dịch khác."
 
-#: src/ee/crm/utilites/labels.ts:199
+#: src/ee/crm/utilites/labels.ts:201
 msgid "We paused this campaign because Twilio was disconnected while it was sending. It won't start again, and nobody else will get it."
 msgstr "Chúng tôi đã tạm dừng chiến dịch này vì Twilio đã bị ngắt kết nối trong lúc đang gửi. Chiến dịch sẽ không chạy lại và sẽ không ai khác nhận được."
 
@@ -28032,7 +28243,7 @@ msgstr "Chúng tôi đã gửi liên kết đến {submittedTo}. Nhấp vào li�
 msgid "We sent a verification link to {0}"
 msgstr "Chúng tôi đã gửi liên kết xác minh tới {0}"
 
-#: src/ee/crm/utilites/labels.ts:205
+#: src/ee/crm/utilites/labels.ts:207
 msgid "We stopped this campaign because the account was suspended. It won't start again, and nobody else will get it."
 msgstr "Chúng tôi đã dừng chiến dịch này vì tài khoản bị đình chỉ. Chiến dịch sẽ không chạy lại và sẽ không ai khác nhận được."
 
@@ -28048,7 +28259,7 @@ msgstr "Chúng tôi không thể xác nhận thanh toán của bạn. Vui lòng 
 msgid "We were unable to validate your VAT number after multiple attempts. We'll continue trying in the background. Please check back later."
 msgstr "Chúng tôi không thể xác thực số VAT của bạn sau nhiều lần thử. Chúng tôi sẽ tiếp tục thử ở chế độ nền. Vui lòng kiểm tra lại sau."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:174
+#: src/ee/crm/components/AudienceShell/index.tsx:179
 msgid "We'll build a profile for every person from the orders and check-ins you already have. Nothing changes for your attendees."
 msgstr "Chúng tôi sẽ tạo hồ sơ cho từng người từ các đơn hàng và lượt check-in bạn đã có. Không có gì thay đổi với người tham dự của bạn."
 
@@ -28093,7 +28304,7 @@ msgstr "Chúng tôi sẽ xác thực số VAT của bạn ở chế độ nền.
 msgid "We're processing your order. Please wait..."
 msgstr "Chúng tôi đang xử lý đơn hàng của bạn. Đợi một chút..."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:160
+#: src/ee/crm/components/AudienceShell/index.tsx:165
 msgid "We're reading your past orders, tickets and check-ins. You can leave this page; it carries on in the background."
 msgstr "Chúng tôi đang đọc các đơn hàng, vé và lượt check-in trước đây của bạn. Bạn có thể rời trang này; quá trình vẫn tiếp tục chạy nền."
 
@@ -28148,7 +28359,7 @@ msgstr "Webhook sẽ không gửi thông báo"
 msgid "Webhook will send notifications"
 msgstr "Webhook sẽ gửi thông báo"
 
-#: src/components/layouts/Event/index.tsx:167
+#: src/components/layouts/Event/index.tsx:168
 #: src/components/layouts/OrganizerLayout/index.tsx:182
 #: src/components/modals/DuplicateEventModal/index.tsx:167
 #: src/components/routes/event/Webhooks/index.tsx:74
@@ -28205,7 +28416,7 @@ msgstr "Chào mừng trở lại"
 msgid "Welcome back{0} 👋"
 msgstr "Chào mừng trở lại{0} 👋"
 
-#: src/ee/crm/utilites/labels.ts:276
+#: src/ee/crm/utilites/labels.ts:278
 msgid "Welcome first-timers"
 msgstr "Chào mừng người đến lần đầu"
 
@@ -28217,7 +28428,7 @@ msgstr "Sức khỏe"
 msgid "What"
 msgstr "Nội dung"
 
-#: src/components/forms/ProductForm/index.tsx:350
+#: src/components/forms/ProductForm/index.tsx:351
 msgid "What are Tiered Products?"
 msgstr "Sản phẩm cấp bậc là gì?"
 
@@ -28241,7 +28452,7 @@ msgstr "Mã này áp dụng cho sản phẩm nào? (Mặc định áp dụng cho
 msgid "What products should this capacity apply to?"
 msgstr "Sản phẩm nào nên áp dụng công suất này?"
 
-#: src/components/modals/CreateEventModal/index.tsx:350
+#: src/components/modals/CreateEventModal/index.tsx:351
 msgid "What should people expect?"
 msgstr "Mọi người có thể mong đợi điều gì?"
 
@@ -28390,7 +28601,7 @@ msgstr "Khi check-in mở"
 msgid "When customers purchase tickets, their orders will appear here."
 msgstr "Khi khách hàng mua vé, đơn hàng của họ sẽ hiển thị tại đây."
 
-#: src/ee/crm/utilites/labels.ts:315
+#: src/ee/crm/utilites/labels.ts:317
 msgid "When each date ends · ticket holders"
 msgstr "Khi mỗi buổi kết thúc · người sở hữu vé"
 
@@ -28430,11 +28641,11 @@ msgstr "Khi bắt đầu bán"
 msgid "When someone joins"
 msgstr "Khi có người tham gia"
 
-#: src/ee/crm/utilites/labels.ts:284
+#: src/ee/crm/utilites/labels.ts:286
 msgid "When someone joins a segment, like your subscribers or your VIPs, send them an email."
 msgstr "Khi có người tham gia một phân khúc, như người đăng ký hoặc khách VIP của bạn, hãy gửi email cho họ."
 
-#: src/ee/crm/utilites/labels.ts:319
+#: src/ee/crm/utilites/labels.ts:321
 msgid "When someone joins the segment · {audience}"
 msgstr "Khi có người tham gia phân khúc · {audience}"
 
@@ -28442,7 +28653,7 @@ msgstr "Khi có người tham gia phân khúc · {audience}"
 msgid "When someone picks an event"
 msgstr "Khi ai đó chọn một sự kiện"
 
-#: src/ee/crm/utilites/labels.ts:283
+#: src/ee/crm/utilites/labels.ts:285
 msgid "When someone starts booking but doesn't finish, send them back to the event."
 msgstr "Khi ai đó bắt đầu đặt vé nhưng không hoàn tất, hãy đưa họ quay lại sự kiện."
 
@@ -28454,11 +28665,11 @@ msgstr "Khi câu trả lời cho"
 msgid "When the event starts"
 msgstr "Khi sự kiện bắt đầu"
 
-#: src/ee/crm/utilites/labels.ts:280
+#: src/ee/crm/utilites/labels.ts:282
 msgid "When you publish a new event, email your audience about it with a link to book."
 msgstr "Khi bạn đăng một sự kiện mới, gửi email cho khán giả kèm liên kết đặt vé."
 
-#: src/ee/crm/utilites/labels.ts:321
+#: src/ee/crm/utilites/labels.ts:323
 msgid "When you publish an event · {audience}"
 msgstr "Khi bạn xuất bản một sự kiện · {audience}"
 
@@ -28526,6 +28737,10 @@ msgstr "Ai sẽ nhận"
 msgid "Who's on?"
 msgstr "Ai biểu diễn?"
 
+#: src/components/common/FeatureTip/featureTipContent.ts:98
+msgid "Who's selling your tickets?"
+msgstr "Ai đang bán vé cho bạn?"
+
 #: src/components/common/TeamAccessFields/index.tsx:112
 #: src/components/common/TeamAccessPanel/index.tsx:90
 #: src/components/routes/settings/Team/MemberRow.tsx:45
@@ -28548,7 +28763,7 @@ msgstr "Đã tạo widget"
 msgid "Widget deleted"
 msgstr "Đã xóa widget"
 
-#: src/components/layouts/Event/index.tsx:166
+#: src/components/layouts/Event/index.tsx:167
 #: src/components/layouts/OrganizerLayout/index.tsx:174
 msgid "Widget Embed"
 msgstr "Nhúng Widget"
@@ -28575,7 +28790,7 @@ msgstr "Loại widget"
 msgid "Width"
 msgstr "Chiều rộng"
 
-#: src/ee/crm/utilites/labels.ts:275
+#: src/ee/crm/utilites/labels.ts:277
 msgid "Win back lapsed regulars"
 msgstr "Kéo khách quen đã lâu không đến quay lại"
 
@@ -28613,7 +28828,7 @@ msgstr "Email công việc"
 msgid "Working"
 msgstr "Làm việc"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:142
+#: src/components/forms/ProductForm/ProductDrawer.tsx:146
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:84
 #: src/components/modals/CreateProductCategoryModal/index.tsx:58
 #: src/components/modals/CreatePromoCodeModal/index.tsx:59
@@ -28720,7 +28935,7 @@ msgstr "Có - Tôi có số đăng ký VAT EU hợp lệ"
 msgid "Yes, cancel my order"
 msgstr "Có, hủy đơn hàng của tôi"
 
-#: src/components/forms/ProductForm/index.tsx:523
+#: src/components/forms/ProductForm/index.tsx:524
 msgid "Yes, remove them"
 msgstr "Có, loại bỏ chúng"
 
@@ -28807,7 +29022,7 @@ msgstr "Bạn có thể chọn tối đa {max} ghế mỗi đơn hàng"
 msgid "You can configure additional service fees and taxes in your account settings."
 msgstr "Bạn có thể cấu hình phí dịch vụ và thuế bổ sung trong cài đặt tài khoản của mình."
 
-#: src/components/forms/ProductForm/index.tsx:617
+#: src/components/forms/ProductForm/index.tsx:618
 msgid "You can create a promo code which targets this product on the"
 msgstr "Bạn có thể tạo mã khuyến mãi nhắm mục tiêu sản phẩm này trên"
 
@@ -28871,7 +29086,7 @@ msgstr "Bạn không thể sử dụng vé này khi đang được đăng bán."
 msgid "You cannot archive the last active organizer on your account."
 msgstr "Bạn không thể lưu trữ ban tổ chức đang hoạt động cuối cùng trong tài khoản của mình."
 
-#: src/components/forms/ProductForm/index.tsx:218
+#: src/components/forms/ProductForm/index.tsx:219
 msgid "You cannot change the product type as there are attendees associated with this product."
 msgstr "Bạn không thể thay đổi loại sản phẩm vì có những người tham dự liên quan đến sản phẩm này."
 
@@ -28896,7 +29111,7 @@ msgstr "Bạn đã thay đổi thông tin nhà cung cấp, vì vậy hãy nhập
 msgid "You confirmed it's you. Continue within a few minutes."
 msgstr "Bạn đã xác nhận danh tính. Hãy tiếp tục trong vòng vài phút."
 
-#: src/components/layouts/Event/index.tsx:232
+#: src/components/layouts/Event/index.tsx:233
 msgid "You don't have access to this event"
 msgstr "Bạn không có quyền truy cập sự kiện này"
 
@@ -28928,11 +29143,11 @@ msgstr "Bạn đã đạt đến giới hạn nhắn tin."
 msgid "You have run out of time to complete your order."
 msgstr "Bạn đã hết thời gian để hoàn thành đơn hàng của mình."
 
-#: src/components/forms/ProductForm/index.tsx:521
+#: src/components/forms/ProductForm/index.tsx:522
 msgid "You have taxes and fees added to a Free Product. Would you like to remove them?"
 msgstr "Bạn có thuế và phí được thêm vào một sản phẩm miễn phí. Bạn có muốn bỏ chúng?"
 
-#: src/components/forms/ProductForm/ProductDrawer.tsx:57
+#: src/components/forms/ProductForm/ProductDrawer.tsx:59
 #: src/components/forms/QuestionForm/QuestionDrawer.tsx:43
 #: src/components/routes/event/OccurrencesTab/RecurrenceScheduleDrawer/index.tsx:748
 msgid "You have unsaved changes. Are you sure you want to discard them?"
@@ -29066,7 +29281,7 @@ msgstr "Ở màn hình tiếp theo bạn sẽ thấy cách thanh toán và số 
 msgid "You'll see how to pay and the amount due on the next screen."
 msgstr "Ở màn hình tiếp theo bạn sẽ thấy cách thanh toán và số tiền cần trả."
 
-#: src/components/modals/CreateEventModal/index.tsx:374
+#: src/components/modals/CreateEventModal/index.tsx:375
 msgid "You'll set the dates and schedule after the event is created."
 msgstr "Bạn sẽ thiết lập ngày và lịch sau khi tạo sự kiện."
 
@@ -29227,7 +29442,7 @@ msgstr "Những người tham dự của bạn đã được xuất thành công
 msgid "Your attendees will appear here once they have registered for your event. You can also manually add attendees."
 msgstr "Người tham dự của bạn sẽ xuất hiện ở đây sau khi họ đăng ký tham gia sự kiện. Bạn cũng có thể thêm người tham dự theo cách thủ công."
 
-#: src/ee/crm/components/AudienceShell/index.tsx:224
+#: src/ee/crm/components/AudienceShell/index.tsx:229
 msgid "Your audience is still here and new orders keep being added. Some older details may be out of date until a refresh finishes."
 msgstr "Khán giả của bạn vẫn còn đây và đơn hàng mới vẫn tiếp tục được thêm vào. Một số thông tin cũ có thể chưa cập nhật cho đến khi một lần làm mới hoàn tất."
 
@@ -29267,7 +29482,7 @@ msgstr "Thông tin của bạn"
 msgid "Your Email"
 msgstr "Email của bạn"
 
-#: src/components/routes/settings/Profile/index.tsx:176
+#: src/components/routes/settings/Profile/index.tsx:180
 msgid "Your email request change to <0>{0}</0> is pending. Please check your email to confirm"
 msgstr "Yêu cầu email của bạn thay đổi thành <0>{0}</0> đang chờ xử lý. "
 
@@ -29360,7 +29575,7 @@ msgstr "Tên của bạn"
 msgid "Your Name"
 msgstr "Tên của bạn"
 
-#: src/components/routes/settings/Profile/index.tsx:171
+#: src/components/routes/settings/Profile/index.tsx:175
 msgid "Your name, sign-in email and preferences."
 msgstr "Tên, email đăng nhập và tùy chọn của bạn."
 
